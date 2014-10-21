@@ -6,7 +6,9 @@ http://emboss.sourceforge.net/developers/acd/syntax.html
 # IMPACT
 https://github.com/impactcentre/interoperability-framework/blob/master/toolwrapper/src/main/resources/toolspec.xsd
 
-# SCAPE (fork of IMPACT)
+# SCAPE
+(fork of IMPACT)
+
 https://github.com/openplanets/scape-toolwrapper/blob/master/toolwrapper-data/src/main/resources/tool-1.1_draft.xsd
 
 # Rabix
