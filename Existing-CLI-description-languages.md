@@ -1,6 +1,7 @@
 # Taverna
 
 http://dev.mygrid.org.uk/wiki/display/tav250/Tool+service
+http://dev.mygrid.org.uk/wiki/display/tav250/Command
 
 # EMBOSS's ACD
 
