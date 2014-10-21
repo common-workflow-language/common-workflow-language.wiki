@@ -11,6 +11,8 @@ https://github.com/impactcentre/interoperability-framework/blob/master/toolwrapp
 
 https://github.com/openplanets/scape-toolwrapper/blob/master/toolwrapper-data/src/main/resources/tool-1.1_draft.xsd
 
+# CLIMate
+
 # Rabix
 
 https://github.com/rabix/experiments/blob/master/schemas/tool.json
