@@ -21,6 +21,8 @@ https://github.com/impactcentre/interoperability-framework/blob/master/toolwrapp
 https://github.com/openplanets/scape-toolwrapper/blob/master/toolwrapper-data/src/main/resources/tool-1.1_draft.xsd
 
 # CLIMate
+http://cli-mate.lumc.nl/
+https://git.lumc.nl/humgen/cli-mate
 
 # Rabix
 
