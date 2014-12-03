@@ -1,14 +1,19 @@
-Description of a Project
+# Description of a Project
+
 https://github.com/edumbill/doap
 
-Software Package Data Exchange
+# Software Package Data Exchange
+
 https://spdx.org/
 
-EDAM
+# EDAM
+
 http://edamontology.org
 
-Workflow 4ever
+# Workflow 4ever
+
 https://wf4ever.github.io/ro/
 
-Prov-O
+# Prov-O
+
 http://www.w3.org/TR/prov-o/
