@@ -18,6 +18,6 @@ https://wf4ever.github.io/ro/
 
 http://www.w3.org/TR/prov-o/
 
-# http://openprovenance.org/
+# Open Provenance Model
 
-Open Provenance Model
+http://openprovenance.org/
