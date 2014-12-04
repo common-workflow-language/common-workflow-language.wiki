@@ -26,3 +26,9 @@ https://wiki.dnanexus.com/API-Specification-v1.0.0/Workflows-and-Analyses#
 # BioDT
 
 http://www.biodatomics.com/
+
+# Agave
+http://agaveapi.co/live-docs/
+
+# DiscoveryEnvironment
+http://www.iplantcollaborative.org/ci/discovery-environment
