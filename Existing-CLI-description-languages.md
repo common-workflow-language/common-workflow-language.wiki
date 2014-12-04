@@ -39,3 +39,9 @@ https://projets.pasteur.fr/projects/mobyle/repository/show/tags/release_1_5_3/Sc
 
 Documentation:
 https://projets.pasteur.fr/projects/mobyle/repository/entry/tags/release_1_5_3/Doc/service_description_guide.pdf
+
+# BioDT
+
+https://biodatomics.atlassian.net/wiki/display/BioDTv2DOC/Create+a+Tool
+https://biodatomics.atlassian.net/wiki/display/BioDTv2DOC/Workflow
+https://biodatomics.atlassian.net/wiki/display/BioDTv2DOC/Advanced+Programming
