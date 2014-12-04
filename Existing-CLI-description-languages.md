@@ -30,3 +30,12 @@ https://git.lumc.nl/humgen/cli-mate
 # Rabix
 
 https://github.com/rabix/experiments/blob/master/schemas/tool.json
+
+# Mobyle
+
+Relax-NG schema definitions:
+https://projets.pasteur.fr/projects/mobyle/repository/show/tags/release_1_5_3/Schema
+`program.rnc` defines command line tools, but import generic aspects of Mobyle services that are shared with workflows or widgets by importing `common.rnc`
+
+Documentation:
+https://projets.pasteur.fr/projects/mobyle/repository/entry/tags/release_1_5_3/Doc/service_description_guide.pdf
