@@ -45,3 +45,18 @@ https://projets.pasteur.fr/projects/mobyle/repository/entry/tags/release_1_5_3/D
 https://biodatomics.atlassian.net/wiki/display/BioDTv2DOC/Create+a+Tool
 https://biodatomics.atlassian.net/wiki/display/BioDTv2DOC/Workflow
 https://biodatomics.atlassian.net/wiki/display/BioDTv2DOC/Advanced+Programming
+
+# DiscoveryEnvironment
+from the iPlantCollaborative
+
+# PISE
+http://code.google.com/p/openinquiry/source/browse/trunk/open_inquiry/misc/pise.dtd
+http://openinquiry.googlecode.com/svn/trunk/open_inquiry/misc/pise.xsd
+
+# BioDT
+
+# AGAVE API
+http://agaveapi.co/live-docs/
+
+# Arvados
+http://doc.arvados.org/user/topics/run-command.html
