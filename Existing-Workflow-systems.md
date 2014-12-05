@@ -32,3 +32,6 @@ http://agaveapi.co/live-docs/
 
 # DiscoveryEnvironment
 http://www.iplantcollaborative.org/ci/discovery-environment
+
+# Wings
+http://www.wings-workflows.org/
