@@ -10,6 +10,10 @@ https://github.com/Factual/drake
 
 http://www.taverna.org.uk/
 
+# Galaxy
+
+http://galaxyproject.org/
+
 # SHIWA
 
 https://www.shiwa-workflow.eu/
@@ -35,3 +39,7 @@ http://www.iplantcollaborative.org/ci/discovery-environment
 
 # Wings
 http://www.wings-workflows.org/
+
+# Knime
+
+https://www.knime.org/
