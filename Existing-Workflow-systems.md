@@ -1,11 +1,5 @@
 This list is a work in progress.
 
-# make, rake, drake, ant, scons & many others
-
-Software development relies heavily on tools to manage workflows related to compiling and packaging applications.  For the most part these are file based and usually run on a single node, usually supporting parallel steps (make -j) and in some cases able to dispatch build steps to other machines (https://code.google.com/p/distcc/)
-
-https://github.com/Factual/drake
-
 # Taverna
 
 http://www.taverna.org.uk/
@@ -43,3 +37,10 @@ http://www.wings-workflows.org/
 # Knime
 
 https://www.knime.org/
+
+
+# make, rake, drake, ant, scons & many others
+
+Software development relies heavily on tools to manage workflows related to compiling and packaging applications.  For the most part these are file based and usually run on a single node, usually supporting parallel steps (make -j) and in some cases able to dispatch build steps to other machines (https://code.google.com/p/distcc/)
+
+https://github.com/Factual/drake
