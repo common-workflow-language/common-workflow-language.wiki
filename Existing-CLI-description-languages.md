@@ -60,3 +60,7 @@ http://agaveapi.co/live-docs/
 
 # Arvados
 http://doc.arvados.org/user/topics/run-command.html
+
+# Sense
+(Not actually a CLI wrapper, more like a wrapper for an interactive sessions of a language, but still interesting)
+https://github.com/SensePlatform/sense-engine
