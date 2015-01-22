@@ -64,3 +64,9 @@ http://doc.arvados.org/user/topics/run-command.html
 # Sense
 (Not actually a CLI wrapper, more like a wrapper for an interactive sessions of a language, but still interesting)
 https://github.com/SensePlatform/sense-engine
+
+# CmdSynopsis
+
+Not used as wrapper in any tool, but seems to be a rather general CLI description language, used to generate the man pages for commandline tools, etc.
+
+http://www.docbook.org/tdg51/en/html/cmdsynopsis.html
