@@ -44,3 +44,27 @@ https://www.knime.org/
 Software development relies heavily on tools to manage workflows related to compiling and packaging applications.  For the most part these are file based and usually run on a single node, usually supporting parallel steps (make -j) and in some cases able to dispatch build steps to other machines (https://code.google.com/p/distcc/)
 
 https://github.com/Factual/drake
+
+# Snakemake
+
+https://bitbucket.org/johanneskoester/snakemake
+
+# BPipe
+
+http://bpipe.org
+
+# Ruffus
+
+https://code.google.com/p/ruffus/
+
+# NextFlow
+
+http://nextflow.io
+
+# Luigi
+
+http://github.com/spotify/luigi
+
+# GATK Queue
+
+https://www.broadinstitute.org/gatk/guide/topic?name=queue
