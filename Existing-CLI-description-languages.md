@@ -53,8 +53,6 @@ from the iPlantCollaborative
 http://code.google.com/p/openinquiry/source/browse/trunk/open_inquiry/misc/pise.dtd
 http://openinquiry.googlecode.com/svn/trunk/open_inquiry/misc/pise.xsd
 
-# BioDT
-
 # AGAVE API
 http://agaveapi.co/live-docs/
 
