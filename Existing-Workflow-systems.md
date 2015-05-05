@@ -72,3 +72,7 @@ https://www.broadinstitute.org/gatk/guide/topic?name=queue
 # Yabi
 
 https://ccg.murdoch.edu.au/yabi
+
+# seqware
+
+https://seqware.github.io/
