@@ -75,5 +75,8 @@ https://ccg.murdoch.edu.au/yabi
 
 # seqware
 
+Workflows are written in Java and executed using the Oozie Workflow Engine on Hadoop or SGE clusters. Uses Zip64 files to group the workflow definition file, workflow itself, sample settings, and data dependencies in a single file that can be exchanged between SeqWare users or archived.
+
 https://seqware.github.io/
+
 https://seqware.github.io/docs/6-pipeline/
