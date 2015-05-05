@@ -76,3 +76,4 @@ https://ccg.murdoch.edu.au/yabi
 # seqware
 
 https://seqware.github.io/
+https://seqware.github.io/docs/6-pipeline/
