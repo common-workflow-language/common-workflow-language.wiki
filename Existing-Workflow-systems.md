@@ -38,7 +38,6 @@ http://www.wings-workflows.org/
 
 https://www.knime.org/
 
-
 # make, rake, drake, ant, scons & many others
 
 Software development relies heavily on tools to manage workflows related to compiling and packaging applications.  For the most part these are file based and usually run on a single node, usually supporting parallel steps (make -j) and in some cases able to dispatch build steps to other machines (https://code.google.com/p/distcc/)
@@ -80,3 +79,36 @@ Workflows are written in Java and executed using the Oozie Workflow Engine on Ha
 https://seqware.github.io/
 
 https://seqware.github.io/docs/6-pipeline/
+
+# Ketrew
+
+https://github.com/hammerlab/ketrew
+
+# Pegasus
+
+http://pegasus.isi.edu/
+
+# Airflow
+
+https://github.com/airbnb/airflow
+
+# Cosmos
+
+https://cosmos.hms.harvard.edu/documentation/index.html
+http://bioinformatics.oxfordjournals.org/content/early/2014/07/24/bioinformatics.btu385.full [paper]
+
+# Pinball
+
+https://github.com/pinterest/pinball
+
+# bcbio
+
+https://bcbio-nextgen.readthedocs.org/en/latest/
+
+# Chronos
+
+https://github.com/mesos/chronos
+
+# Azkaban
+
+https://azkaban.github.io/
