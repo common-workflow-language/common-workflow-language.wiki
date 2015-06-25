@@ -1,11 +1,14 @@
 # Taverna
 
+How to make and edit Tool Services in their GUI
 http://dev.mygrid.org.uk/wiki/display/tav250/Tool+service
 http://dev.mygrid.org.uk/wiki/display/tav250/Command
+No description of the tool definition file format exists.
 
 # Galaxy
 
 https://wiki.galaxyproject.org/Admin/Tools/ToolConfigSyntax
+XML; use of embedded Python pulls in Galaxy specific semantics.
 
 # EMBOSS's ACD
 
@@ -24,8 +27,9 @@ https://github.com/openplanets/scape-toolwrapper
 
 # CLIMate
 http://cli-mate.lumc.nl/
-
 https://git.lumc.nl/humgen/cli-mate
+
+The actual ontology is not available for download and the authors have not responded to repeated emails.
 
 # Rabix
 
@@ -48,6 +52,7 @@ https://biodatomics.atlassian.net/wiki/display/BioDTv2DOC/Advanced+Programming
 
 # DiscoveryEnvironment
 from the iPlantCollaborative
+No serialized format for import/export.
 
 # PISE
 http://code.google.com/p/openinquiry/source/browse/trunk/open_inquiry/misc/pise.dtd
