@@ -13,7 +13,8 @@ XML; use of embedded Python pulls in Galaxy specific semantics.
 
 # EMBOSS's ACD
 
-They ship tool definition files with all of their tools.
+They ship tool definition files with all of their tools. Great docs, uses EDAM. Specific to EMBOSS style tools only, though.
+
 http://emboss.sourceforge.net/developers/acd/syntax.html
 
 # IMPACT
@@ -50,6 +51,8 @@ https://projets.pasteur.fr/projects/mobyle/repository/entry/tags/release_1_5_3/D
 https://biodatomics.atlassian.net/wiki/display/BioDTv2DOC/Create+a+Tool
 https://biodatomics.atlassian.net/wiki/display/BioDTv2DOC/Workflow
 https://biodatomics.atlassian.net/wiki/display/BioDTv2DOC/Advanced+Programming
+
+Not opensource.
 
 # DiscoveryEnvironment
 from the iPlantCollaborative
