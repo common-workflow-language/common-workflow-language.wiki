@@ -112,3 +112,7 @@ https://github.com/mesos/chronos
 # Azkaban
 
 https://azkaban.github.io/
+
+# Apache NiFi
+
+https://nifi.apache.org/docs/nifi-docs/html/overview.html
