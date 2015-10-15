@@ -116,3 +116,8 @@ https://azkaban.github.io/
 # Apache NiFi
 
 https://nifi.apache.org/docs/nifi-docs/html/overview.html
+
+# flowr (R-based)
+
+http://docs.flowr.space/
+https://github.com/sahilseth/flowr
