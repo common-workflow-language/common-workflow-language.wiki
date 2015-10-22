@@ -1,4 +1,4 @@
-This list is a work in progress.
+See also: https://github.com/pditommaso/awesome-pipeline
 
 # Taverna
 
