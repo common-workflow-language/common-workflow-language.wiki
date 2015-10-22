@@ -121,3 +121,9 @@ https://nifi.apache.org/docs/nifi-docs/html/overview.html
 
 http://docs.flowr.space/
 https://github.com/sahilseth/flowr
+
+# Mistral
+
+https://github.com/arteria-project
+https://wiki.openstack.org/wiki/Mistral#What_is_Mistral.3F
+https://wiki.openstack.org/wiki/Mistral/DSLv2
