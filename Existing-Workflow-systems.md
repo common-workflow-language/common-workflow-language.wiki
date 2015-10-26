@@ -127,3 +127,7 @@ https://github.com/sahilseth/flowr
 https://github.com/arteria-project
 https://wiki.openstack.org/wiki/Mistral#What_is_Mistral.3F
 https://wiki.openstack.org/wiki/Mistral/DSLv2
+
+# nipype
+
+http://nipy.org/nipype/
