@@ -1,8 +1,8 @@
 * [[cwltool (reference implementation)]]
 * [[Rabix]]
 * [[Arvados]]
+* [[Galaxy]]
 * [[Parallel Recipes]]
 * [[Toil]]
 * [[Airflow]]
-
-
+* [[cwl2script]]
