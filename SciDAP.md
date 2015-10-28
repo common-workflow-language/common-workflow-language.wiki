@@ -1,1 +1,1 @@
-https://github.com/SciDAP/scidap
+CWL support in [Airflow](https://github.com/airbnb/airflow) is supported by [SciDAP](https://github.com/SciDAP/scidap) project.
