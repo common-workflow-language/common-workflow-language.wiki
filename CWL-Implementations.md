@@ -4,5 +4,6 @@
 * [[Galaxy]]
 * [[Parallel Recipes]]
 * [[Toil]]
+* [[CancerCollaboratory]]
 * [[Airflow]]
 * [[cwl2script]]
