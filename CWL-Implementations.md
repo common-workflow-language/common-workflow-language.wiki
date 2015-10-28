@@ -5,5 +5,5 @@
 * [[Parallel Recipes]]
 * [[Toil]]
 * [[CancerCollaboratory]]
-* [[Airflow]]
+* [[SciDAP]]
 * [[cwl2script]]
