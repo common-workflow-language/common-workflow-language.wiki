@@ -1,4 +1,7 @@
-# [Arvados](http://arvados.org)
+# Running CWL on Arvados
+See [Running Common Workflow Language (CWL) workflows on Arvados](https://dev.arvados.org/projects/arvados/wiki/Running_Common_Workflow_Language_%28CWL%29_workflows_on_Arvados)
+
+# [About Arvados](http://arvados.org)
 <img align="right" src="http://i.imgur.com/niVZ8Qx.png">
 The Arvados Project  is an open-source bioinformatics data analysis platform, funded by Boston-based startup [Curoverse](https://curoverse.com/). It's designed to be scalable, working on local and cloud-based systems.
 
