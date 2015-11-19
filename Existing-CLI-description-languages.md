@@ -77,3 +77,11 @@ https://github.com/SensePlatform/sense-engine
 Not used as wrapper in any tool, but seems to be a rather general CLI description language, used to generate the man pages for commandline tools, etc.
 
 http://www.docbook.org/tdg51/en/html/cmdsynopsis.html
+
+# docopt
+
+http://docopt.org/
+
+# Biopieces
+
+http://maasha.github.io/biopieces/
