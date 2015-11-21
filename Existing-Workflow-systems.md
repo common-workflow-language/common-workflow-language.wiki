@@ -155,3 +155,7 @@ https://github.com/Ensembl/ensembl-hive
 # QuickNGS
 
 http://bifacility.uni-koeln.de/quickngs/web
+
+# GenePattern
+
+http://www.broadinstitute.org/cancer/software/genepattern/
