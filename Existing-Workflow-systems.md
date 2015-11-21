@@ -146,3 +146,7 @@ http://pcingola.github.io/BigDataScript/
 # Omics Pipe
 
 http://sulab.scripps.edu/omicspipe/
+
+# Ensembl Hive
+
+https://github.com/Ensembl/ensembl-hive
