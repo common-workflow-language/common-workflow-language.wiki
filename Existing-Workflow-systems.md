@@ -144,9 +144,14 @@ https://github.com/maasha/BioDSL
 http://pcingola.github.io/BigDataScript/
 
 # Omics Pipe
+Uses Ruffus
 
 http://sulab.scripps.edu/omicspipe/
 
 # Ensembl Hive
 
 https://github.com/Ensembl/ensembl-hive
+
+# QuickNGS
+
+http://bifacility.uni-koeln.de/quickngs/web
