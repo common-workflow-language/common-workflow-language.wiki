@@ -163,3 +163,7 @@ http://www.broadinstitute.org/cancer/software/genepattern/
 # Chipster
 
 http://chipster.csc.fi/
+
+# The Genome Modeling System
+
+https://github.com/genome/gms
