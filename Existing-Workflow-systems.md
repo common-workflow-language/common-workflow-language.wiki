@@ -142,3 +142,7 @@ https://github.com/maasha/BioDSL
 # BigDataScript
 
 http://pcingola.github.io/BigDataScript/
+
+# Omics Pipe
+
+http://sulab.scripps.edu/omicspipe/
