@@ -176,3 +176,8 @@ https://github.com/joergen7/cuneiform
 
 http://www.ncbi.nlm.nih.gov/pubmed/22809419
 http://webapp.cabgrid.res.in/biocomp/Anvaya/ANVAYA_Main.html#HOWTO_INSTALL_ANVAYA
+
+# Makeflow
+
+http://ccl.cse.nd.edu/software/makeflow/
+
