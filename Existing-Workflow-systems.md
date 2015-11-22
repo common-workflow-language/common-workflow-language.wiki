@@ -167,3 +167,7 @@ http://chipster.csc.fi/
 # The Genome Modeling System
 
 https://github.com/genome/gms
+
+# Cuneiform, A Functional Workflow Language
+
+https://github.com/joergen7/cuneiform
