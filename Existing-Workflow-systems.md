@@ -171,3 +171,8 @@ https://github.com/genome/gms
 # Cuneiform, A Functional Workflow Language
 
 https://github.com/joergen7/cuneiform
+
+# Anvaya
+
+http://www.ncbi.nlm.nih.gov/pubmed/22809419
+http://webapp.cabgrid.res.in/biocomp/Anvaya/ANVAYA_Main.html#HOWTO_INSTALL_ANVAYA
