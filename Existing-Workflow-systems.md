@@ -184,3 +184,11 @@ http://ccl.cse.nd.edu/software/makeflow/
 # Airavata
 
 http://airavata.apache.org/
+
+# Pyflow
+
+https://github.com/Illumina/pyflow
+
+# Clusterflow
+
+https://github.com/ewels/clusterflow
