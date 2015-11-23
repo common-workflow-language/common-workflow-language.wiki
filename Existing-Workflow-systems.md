@@ -1,4 +1,6 @@
 See also: https://github.com/pditommaso/awesome-pipeline
+# CloudSlang
+http://www.cloudslang.io/
 
 # Taverna
 
