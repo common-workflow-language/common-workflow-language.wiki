@@ -19,6 +19,7 @@ https://oozie.apache.org/
 # DNANexus
 
 https://wiki.dnanexus.com/API-Specification-v1.0.0/IO-and-Run-Specifications#
+
 https://wiki.dnanexus.com/API-Specification-v1.0.0/Workflows-and-Analyses#
 
 # BioDT
@@ -95,6 +96,7 @@ https://github.com/airbnb/airflow
 # Cosmos
 
 https://cosmos.hms.harvard.edu/documentation/index.html
+
 http://bioinformatics.oxfordjournals.org/content/early/2014/07/24/bioinformatics.btu385.full [paper]
 
 # Pinball
@@ -120,12 +122,15 @@ https://nifi.apache.org/docs/nifi-docs/html/overview.html
 # flowr (R-based)
 
 http://docs.flowr.space/
+
 https://github.com/sahilseth/flowr
 
 # Mistral
 
 https://github.com/arteria-project
+
 https://wiki.openstack.org/wiki/Mistral#What_is_Mistral.3F
+
 https://wiki.openstack.org/wiki/Mistral/DSLv2
 
 # nipype
@@ -175,6 +180,7 @@ https://github.com/joergen7/cuneiform
 # Anvaya
 
 http://www.ncbi.nlm.nih.gov/pubmed/22809419
+
 http://webapp.cabgrid.res.in/biocomp/Anvaya/ANVAYA_Main.html#HOWTO_INSTALL_ANVAYA
 
 # Makeflow
@@ -196,5 +202,6 @@ https://github.com/ewels/clusterflow
 # Unipro UGENE
 
 http://ugene.net/
+
 https://dx.doi.org/10.7717/peerj.644
 
