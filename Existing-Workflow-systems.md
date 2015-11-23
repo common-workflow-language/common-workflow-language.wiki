@@ -192,3 +192,9 @@ https://github.com/Illumina/pyflow
 # Clusterflow
 
 https://github.com/ewels/clusterflow
+
+# Unipro UGENE
+
+http://ugene.net/
+https://dx.doi.org/10.7717/peerj.644
+
