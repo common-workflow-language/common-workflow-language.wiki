@@ -30,6 +30,10 @@ http://www.myexperiment.org/
 
 https://www.synapse.org/
 
+# BioCatalogue
+
+https://www.biocatalogue.org/
+
 Bonus article:
 
 http://openresearchsoftware.metajnl.com/article/10.5334/jors.bv/
