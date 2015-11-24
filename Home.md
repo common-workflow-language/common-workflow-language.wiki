@@ -7,3 +7,5 @@ Welcome to the common-workflow-language wiki!
 [[Existing Workflow systems]]
 
 [[Related ontologies]]
+
+[[Tool registries]]
