@@ -38,6 +38,10 @@ https://www.biocatalogue.org/
 
 http://seqanswers.com/wiki/Special:BrowseData
 
+# DataONE
+
+https://www.dataone.org/software_tools_catalog
+
 Bonus article:
 
 http://openresearchsoftware.metajnl.com/article/10.5334/jors.bv/
