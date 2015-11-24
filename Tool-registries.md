@@ -34,6 +34,10 @@ https://www.synapse.org/
 
 https://www.biocatalogue.org/
 
+# SeqWiki
+
+http://seqanswers.com/wiki/Special:BrowseData
+
 Bonus article:
 
 http://openresearchsoftware.metajnl.com/article/10.5334/jors.bv/
