@@ -26,6 +26,10 @@ https://toolshed.g2.bx.psu.edu/
 
 http://www.myexperiment.org/
 
+# Synapse
+
+https://www.synapse.org/
+
 Bonus article:
 
 http://openresearchsoftware.metajnl.com/article/10.5334/jors.bv/
