@@ -20,4 +20,4 @@ http://omictools.com/
 
 Bonus article:
 
-openresearchsoftware.metajnl.com/article/10.5334/jors.bv/
+http://openresearchsoftware.metajnl.com/article/10.5334/jors.bv/
