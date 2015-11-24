@@ -18,6 +18,10 @@ http://bio.tools
 
 http://omictools.com/
 
+# Galaxy Toolshed
+
+https://toolshed.g2.bx.psu.edu/
+
 Bonus article:
 
 http://openresearchsoftware.metajnl.com/article/10.5334/jors.bv/
