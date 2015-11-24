@@ -22,6 +22,10 @@ http://omictools.com/
 
 https://toolshed.g2.bx.psu.edu/
 
+# My Experiment
+
+http://www.myexperiment.org/
+
 Bonus article:
 
 http://openresearchsoftware.metajnl.com/article/10.5334/jors.bv/
