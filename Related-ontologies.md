@@ -26,8 +26,8 @@ http://openprovenance.org/
 
 * "earl": "http://www.w3.org/ns/earl#"
 * "duv": "http://www.w3.org/TR/vocab-duv/"
-* "foaf": "http://xmlns.com/foaf/0.1/"
-* "doap": "http://usefulinc.com/ns/doap"
+* "foaf": [friend of a friend](http://xmlns.com/foaf/0.1/)
+* "doap": [Description of a Project](http://usefulinc.com/ns/doap)
 * "adms": [Asset Description Metadata Schema - Application Profile(ADMS-AP)](http://purl.org/adms/)
 * "admssw": [Asset Description Metadata Schema for Software (ADMS.SW)](http://purl.org/adms/sw/)
 
@@ -72,7 +72,9 @@ adms:Asset
     doap:specification: "http://common-workflow-language.github.io/draft-3/"
     doap:release: "cwl:draft-3.dev2"
     doap:homepage: "https://github.com/common-workflow-language/workflows/blob/master/tools/STAR.cwl"
-    doap:GitRepository: "https://github.com/common-workflow-language/workflows"
+    doap:repository:
+      - doap:GitRepository:
+        doap:location: "https://github.com/common-workflow-language/workflows"
     doap:maintainer:
       foaf:Person:
         foaf:openid: ""
