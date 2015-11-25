@@ -46,6 +46,6 @@ Bonus article:
 
 http://openresearchsoftware.metajnl.com/article/10.5334/jors.bv/
 
-# MEMBRANE
+# Membrane
 
 http://www.service-repository.com/
