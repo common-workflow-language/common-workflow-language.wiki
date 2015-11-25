@@ -1,6 +1,4 @@
 See also: https://github.com/pditommaso/awesome-pipeline
-# CloudSlang
-http://www.cloudslang.io/
 
 # Taverna
 
@@ -207,3 +205,6 @@ http://ugene.net/
 
 https://dx.doi.org/10.7717/peerj.644
 
+# CloudSlang
+
+http://www.cloudslang.io/
