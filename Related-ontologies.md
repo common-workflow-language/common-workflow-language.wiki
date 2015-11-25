@@ -32,6 +32,7 @@ http://openprovenance.org/
 * "admssw": [Asset Description Metadata Schema for Software (ADMS.SW)](http://purl.org/adms/sw/)
 
 Note: http://packages.qa.debian.org/packagename has a corresponding RDF/XML 
+http://packages.qa.debian.org/b/bowtie.rdf
 
 Example:
 ```yaml
