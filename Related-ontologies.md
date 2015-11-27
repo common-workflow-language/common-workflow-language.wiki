@@ -24,12 +24,22 @@ http://openprovenance.org/
 
 # Ontologies that might be used in CWL Metadata
 
+Document related:
 * "earl": "http://www.w3.org/ns/earl#"
 * "duv": "http://www.w3.org/TR/vocab-duv/"
 * "foaf": [friend of a friend](http://xmlns.com/foaf/0.1/)
 * "doap": [Description of a Project](http://usefulinc.com/ns/doap)
 * "adms": [Asset Description Metadata Schema - Application Profile(ADMS-AP)](http://purl.org/adms/)
 * "admssw": [Asset Description Metadata Schema for Software (ADMS.SW)](http://purl.org/adms/sw/)
+
+Articles publications 
+* http://purl.org/spar/cito/
+* http://purl.org/spar/fabio/
+
+Biology:
+* http://www.uniprot.org/core/
+* http://rdf.wwpdb.org/schema/pdbx-v40.owl#
+* [Atlas RDF schema](https://www.ebi.ac.uk/fgpt/ontologies/gxaterms.html)
 
 Note: http://packages.qa.debian.org/packagename has a corresponding RDF/XML 
 http://packages.qa.debian.org/b/bowtie.rdf
