@@ -208,3 +208,7 @@ https://dx.doi.org/10.7717/peerj.644
 # CloudSlang
 
 http://www.cloudslang.io/
+
+# Stacks
+
+http://catchenlab.life.illinois.edu/stacks/
