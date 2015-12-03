@@ -65,6 +65,12 @@ http://nextflow.io
 
 http://github.com/spotify/luigi
 
+# SciLuigi
+
+Helper library built on top of Luigi to ease development of Scientific workflows in Luigi:
+
+http://github.com/samuell/sciluigi
+
 # GATK Queue
 
 https://www.broadinstitute.org/gatk/guide/topic?name=queue
