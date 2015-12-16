@@ -1,5 +1,9 @@
 See also: https://github.com/pditommaso/awesome-pipeline
 
+# Arvados
+
+http://arvados.org
+
 # Taverna
 
 http://www.taverna.org.uk/
