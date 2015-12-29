@@ -226,3 +226,7 @@ http://catchenlab.life.illinois.edu/stacks/
 # Leaf
 
 http://www.francesconapolitano.it/leaf/index.html
+
+# omictools
+
+https://github.com/ncbi/sra-tools
