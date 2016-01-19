@@ -230,3 +230,11 @@ http://www.francesconapolitano.it/leaf/index.html
 # omictools
 
 http://omictools.com/
+
+# Job Description Language
+
+The Job Description Language (JDL) is a high-level, user-oriented language based on Condor
+classified advertisements (classads) for describing jobs and aggregates of jobs such as Direct Acyclic
+Graphs (DAG) and Collections. 
+
+https://edms.cern.ch/ui/file/590869/1/WMS-JDL.pdf
