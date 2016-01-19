@@ -85,3 +85,11 @@ http://docopt.org/
 # Biopieces
 
 http://maasha.github.io/biopieces/
+
+# Common Tool Description / Common Tool Descriptor
+
+Used by all http://www.seqan.de applications; from OpenMS?
+
+http://www.slideshare.net/AustralianBioinformatics/bridging-the-gap-enabling-top-research-in-translational-research/51
+https://www.knime.org/files/kos-11/CADD_GenericNodes.pdf#page=15
+http://ceur-ws.org/Vol-993/paper9.pdf
