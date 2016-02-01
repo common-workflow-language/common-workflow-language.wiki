@@ -1,4 +1,4 @@
-This is a review of possible distro-agnostic non-root solutions to worflow execution isolation.
+This is a review of possible distro-agnostic non-root solutions to workflow execution isolation.
 
 The broad idea is to provide Docker-style isolation and reproducibility in places where:
 
@@ -29,3 +29,13 @@ There is also Heng Li's [proot.pl](https://github.com/lh3/proot-wrapper/blob/mas
 And we go down the rabbit hole....
 
 Fakechroot allows one to use chroot with fakeroot.
+
+As a normal user one can do:
+
+   fakechroot fakeroot debootstrap sid /tmp/rootfs
+
+
+CWL Usage
+---------
+
+The overall picture would involve a drop-in replacement for a dockerised tool container based upon userspace containers on systems where these are either forbidden, or impractical. I envision implementing a pythonic wrapper to one of these systems, and wrapping this within cwltool.
