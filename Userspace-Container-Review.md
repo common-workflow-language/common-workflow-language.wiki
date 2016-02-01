@@ -8,6 +8,10 @@ The broad idea is to provide Docker-style isolation and reproducibility in place
 
 The main use case for this is on large HPC installations, often running old CentOS or similar, and with limited or no ability for users to install or request installation of new software.
 
+Authors:
+
+ - @kdmurray91
+ - @mr-c
 
 Candidates:
 -----------
