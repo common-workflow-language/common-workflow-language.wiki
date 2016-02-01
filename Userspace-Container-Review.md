@@ -34,8 +34,23 @@ As a normal user one can do:
 
    fakechroot fakeroot debootstrap sid /tmp/rootfs
 
+Docker image integration
+-------------------------
+
+It is possible to export a rootfs tarball from a running docker container. This is as "easy" as:
+
+```
+docker run -it --name thingy-container thingy-image
+docker export thingy-container > thingy.tar
+mkdir /path/to/thingy-rootfs
+tar xvf thingy.tar -C /path/to/thingy-rootfs
+fakechroot fakeroot chroot  /path/to/thingy-rootfs /bin/bash
+```
+
+TODO: investigate if this kind of export is possible straight from an image, and ideally straight from something like the docker registry or quay.io. The [OpenContainer format](http://blog.docker.com/2015/07/open-container-format-progress-report/) could be interesting in this regard also. But all we need is a tarball of the filesystem.
 
 CWL Usage
 ---------
 
 The overall picture would involve a drop-in replacement for a dockerised tool container based upon userspace containers on systems where these are either forbidden, or impractical. I envision implementing a pythonic wrapper to one of these systems, and wrapping this within cwltool.
+
