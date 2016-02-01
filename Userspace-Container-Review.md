@@ -16,4 +16,8 @@ Authors:
 Candidates:
 -----------
  
- - [PRoot](proot.me)
+### [PRoot](proot.me)
+
+Proot is a userspace implementation of chroot and associated tools. It allows purely-userspace chroot-ing into a pre-build root dir, e.g. one created using `fakeroot debootstrap`.
+
+There is also Heng Li's [proot.pl](https://github.com/lh3/proot-wrapper/blob/master/proot.pl), which wraps some parts of the process nicely (e.g. things like sanitizing PATH).
