@@ -43,7 +43,7 @@ It is possible to export a rootfs tarball from a running docker container. This 
 ID=$(docker run -idt diblab/khmer)
 docker export ${ID} > khmer-docker.tar
 docker kill ${ID}
-docker rm ${ID}
+docker rm -f ${ID}
 mkdir khmer-docker
 tar xf khmer-docker.tar -C khmer-docker
 ```
