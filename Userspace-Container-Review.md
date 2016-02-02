@@ -40,11 +40,11 @@ Docker image integration
 It is possible to export a rootfs tarball from a running docker container. This is as "easy" as:
 
 ```
-docker run -it --name thingy-container thingy-image
-docker export thingy-container > thingy.tar
-mkdir /path/to/thingy-rootfs
-tar xvf thingy.tar -C /path/to/thingy-rootfs
-fakechroot fakeroot chroot  /path/to/thingy-rootfs /bin/bash
+ID=$(docker run -idt diblab/khmer)
+docker export ${ID} > khmer-docker.tar
+mkdir khmer-docker
+tar xf khmer-docker.tar -C khmer-docker
+fakechroot fakeroot chroot khmer-docker /bin/bash
 ```
 
 TODO: investigate if this kind of export is possible straight from an image, and ideally straight from something like the docker registry or quay.io. The [OpenContainer format](http://blog.docker.com/2015/07/open-container-format-progress-report/) could be interesting in this regard also. But all we need is a tarball of the filesystem.
