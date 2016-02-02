@@ -42,9 +42,10 @@ It is possible to export a rootfs tarball from a running docker container. This 
 ```
 ID=$(docker run -idt diblab/khmer)
 docker export ${ID} > khmer-docker.tar
+docker kill ${ID}
+docker rm ${ID}
 mkdir khmer-docker
 tar xf khmer-docker.tar -C khmer-docker
-fakechroot fakeroot chroot khmer-docker /bin/bash
 ```
 
 TODO: investigate if this kind of export is possible straight from an image, and ideally straight from something like the docker registry or quay.io. The [OpenContainer format](http://blog.docker.com/2015/07/open-container-format-progress-report/) could be interesting in this regard also. But all we need is a tarball of the filesystem.
