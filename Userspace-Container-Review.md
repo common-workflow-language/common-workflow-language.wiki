@@ -70,3 +70,25 @@ Roadmap
     - pull straight from docker hub/registry/quay.io?
 3. Implement an orchestrator of the setup/run/teardown cycle for userspace containers, aiming at CWL feature parity with Docker.
 4. Determine optimal cluster-based CWL implementation for this behaviour, or write into spec as an optional extension?
+
+Progress
+--------
+
+### Getting userspace containers working on ancient RHEL
+
+It looks that proot is the best option across all systems. Fakeroot/fakechroot and friends have system dependencies and I coudn't get them working on RHEL 6.
+
+What I got to work on raijin.nci.org.au (Running RHEL 6):
+
+```bash
+wget -O ~/bin/proot http://portable.proot.me/proot-x86_64
+chmod +x ~/bin/proot
+mkdir containers
+cd containers
+mkdir debian-sid
+wget -O debian-sid-rootfs.tar.xz https://github.com/tianon/docker-brew-debian/raw/0a2d20ca8e26f7bf6a5cc3ce2727eb6cc1894ef9/unstable/rootfs.tar.xz
+tar xvf debian-sid-rootfs.tar.xz -C debian-sid
+proot -S debian-sid
+# now within container
+apt-get update && apt-get upgrade && apt-get install vim
+```
