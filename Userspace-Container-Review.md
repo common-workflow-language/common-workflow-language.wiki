@@ -94,6 +94,18 @@ proot -S debian-sid
 apt-get update && apt-get upgrade && apt-get install vim
 ```
 
+Gitter snippets
+---------------
+LUSTRE FS locking:
+
+> @kdmurray91 yeah. Just be aware that if localflock is in operation then software uses locking, assumes it's fully consistent - but you don't really have that (only consistent on each node). So always potential for weird behavior if a workflow uses same dirs/files from different nodes on a localflock FS. Various weird bugs in workflows related to non-deterministic clashes at the FS level, not due to the workflow or workflow engine.
+
+> @dctrud @kdmurray91 so in terms of CWL semantics, the tool is disallowed from modify anything other than the designated output directory ($PWD), the designated temporary directory ($TMPDIR) and the system temporary directory (/tmp)
+
+> <kdmurray91> The other thing worth noting is that proot -R/-S does some magic with binds that may include certain paths (e.g. $HOME) that shouldn't be bound for CWL purposes. It may be worth wrapping proot.
+
+
+
 The links
 ---------
 
