@@ -93,3 +93,20 @@ proot -S debian-sid
 # now within container
 apt-get update && apt-get upgrade && apt-get install vim
 ```
+
+The links
+---------
+
+The below are links of interest or possible interest. No guarantee of relevance or correctness.
+
+
+- https://pypi.python.org/pypi/sandboxlib/0.3.1
+- http://ivoire.dinauz.org/blog/post/2013/11/21/Pretending-to-be-root-inside-PRoot
+- https://github.com/CodethinkLabs/sandboxlib
+- https://unix.stackexchange.com/questions/6433/how-to-jail-a-process-without-being-root
+- http://chdir.org/~nico/seccomp-nurse/
+- http://fakeroot-ng.lingnu.com/index.php/Home_Page
+- https://github.com/appc/spec/
+- https://stackoverflow.com/questions/4249063/run-an-untrusted-c-program-in-a-sandbox-in-linux-that-prevents-it-from-opening-f
+- https://git.gnome.org/browse/linux-user-chroot/tree/
+- http://wiki.baserock.org/
