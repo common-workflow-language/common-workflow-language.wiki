@@ -109,6 +109,12 @@ https://cosmos.hms.harvard.edu/documentation/index.html
 
 http://bioinformatics.oxfordjournals.org/content/early/2014/07/24/bioinformatics.btu385.full [paper]
 
+Cosmos2
+
+https://github.com/LPM-HMS/COSMOS2
+
+http://cosmos.hms.harvard.edu/COSMOS2/
+
 # Pinball
 
 https://github.com/pinterest/pinball
