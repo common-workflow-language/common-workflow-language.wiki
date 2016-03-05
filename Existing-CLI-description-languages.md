@@ -101,3 +101,7 @@ https://www.knime.org/files/ugm2013_talks/knime_ugm_2013_knutreinert_final.pdf
 https://www.knime.org/files/kos-11/CADD_GenericNodes.pdf#page=15
 
 http://ceur-ws.org/Vol-993/paper9.pdf
+
+# AlgoRun
+
+http://algorun.org/documentation
