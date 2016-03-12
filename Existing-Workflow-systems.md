@@ -244,3 +244,8 @@ classified advertisements (classads) for describing jobs and aggregates of jobs 
 Graphs (DAG) and Collections. 
 
 https://edms.cern.ch/ui/file/590869/1/WMS-JDL.pdf
+
+# YAWL: yet another workflow language
+
+http://dx.doi.org/10.1016/j.is.2004.02.002
+http://www.yawlfoundation.org/
