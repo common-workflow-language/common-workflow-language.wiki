@@ -1,7 +1,9 @@
 1. [Install the CWL reference implementation](https://github.com/common-workflow-language/cwltool)
 2. Download the specification
 
- `git clone https://github.com/common-workflow-language/common-workflow-language.git`
+ ```
+ git clone https://github.com/common-workflow-language/common-workflow-language.git
+ ```
 3. Look at a simple CWL workflow description
 
  ```
