@@ -18,7 +18,7 @@
 4. Run the simple workflow
 
  ```
- cwltool revsort.cwl revsort-job.json 
+ cwltool --no-container revsort.cwl revsort-job.json 
  less output.txt # should be reversed & sorted
  ```
  Congratulations -- you have run your first CWL workflow!
