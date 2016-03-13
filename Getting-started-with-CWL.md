@@ -19,3 +19,4 @@
  cwltool revsort.cwl revsort-job.json 
  less output.txt # should be reversed & sorted
  ```
+ Congratulations -- you have run your first CWL workflow!
