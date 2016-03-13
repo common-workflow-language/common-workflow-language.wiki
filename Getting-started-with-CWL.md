@@ -1,4 +1,10 @@
 1. [Install the CWL reference implementation](https://github.com/common-workflow-language/cwltool)
+
+ If you haven't used `pip` before you will likely need to add the destination directory to your PATH:
+ ```
+ export PATH=${PATH}:~/.local/bin/ # fixes it now 
+ echo 'export PATH=${PATH}:~/.local/bin/' >> ~/.bashrc # and fixes it the next time you log in
+ ```
 2. Download the specification
 
  ```
