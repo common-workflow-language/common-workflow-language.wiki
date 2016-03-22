@@ -14,7 +14,6 @@ $namespaces:
   foaf: http://xmlns.com/foaf/0.1/
   doap: http://usefulinc.com/ns/doap#
   adms: http://www.w3.org/ns/adms#
-
 $schemas:
 - http://xmlns.com/foaf/spec/20140114.rdf
 - http://usefulinc.com/ns/doap#
@@ -25,7 +24,6 @@ adms:includedAsset:
   foaf:publications:
   - id: http://doi.org/10.12688/f1000research.6924.1
   - id: http://arxiv.org/abs/1203.4802
-
 adms:includedAsset:
   doap:name: "SeqAn"
   foaf:publications:
@@ -33,13 +31,10 @@ adms:includedAsset:
 ```
 
 What if the citation is only appropriate if a particular command line option is used? Easy, move the citation within the tool definition to that command line option.
-
 ```
 TODO, add example here
 ```
 
 Credits:
 
-Initial work on CWL metadata by [Andrey Kartashov](https://github.com/portah)
-Linked data support in the CWL reference implementation by [Peter Amstutz](https://github.com/tetron)
-Citation feature inspired by the [Galaxy Project](https://docs.google.com/presentation/d/114yvrK0Veasc_ns_rg484j2xxRi1h7wNlU2XKONuUqY/edit#slide=id.g361e343a7_00), first implemented at 2014 BOSC codefest by John Chilton, Michael Crusoe, Peter Cock, Daniel Blankenberg, Matt Shirley.
+Initial work on CWL metadata by [Andrey Kartashov](https://github.com/portah). Linked data support in the CWL reference implementation by [Peter Amstutz](https://github.com/tetron). Citation feature inspired by the [Galaxy Project](https://docs.google.com/presentation/d/114yvrK0Veasc_ns_rg484j2xxRi1h7wNlU2XKONuUqY/edit#slide=id.g361e343a7_00), first implemented at 2014 BOSC codefest by John Chilton, Michael Crusoe, Peter Cock, Daniel Blankenberg, Matt Shirley.
