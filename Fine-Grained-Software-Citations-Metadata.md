@@ -1,6 +1,6 @@
 CWL's linked data functionality can be used to show how to cite the software being described in a CWL tool description.
 
-Linked data means we aren't making up our own vocabulary to describe things. In the example below we use a single vocabulary: schema.org.
+Linked data means we aren't making up our own vocabulary to describe things. In the example below we use a single vocabulary: [schema.org](http://schema.org/).
 
 Example. Note that two publications from the main authors are included and a publication for a third-party library.
 
