@@ -1,6 +1,6 @@
 CWL's linked data functionality can be used to show how to cite the software being described in a CWL tool description.
 
-Linked data means we aren't making up our own vocabulary to describe things. In the example below we use three existing vocabularies, [FOAF](https://en.wikipedia.org/wiki/FOAF_(ontology)) to describe enties, [DOAP](https://en.wikipedia.org/wiki/DOAP) to describe software projects, and [ADMS](https://www.w3.org/TR/vocab-adms/) which links the two.
+Linked data means we aren't making up our own vocabulary to describe things. In the example below we use a single vocabulary: schema.org.
 
 Example, [inspired by from bedtools-genomecov.cwl](https://github.com/common-workflow-language/workflows/blob/master/tools/bedtools-genomecov.cwl). Note that two publications from the main authors are included and a publication for a third-party library.
 
@@ -10,23 +10,17 @@ cwlVersion: cwl:draft-3
 class: CommandLineTool
 
 $namespaces:
-  foaf: http://xmlns.com/foaf/0.1/
-  doap: http://usefulinc.com/ns/doap#
-  adms: http://www.w3.org/ns/adms#
+  schema: http://schema.org/
 $schemas:
-- http://xmlns.com/foaf/spec/20140114.rdf
-- http://usefulinc.com/ns/doap#
-- http://www.w3.org/ns/adms#
+- http://schema.org/docs/schema_org_rdfa.html
 
-adms:includedAsset:
-  doap:name: "khmer"
-  foaf:publications:
-  - id: http://doi.org/10.12688/f1000research.6924.1
-  - id: http://arxiv.org/abs/1203.4802
-adms:includedAsset:
-  doap:name: "SeqAn"
-  foaf:publications:
-  - id: http://doi.org/10.1186/1471-2105-9-11
+schema:publication:
+- class: schema:ScholarlyArticle
+  id: http://doi.org/10.12688/f1000research.6924.1
+- class: schema:ScholarlyArticle
+  id: http://arxiv.org/abs/1203.4802
+- class: schema:ScholarlyArticle
+  id: http://doi.org/10.1186/1471-2105-9-11
 
 [rest of command line description]
 ```
