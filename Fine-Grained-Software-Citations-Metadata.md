@@ -37,7 +37,8 @@ TODO:
 
 1. Simple script to extract citations from CWL tool descriptions 
 2. Bibtex export for the above
-3. Example of real-world fine-grained citation
+3. Give example of real-world fine-grained citation
+4. Give example of tool outputting CWL compatible metadata at run time
 
 Credits:
 
