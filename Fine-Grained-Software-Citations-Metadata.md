@@ -2,7 +2,7 @@ CWL's linked data functionality can be used to show how to cite the software bei
 
 Linked data means we aren't making up our own vocabulary to describe things. In the example below we use a single vocabulary: schema.org.
 
-Example, [inspired by from bedtools-genomecov.cwl](https://github.com/common-workflow-language/workflows/blob/master/tools/bedtools-genomecov.cwl). Note that two publications from the main authors are included and a publication for a third-party library.
+Example. Note that two publications from the main authors are included and a publication for a third-party library.
 
 ```
 #!/usr/bin/env cwl-runner
