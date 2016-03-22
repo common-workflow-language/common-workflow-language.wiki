@@ -1,6 +1,9 @@
+TODO:
+1. Simple script to extract citations from CWL tool descriptions 
+2. Bibtex export for the above
+
 Example, [inspired by from bedtools-genomecov.cwl](https://github.com/common-workflow-language/workflows/blob/master/tools/bedtools-genomecov.cwl)
 
-Overall citations
 ```
 #!/usr/bin/env cwl-runner
 cwlVersion: cwl:draft-3
