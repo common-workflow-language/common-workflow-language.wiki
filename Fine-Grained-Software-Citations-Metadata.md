@@ -28,6 +28,8 @@ adms:includedAsset:
   doap:name: "SeqAn"
   foaf:publications:
   - id: http://doi.org/10.1186/1471-2105-9-11
+
+[rest of command line description]
 ```
 
 What if the citation is only appropriate if a particular command line option is used? Easy, move the citation within the tool definition to that command line option.
