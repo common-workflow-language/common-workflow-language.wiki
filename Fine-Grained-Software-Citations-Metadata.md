@@ -1,22 +1,11 @@
-Example, [adapted from bedtools-genomecov.cwl](https://github.com/common-workflow-language/workflows/blob/master/tools/bedtools-genomecov.cwl)
+Example, [inspired by from bedtools-genomecov.cwl](https://github.com/common-workflow-language/workflows/blob/master/tools/bedtools-genomecov.cwl)
 
-Overall citation
+Overall citations
 ```
-adms:includedAsset:
-  doap:name: "bedtools"
-  foaf:publications:
-  - id: urn:pmid:20110278
-    foaf:title: "Aaron R. Quinlan, Ira M. Hall (2010) BEDTools: a flexible suite of utilities for comparing genomic features. Bioinformatics, 26(6) 841-842, http://dx.doi.org/10.1093/bioinformatics/btq033"
-    foaf:homepage: "http://bioinformatics.oxfordjournals.org/content/26/6/841"
-```
+#!/usr/bin/env cwl-runner
+cwlVersion: cwl:draft-3
+class: CommandLineTool
 
-What if the citation is only appropriate if a particular command line option is used? Easy, move the citation within the tool definition to that command line option.
-
-```
-TODO, add example here
-```
-Namespaces used
-```
 $namespaces:
   foaf: http://xmlns.com/foaf/0.1/
   doap: http://usefulinc.com/ns/doap#
@@ -26,11 +15,27 @@ $schemas:
 - http://xmlns.com/foaf/spec/20140114.rdf
 - http://usefulinc.com/ns/doap#
 - http://www.w3.org/ns/adms#
+
+adms:includedAsset:
+  doap:name: "khmer"
+  foaf:publications:
+  - id: http://doi.org/10.12688/f1000research.6924.1
+  - id: http://arxiv.org/abs/1203.4802
+
+adms:includedAsset:
+  doap:name: "SeqAn"
+  foaf:publications:
+  - id: http://doi.org/10.1186/1471-2105-9-11
 ```
 
+What if the citation is only appropriate if a particular command line option is used? Easy, move the citation within the tool definition to that command line option.
+
+```
+TODO, add example here
+```
 
 Credits:
 
-Initial work by [Andrey Kartashov](https://github.com/portah)
-
+Initial work on CWL metadata by [Andrey Kartashov](https://github.com/portah)
 Linked data support in the CWL reference implementation by [Peter Amstutz](https://github.com/tetron)
+Citation feature inspired by the [Galaxy Project](https://docs.google.com/presentation/d/114yvrK0Veasc_ns_rg484j2xxRi1h7wNlU2XKONuUqY/edit#slide=id.g361e343a7_00), first implemented at 2014 BOSC codefest by John Chilton, Michael Crusoe, Peter Cock, Daniel Blankenberg, Matt Shirley.
