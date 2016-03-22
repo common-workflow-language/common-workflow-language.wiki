@@ -31,9 +31,8 @@ adms:includedAsset:
 ```
 
 What if the citation is only appropriate if a particular command line option is used? Easy, move the citation within the tool definition to that command line option.
-```
+
 TODO, add example here
-```
 
 Credits:
 
