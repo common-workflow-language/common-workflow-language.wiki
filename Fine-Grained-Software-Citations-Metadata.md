@@ -1,7 +1,6 @@
-TODO:
+CWL's linked data functionality can be used to show how to cite the software being described in a CWL tool description.
 
-1. Simple script to extract citations from CWL tool descriptions 
-2. Bibtex export for the above
+Linked data means we aren't making up our own vocabulary to describe things. In the example below we use three existing vocabularies, [FOAF](https://en.wikipedia.org/wiki/FOAF_(ontology)) to describe enties, [DOAP](https://en.wikipedia.org/wiki/DOAP) to describe software projects, and [ADMS](https://www.w3.org/TR/vocab-adms/) which links the two.
 
 Example, [inspired by from bedtools-genomecov.cwl](https://github.com/common-workflow-language/workflows/blob/master/tools/bedtools-genomecov.cwl)
 
@@ -34,7 +33,11 @@ adms:includedAsset:
 
 What if the citation is only appropriate if a particular command line option is used? Easy, move the citation within the tool definition to that command line option.
 
-TODO, add example here
+TODO:
+
+1. Simple script to extract citations from CWL tool descriptions 
+2. Bibtex export for the above
+3. Example of real-world fine-grained citation
 
 Credits:
 
