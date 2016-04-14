@@ -256,3 +256,7 @@ http://www.yawlfoundation.org/
 https://projects.eclipse.org/projects/technology.triquetrum
 
 https://github.com/eclipse/triquetrum/
+
+# Kronos
+
+https://github.com/jtaghiyar/kronos
