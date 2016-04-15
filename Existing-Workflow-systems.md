@@ -260,3 +260,9 @@ https://github.com/eclipse/triquetrum/
 # Kronos
 
 https://github.com/jtaghiyar/kronos
+
+# qsubsec
+
+http://doi.org/10.1093/bioinformatics/btv698
+
+https://github.com/alastair-droop/qsubsec
