@@ -266,3 +266,7 @@ https://github.com/jtaghiyar/kronos
 http://doi.org/10.1093/bioinformatics/btv698
 
 https://github.com/alastair-droop/qsubsec
+
+# YesWorkflow
+
+http://yesworkflow.org
