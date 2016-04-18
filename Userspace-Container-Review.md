@@ -34,6 +34,10 @@ As a normal user one can do:
 
    fakechroot fakeroot debootstrap sid /tmp/rootfs
 
+### [psuedo](https://www.yoctoproject.org/tools-resources/projects/pseudo)
+
+
+
 Docker image integration
 -------------------------
 
@@ -88,7 +92,7 @@ mkdir containers
 cd containers
 mkdir debian-sid
 wget -O debian-sid-rootfs.tar.xz https://github.com/tianon/docker-brew-debian/raw/0a2d20ca8e26f7bf6a5cc3ce2727eb6cc1894ef9/unstable/rootfs.tar.xz
-tar xvf debian-sid-rootfs.tar.xz -C debian-sid
+tar xf debian-sid-rootfs.tar.xz -C debian-sid
 proot -S debian-sid
 # now within container
 apt-get update && apt-get upgrade && apt-get install vim
