@@ -270,3 +270,9 @@ https://github.com/alastair-droop/qsubsec
 # YesWorkflow
 
 http://yesworkflow.org
+
+# GWF - Grid WorkFlow
+
+https://github.com/mailund/gwf
+
+http://mailund.github.io/gwf/
