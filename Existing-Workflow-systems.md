@@ -276,3 +276,7 @@ http://yesworkflow.org
 https://github.com/mailund/gwf
 
 http://mailund.github.io/gwf/
+
+# Fireworks
+
+https://pythonhosted.org/FireWorks/
