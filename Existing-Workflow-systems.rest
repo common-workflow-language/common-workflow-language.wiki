@@ -63,4 +63,5 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Fireworks. https://pythonhosted.org/FireWorks/
 #. NGLess https://github.com/luispedro/ngless
 #. pypipegraph https://github.com/TyberiusPrime/pypipegraph
+#. cromwell http://broadinstitute.github.io/cromwell/
 
