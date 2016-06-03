@@ -65,4 +65,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. pypipegraph https://github.com/TyberiusPrime/pypipegraph
 #. Cromwell https://github.com/broadinstitute/cromwell
 #. Dagobah - Simple DAG-based job scheduler in Python. https://github.com/thieman/dagobah
-
+#. sushi https://github.com/uzh/sushi
