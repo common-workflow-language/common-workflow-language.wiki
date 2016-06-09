@@ -66,3 +66,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Cromwell https://github.com/broadinstitute/cromwell
 #. Dagobah - Simple DAG-based job scheduler in Python. https://github.com/thieman/dagobah
 #. sushi https://github.com/uzh/sushi
+#. Clinical Trial Processor - A program for processing clinical trials data.  http://mircwiki.rsna.org/index.php?title=MIRC_CTP
