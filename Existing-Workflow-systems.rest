@@ -69,3 +69,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Clinical Trial Processor - A program for processing clinical trials data.  http://mircwiki.rsna.org/index.php?title=MIRC_CTP
 #. Noodles http://nlesc.github.io/noodles/
 #. Swift http://swift-lang.org/main/
+#. Consonance (runs SeqWare & CWL) https://github.com/Consonance/consonance/wiki
