@@ -70,3 +70,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Noodles http://nlesc.github.io/noodles/
 #. Swift http://swift-lang.org/main/
 #. Consonance (runs SeqWare & CWL) https://github.com/Consonance/consonance/wiki
+#. Dog https://github.com/dogtools/dog
