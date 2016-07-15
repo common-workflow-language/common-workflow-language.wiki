@@ -47,7 +47,7 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Makeflow http://ccl.cse.nd.edu/software/makeflow/
 #. Airavata http://airavata.apache.org/
 #. Pyflow https://github.com/Illumina/pyflow
-#. Clusterflow https://github.com/ewels/clusterflow
+#. Cluster Flow http://clusterflow.io
 #. Unipro UGENE http://ugene.net/ https://dx.doi.org/10.7717/peerj.644
 #. CloudSlang http://www.cloudslang.io/
 #. Stacks http://catchenlab.life.illinois.edu/stacks/
