@@ -71,3 +71,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Swift http://swift-lang.org/main/
 #. Consonance (runs SeqWare & CWL) https://github.com/Consonance/consonance/wiki
 #. Dog https://github.com/dogtools/dog
+#. Produce https://github.com/texttheater/produce
