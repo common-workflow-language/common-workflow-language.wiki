@@ -72,3 +72,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Consonance (runs SeqWare & CWL) https://github.com/Consonance/consonance/wiki
 #. Dog https://github.com/dogtools/dog
 #. Produce https://github.com/texttheater/produce
+#. LONI Pipeline http://pipeline.loni.usc.edu/
