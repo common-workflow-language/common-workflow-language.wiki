@@ -73,3 +73,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Dog https://github.com/dogtools/dog
 #. Produce https://github.com/texttheater/produce
 #. LONI Pipeline http://pipeline.loni.usc.edu/
+#. Cpipe https://github.com/MelbourneGenomics/cpipe
