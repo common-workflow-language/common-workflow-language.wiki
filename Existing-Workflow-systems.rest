@@ -74,3 +74,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Produce https://github.com/texttheater/produce
 #. LONI Pipeline http://pipeline.loni.usc.edu/
 #. Cpipe https://github.com/MelbourneGenomics/cpipe
+#. AWE https://github.com/MG-RAST/AWE
