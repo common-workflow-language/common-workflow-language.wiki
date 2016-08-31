@@ -75,3 +75,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. LONI Pipeline http://pipeline.loni.usc.edu/
 #. Cpipe https://github.com/MelbourneGenomics/cpipe
 #. AWE https://github.com/MG-RAST/AWE
+#. PyCOMPSs http://www.bsc.es/computer-sciences/grid-computing/comp-superscalar/programming-model/python
