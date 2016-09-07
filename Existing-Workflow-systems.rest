@@ -78,4 +78,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. PyCOMPSs http://www.bsc.es/computer-sciences/grid-computing/comp-superscalar/programming-model/python
 #. KLIKO https://github.com/gijzelaerr/kliko
 #. Son of Scripts https://github.com/BoPeng/SOS
-#. XNAT Pipeline Engine https://wiki.xnat.org/display/XNAT/Pipeline+Engine
+#. XNAT Pipeline Engine https://wiki.xnat.org/display/XNAT/Pipeline+Engine https://wiki.xnat.org/display/XNAT/XNAT+Pipeline+Development+Schema
