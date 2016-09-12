@@ -80,3 +80,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Son of Scripts https://github.com/BoPeng/SOS
 #. XNAT Pipeline Engine https://wiki.xnat.org/display/XNAT/Pipeline+Engine https://wiki.xnat.org/display/XNAT/XNAT+Pipeline+Development+Schema
 #. Metapipe https://github.com/TorkamaniLab/metapipe
+#. OCCAM (Open Curation for Computer Architecture Modeling) https://occam.cs.pitt.edu/ 
