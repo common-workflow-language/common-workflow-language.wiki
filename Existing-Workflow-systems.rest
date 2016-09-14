@@ -82,3 +82,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Metapipe https://github.com/TorkamaniLab/metapipe
 #. OCCAM (Open Curation for Computer Architecture Modeling) https://occam.cs.pitt.edu/ 
 #. Copernicus http://www.copernicus-computing.org
+#. iRODS Rule Language https://github.com/samuell/irods-cheatsheets/blob/master/irods-rule-lang-full-guide.md
