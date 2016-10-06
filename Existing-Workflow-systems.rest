@@ -84,3 +84,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Copernicus http://www.copernicus-computing.org
 #. iRODS Rule Language https://github.com/samuell/irods-cheatsheets/blob/master/irods-rule-lang-full-guide.md
 #. VisTrails https://www.vistrails.org
+#. Bionode Waterwheel https://www.npmjs.com/package/bionode-waterwheel
