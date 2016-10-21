@@ -85,3 +85,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. iRODS Rule Language https://github.com/samuell/irods-cheatsheets/blob/master/irods-rule-lang-full-guide.md
 #. VisTrails https://www.vistrails.org
 #. Bionode Watermill https://github.com/bionode/bionode-watermill
+#. BIOVIA Pipeline Pilot Overview http://accelrys.com/products/collaborative-science/biovia-pipeline-pilot/
