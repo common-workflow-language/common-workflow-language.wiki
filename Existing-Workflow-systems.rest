@@ -86,3 +86,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. VisTrails https://www.vistrails.org
 #. Bionode Watermill https://github.com/bionode/bionode-watermill
 #. BIOVIA Pipeline Pilot Overview http://accelrys.com/products/collaborative-science/biovia-pipeline-pilot/
+#. Dagman A meta-scheduler for HTCondor https://research.cs.wisc.edu/htcondor/dagman/dagman.html
