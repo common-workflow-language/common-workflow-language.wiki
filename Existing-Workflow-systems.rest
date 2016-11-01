@@ -87,3 +87,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Bionode Watermill https://github.com/bionode/bionode-watermill
 #. BIOVIA Pipeline Pilot Overview http://accelrys.com/products/collaborative-science/biovia-pipeline-pilot/
 #. Dagman A meta-scheduler for HTCondor https://research.cs.wisc.edu/htcondor/dagman/dagman.html
+#. UNICORE https://www.unicore.eu/docstore/workflow-7.6.0/workflow-manual.html#wf_dialect
