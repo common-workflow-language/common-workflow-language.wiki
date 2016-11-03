@@ -7,3 +7,17 @@ Can be used to configure and run that Process in a Pythonic way
 Useful in Jupyter Notebooks
 
 A notebook that intersperses running these CWL Processes with their own computation could be exported into a pure CWL workflow with the in between steps turned into Python scripts (wrapped in a CWL CommandLineTool).
+
+## Pseudocode
+
+```python
+helloworld = cwlWrap("helloworld.cwl")
+result = helloworld(name="Fred")
+print result["greeting"]
+```
+
+> Hello, Fred!
+
+## Related
+
+* [Running Taverna Workflows from iPython Notebook](http://www.taverna.org.uk/2014/05/20/calling-taverna-workflows-from-ipython-notebook/)
