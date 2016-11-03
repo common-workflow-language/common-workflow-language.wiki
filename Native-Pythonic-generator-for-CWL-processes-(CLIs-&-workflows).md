@@ -1,4 +1,4 @@
-Proposal:
+Proposal by Niels Drost & Michael R. Crusoe:
 
 Python API to generate Python objects that wrap a CWL Process (a CommandLineTool, Workflow, or ExpressionTool)
 
@@ -17,6 +17,14 @@ print result["greeting"]
 ```
 
 > Hello, Fred!
+
+## Actual code
+``` python
+import cwltool.factory
+f = cwltool.factory.Factory()
+echo = f.make("v1.0/v1.0/echo-tool.cwl")
+out = echo(in="foo")
+```
 
 ## Related
 
