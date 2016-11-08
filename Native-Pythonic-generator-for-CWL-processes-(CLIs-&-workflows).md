@@ -30,3 +30,4 @@ out = echo(in="foo")
 
 * [Running Taverna Workflows from iPython Notebook](http://www.taverna.org.uk/2014/05/20/calling-taverna-workflows-from-ipython-notebook/)
 * https://www.youtube.com/watch?v=QVQwSOX5S08
+* http://software.broadinstitute.org/cancer/software/genepattern/genepattern-notebook-for-jupyter-users
