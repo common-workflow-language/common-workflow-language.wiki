@@ -91,3 +91,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Toil (A scalable, efficient, cross-platform and easy-to-use workflow engine in pure Python) https://github.com/BD2KGenomics/toil
 #. Cylc https://cylc.github.io/cylc/
 #. Autodesk Cloud Compute Canon https://github.com/Autodesk/cloud-compute-cannon
+#. Civet https://github.com/TheJacksonLaboratory/civet
