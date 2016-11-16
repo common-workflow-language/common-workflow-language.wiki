@@ -93,3 +93,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Autodesk Cloud Compute Canon https://github.com/Autodesk/cloud-compute-cannon
 #. Civet https://github.com/TheJacksonLaboratory/civet
 #. Cumulus https://github.com/Kitware/cumulus
+#. High-performance integrated virtual environment (HIVE) https://hive.biochemistry.gwu.edu
