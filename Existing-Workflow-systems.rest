@@ -92,3 +92,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Cylc https://cylc.github.io/cylc/
 #. Autodesk Cloud Compute Canon https://github.com/Autodesk/cloud-compute-cannon
 #. Civet https://github.com/TheJacksonLaboratory/civet
+#. Cumulus https://github.com/Kitware/cumulus
