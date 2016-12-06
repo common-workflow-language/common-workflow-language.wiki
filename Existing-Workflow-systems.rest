@@ -95,3 +95,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Cumulus https://github.com/Kitware/cumulus
 #. High-performance integrated virtual environment (HIVE) https://hive.biochemistry.gwu.edu
 #. Cloudgene http://cloudgene.uibk.ac.at/cloudgene-yaml
+#. Civet
