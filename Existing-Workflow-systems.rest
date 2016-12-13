@@ -106,3 +106,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Cloudgene http://cloudgene.uibk.ac.at/cloudgene-yaml
 #. FASTR https://bitbucket.org/bigr_erasmusmc/fastr/ http://fastr.readthedocs.io/en/stable/
 #. BioMake https://github.com/evoldoers/biomake http://dx.doi.org/10.1101/093245
+#. remake https://github.com/richfitz/remake
