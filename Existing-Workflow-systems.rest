@@ -108,3 +108,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. BioMake https://github.com/evoldoers/biomake http://dx.doi.org/10.1101/093245
 #. remake https://github.com/richfitz/remake
 #. SciFloware http://www-sop.inria.fr/members/Didier.Parigot/pmwiki/Scifloware/
+#. OpenAlea http://openalea.gforge.inria.fr/dokuwiki/doku.php https://hal.archives-ouvertes.fr/hal-01166298/file/openalea-PradalCohen-Boulakia.pdf
