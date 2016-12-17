@@ -110,4 +110,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. SciFloware http://www-sop.inria.fr/members/Didier.Parigot/pmwiki/Scifloware/
 #. OpenAlea http://openalea.gforge.inria.fr/dokuwiki/doku.php https://hal.archives-ouvertes.fr/hal-01166298/file/openalea-PradalCohen-Boulakia.pdf
 #. COMBUSTI/O https://github.com/jarlebass/combustio http://hdl.handle.net/10037/9361
-#. BioCloud https://github.com/ccwang002/biocloud-server-kai
+#. BioCloud https://github.com/ccwang002/biocloud-server-kai doi.org/ http://doi.org/10.6342/NTU201601295
