@@ -113,3 +113,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. BioCloud https://github.com/ccwang002/biocloud-server-kai http://doi.org/10.6342/NTU201601295
 #. Triana http://www.trianacode.org/
 #. Kepler https://kepler-project.org/
+#. Anduril http://anduril.org/site/
