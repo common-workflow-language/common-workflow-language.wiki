@@ -114,3 +114,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Triana http://www.trianacode.org/
 #. Kepler https://kepler-project.org/
 #. Anduril http://anduril.org/site/
+#. dgsh http://www.dmst.aueb.gr/dds/sw/dgsh/
