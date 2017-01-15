@@ -115,3 +115,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Kepler https://kepler-project.org/
 #. Anduril http://anduril.org/site/
 #. dgsh http://www.dmst.aueb.gr/dds/sw/dgsh/
+#. EDGE bioinformatics: Empowering the Development of Genomics Expertise https://bioedge.lanl.gov/edge_ui/ http://edge.readthedocs.io/ https://lanl-bioinformatics.github.io/EDGE/
