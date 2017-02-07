@@ -116,3 +116,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Anduril http://anduril.org/site/
 #. dgsh http://www.dmst.aueb.gr/dds/sw/dgsh/
 #. EDGE bioinformatics: Empowering the Development of Genomics Expertise https://bioedge.lanl.gov/edge_ui/ http://edge.readthedocs.io/ https://lanl-bioinformatics.github.io/EDGE/
+#. Pachyderm http://pachyderm.io/ http://pachyderm.readthedocs.io/en/stable/advanced/advanced.html
