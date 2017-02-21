@@ -84,7 +84,7 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. LONI Pipeline http://pipeline.loni.usc.edu/
 #. Cpipe https://github.com/MelbourneGenomics/cpipe
 #. AWE https://github.com/MG-RAST/AWE
-#. PyCOMPSs http://www.bsc.es/computer-sciences/grid-computing/comp-superscalar/programming-model/python
+#. (Py)COMPSs https://www.bsc.es/research-and-development/software-and-apps/software-list/comp-superscalar/
 #. KLIKO https://github.com/gijzelaerr/kliko
 #. Son of Scripts https://github.com/BoPeng/SOS
 #. XNAT Pipeline Engine https://wiki.xnat.org/display/XNAT/Pipeline+Engine https://wiki.xnat.org/display/XNAT/XNAT+Pipeline+Development+Schema
