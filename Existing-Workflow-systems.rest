@@ -86,7 +86,7 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. AWE https://github.com/MG-RAST/AWE
 #. (Py)COMPSs https://www.bsc.es/research-and-development/software-and-apps/software-list/comp-superscalar/
 #. KLIKO https://github.com/gijzelaerr/kliko
-#. Son of Scripts https://github.com/BoPeng/SOS
+#. Script of Scripts https://github.com/BoPeng/SOS http://vatlab.github.io/SOS/
 #. XNAT Pipeline Engine https://wiki.xnat.org/display/XNAT/Pipeline+Engine https://wiki.xnat.org/display/XNAT/XNAT+Pipeline+Development+Schema
 #. Metapipe https://github.com/TorkamaniLab/metapipe
 #. OCCAM (Open Curation for Computer Architecture Modeling) https://occam.cs.pitt.edu/ 
