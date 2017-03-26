@@ -119,3 +119,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Pachyderm http://pachyderm.io/ http://pachyderm.readthedocs.io/en/stable/advanced/advanced.html
 #. Digdag https://www.digdag.io/
 #. Agua / Automated Genomics Utilities Agent http://aguadev.org
+#. BioDepot Workflow Builder (BwB) https://github.com/BioDepot/BioDepot-workflow-builder https://doi.org/10.1101/099010
