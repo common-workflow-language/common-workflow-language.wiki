@@ -122,3 +122,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. BioDepot Workflow Builder (BwB) https://github.com/BioDepot/BioDepot-workflow-builder https://doi.org/10.1101/099010
 #. IMP: a pipeline for reproducible reference-independent integrated metagenomic and metatranscriptomic analyses http://r3lab.uni.lu/web/imp/ https://doi.org/10.1186/s13059-016-1116-8
 #. Butler https://github.com/llevar/butler
+#. adage / yadage https://github.com/diana-hep/adage https://github.com/diana-hep/yadage
