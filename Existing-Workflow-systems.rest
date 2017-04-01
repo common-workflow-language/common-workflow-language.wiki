@@ -123,3 +123,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. IMP: a pipeline for reproducible reference-independent integrated metagenomic and metatranscriptomic analyses http://r3lab.uni.lu/web/imp/ https://doi.org/10.1186/s13059-016-1116-8
 #. Butler https://github.com/llevar/butler
 #. adage / yadage https://github.com/diana-hep/adage https://github.com/diana-hep/yadage
+#. HI-WAY: Execution of Scientific Workflows on Hadoop YARN https://github.com/marcbux/Hi-WAY https://openproceedings.org/2017/conf/edbt/paper-248.pdf
