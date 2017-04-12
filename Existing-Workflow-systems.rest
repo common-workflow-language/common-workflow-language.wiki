@@ -70,7 +70,7 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. YesWorkflow http://yesworkflow.org
 #. GWF - Grid WorkFlow https://github.com/mailund/gwf http://mailund.github.io/gwf/
 #. Fireworks. https://pythonhosted.org/FireWorks/
-#. NGLess https://github.com/luispedro/ngless
+#. NGLess: NGS with less work http://ngless.rtfd.io
 #. pypipegraph https://github.com/TyberiusPrime/pypipegraph
 #. Cromwell https://github.com/broadinstitute/cromwell
 #. Dagobah - Simple DAG-based job scheduler in Python. https://github.com/thieman/dagobah
