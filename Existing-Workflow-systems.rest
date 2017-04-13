@@ -126,3 +126,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. HI-WAY: Execution of Scientific Workflows on Hadoop YARN https://github.com/marcbux/Hi-WAY https://openproceedings.org/2017/conf/edbt/paper-248.pdf
 #. OpenMOLE https://github.com/openmole/openmole https://www.openmole.org/ https://doi.org/10.3389/fninf.2017.00021
 #. Biopet https://github.com/biopet/biopet
+#. Nephele https://nephele.niaid.nih.gov/
