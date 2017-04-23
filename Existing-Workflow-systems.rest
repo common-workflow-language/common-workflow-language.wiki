@@ -127,3 +127,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. OpenMOLE https://github.com/openmole/openmole https://www.openmole.org/ https://doi.org/10.3389/fninf.2017.00021
 #. Biopet https://github.com/biopet/biopet
 #. Nephele https://nephele.niaid.nih.gov/
+#. TOPPAS http://doi.org/10.1021/pr300187f
