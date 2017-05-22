@@ -1,8 +1,28 @@
-This is a proposal document for Research Object. 
+This is a proposal document for Research Objects to capture provenance of CWL workflow runs, as well as associated metadata. 
 
-Random link collection (to be organized)
+Draft notes by: @FarahZKHan, @stain
+
+Random link collection (**TODO** Describe and organize)
 
 * https://github.com/common-workflow-language/common-workflow-language/issues/84
 * http://www.researchobject.org/
-* https://doi.org/10.1016/j.websem.2015.01.003
+* * https://w3id.org/bundle/
+* * https://w3id.org/ro/bagit
+* * https://doi.org/10.1016/j.websem.2015.01.003
+* http://www.rohub.org/
+* https://github.com/apache/incubator-taverna-engine/tree/master/taverna-prov#structure-of-exported-provenance
 * http://tinyurl.com/bcospec
+* * https://hive.biochemistry.gwu.edu/htscsrs/workshop_2017_agenda
+* http://www.w3.org/TR/prov-primer/
+* * http://www.w3.org/TR/prov-o
+* * https://www.w3.org/Submission/prov-json/
+* * https://lucmoreau.github.io/ProvToolbox/ 
+* https://json-ld.org/
+* https://w3id.org/ro/2016-01-28/
+  * https://w3id.org/ro/2016-01-28/wfdesc
+  * https://w3id.org/ro/2016-01-28/wfprov
+* https://view.commonwl.org/workflows/github.com/ProteinsWebTeam/ebi-metagenomics-cwl/tree/2104dc3/tools/rRNA_selection.cwl
+* * https://view.commonwl.org/workflows/5915270d857aba0001d389cc/graph/svg
+
+
+..
