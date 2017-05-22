@@ -4,7 +4,9 @@ Draft notes by: @FarahZKHan, @stain
 
 Random link collection (**TODO** Describe and organize)
 
-* https://github.com/common-workflow-language/common-workflow-language/issues/84
+* Previous CWL discussions
+* * https://github.com/common-workflow-language/common-workflow-language/issues/84
+* * https://github.com/common-workflow-language/common-workflow-language/issues/214
 * http://www.researchobject.org/
 * * https://w3id.org/bundle/
 * * https://w3id.org/ro/bagit
