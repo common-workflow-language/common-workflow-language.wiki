@@ -10,8 +10,8 @@ Random link collection (**TODO** Describe and organize)
 @stain suggested RO bundle including all the files generated as a result of a workflow run and copies of CWL workflow and tool descriptions at the time of running. He further suggested to explore the new release of [wfdesc](http://wf4ever.github.io/ro/#wfdesc) and [wfprov](http://wf4ever.github.io/ro/2016-01-28/wfprov/). 
 Few points from his comment: 
 
-1. `cwl:CommandLineTool` can be represented as [wfdesc:ProcessImplementation](http://wf4ever.github.io/ro/2016-01-28/wfdesc/#hasImplementation)
-2. 
+  1. `cwl:CommandLineTool` can be represented as [wfdesc:ProcessImplementation](http://wf4ever.github.io/ro/2016-01-28/wfdesc/#hasImplementation)
+  2. 
 
 
 
