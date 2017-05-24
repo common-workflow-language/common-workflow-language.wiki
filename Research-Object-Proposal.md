@@ -13,7 +13,7 @@ Few points from his comment:
 
     1. `cwl:CommandLineTool` can be represented as [wfdesc:ProcessImplementation](http://wf4ever.github.io/ro/2016-01-28/wfdesc/#hasImplementation)
     2. `wfdesc:Workflow` can be similar to [wfdesc:WorkflowDefinition](http://wf4ever.github.io/ro/2016-01-28/wfdesc/#WorkflowDefinition)and the Workflow as a structure can have a common UUID identifier. In addition, when a workflow is used as a nested workflow more than once, we can make an identifier for each of the sub-workflow to match the outer `cwl:Step`, where both identifiers will refer to same `wfdesc:hasWorkflowDefinition`. **We might face problems with tracking provenance of the sub-workflow runs as two runs will be associated with the same parameter name.**
-    3. if `cwl:Step` is a sub-workflow, then the equivalent [wfdesc:ProcessRun](http://wf4ever.github.io/ro/2016-01-28/wfprov/#ProcessRun)s gets 'upgraded' to [wfdesc:WorkflowRun](http://wf4ever.github.io/ro/2016-01-28/wfprov/#WorkflowRun)s  which would have inner `ProcessRun`s linked to it with [wfprov:wasPartOfWorkflowRun](http://wf4ever.github.io/ro/2016-01-28/wfprov/#wasPartOfWorkflowRun). 
+    3. If `cwl:Step` is a sub-workflow, then the equivalent [wfdesc:ProcessRun](http://wf4ever.github.io/ro/2016-01-28/wfprov/#ProcessRun)s gets 'upgraded' to [wfdesc:WorkflowRun](http://wf4ever.github.io/ro/2016-01-28/wfprov/#WorkflowRun)s  which would have inner `ProcessRun`s linked to it with [wfprov:wasPartOfWorkflowRun](http://wf4ever.github.io/ro/2016-01-28/wfprov/#wasPartOfWorkflowRun). 
 
 
 
