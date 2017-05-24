@@ -12,7 +12,7 @@ Random link collection (**TODO** Describe and organize)
 Few points from his comment: 
 
     1. `cwl:CommandLineTool` can be represented as [wfdesc:ProcessImplementation](http://wf4ever.github.io/ro/2016-01-28/wfdesc/#hasImplementation)
-    2. 
+    2. `wfdesc:Workflow` can be similar to [wfdesc:WorkflowDefinition](http://wf4ever.github.io/ro/2016-01-28/wfdesc/#WorkflowDefinition)and the Workflow as a structure can have a common UUID identifier. In addition, when a workflow is used as a nested workflow more than once, we can make an identifier for each of the sub-workflow to match the outer `cwl:Step`, where both identifiers will refer to same `wfdesc:hasWorkflowDefinition`. **We might face problems with tracking provenance of the sub-workflow runs as two runs will be associated with the same parameter name**
 
 
 
