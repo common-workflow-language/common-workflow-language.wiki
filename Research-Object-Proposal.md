@@ -1,11 +1,12 @@
 This is a proposal document for Research Objects to capture provenance of CWL workflow runs, as well as associated metadata. 
 
-Draft notes by: @FarahZKHan, @stain
+Draft notes by: @FarahZKhan, @stain
 
 Random link collection (**TODO** Describe and organize)
 
 * Previous CWL discussions
 * * https://github.com/common-workflow-language/common-workflow-language/issues/84
+@ntijanic Proposed that we specify the properties to extend [wfprov](http://wf4ever.github.io/ro/#wfprov)to include information about command line and environment setup used for the workflow run. He further suggested we can use [EDAM](http://edamontology.org/page), an ontology of bioinformatics operations, types of data and identifiers, application domains and formats.
 * * https://github.com/common-workflow-language/common-workflow-language/issues/214
 * * https://gitter.im/ResearchObject/ResearchObject
 * http://www.researchobject.org/
