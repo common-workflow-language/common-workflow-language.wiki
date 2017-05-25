@@ -8,7 +8,7 @@ Random link collection (**TODO** Describe and organize)
   * https://github.com/common-workflow-language/common-workflow-language/issues/84
 
     @ntijanic Proposed that we specify the properties to extend [wfprov](http://wf4ever.github.io/ro/#wfprov) to include information about command line and environment setup used for the workflow run. He further suggested we can use [EDAM](http://edamontology.org/page), an ontology of bioinformatics operations, types of data and identifiers, application domains and formats. 
-    @stain suggested RO bundle including all the files generated as a result of a workflow run and copies of CWL workflow and tool descriptions at the time of running. He further suggested to explore the new release of [wfdesc](http://wf4ever.github.io/ro/#wfdesc) and [wfprov](http://wf4ever.github.io/ro/2016-01-28/wfprov/). 
+    @stain suggested [Research Object](http://www.researchobject.org/) bundle including all the files generated as a result of a workflow run and copies of CWL workflow and tool descriptions at the time of running. He further suggested to explore the new release of [wfdesc](http://wf4ever.github.io/ro/#wfdesc) and [wfprov](http://wf4ever.github.io/ro/2016-01-28/wfprov/). 
 Few points from his comment: 
 
     1. `cwl:CommandLineTool` can be represented as [wfdesc:ProcessImplementation](http://wf4ever.github.io/ro/2016-01-28/wfdesc/#hasImplementation)
@@ -20,8 +20,8 @@ Few points from his comment:
 
     @stain suggests re-using existing vocabularies such as [JSON-LD context](https://w3id.org/bundle/#json-ld) and adding provenance properties such as `retrievedFrom` and `authoredBy` to core CWL JSON-LD context to facilitate usage without prefixes. 
 
-* * https://gitter.im/ResearchObject/ResearchObject
-* http://www.researchobject.org/
+ * https://gitter.im/ResearchObject/ResearchObject
+This is the right place to chat about Research Object specifications, use and principles.
 * * https://w3id.org/bundle/
 * * https://w3id.org/ro/bagit
 * * https://doi.org/10.1016/j.websem.2015.01.003
