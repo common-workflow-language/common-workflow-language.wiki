@@ -8,7 +8,8 @@ Random link collection (**TODO** Describe and organize)
   * https://github.com/common-workflow-language/common-workflow-language/issues/84
 
     @ntijanic Proposed that we specify the properties to extend [wfprov](http://wf4ever.github.io/ro/#wfprov) to include information about command line and environment setup used for the workflow run. He further suggested we can use [EDAM](http://edamontology.org/page), an ontology of bioinformatics operations, types of data and identifiers, application domains and formats. 
-    @stain suggested [Research Object](http://www.researchobject.org/) bundle including all the files generated as a result of a workflow run and copies of CWL workflow and tool descriptions at the time of running. We can always have a discussion about specifications, use and principles,  in their [gitter channel](https://gitter.im/ResearchObject/ResearchObject). He further suggested to explore the new release of [wfdesc](http://wf4ever.github.io/ro/#wfdesc) and [wfprov](http://wf4ever.github.io/ro/2016-01-28/wfprov/). 
+
+    @stain suggested [**Research Object**](http://www.researchobject.org/) bundle including all the files generated as a result of a workflow run and copies of CWL workflow and tool descriptions at the time of running. We can always have a discussion about specifications, use and principles,  in their [**gitter channel**](https://gitter.im/ResearchObject/ResearchObject). He further suggested to explore the new release of [wfdesc](http://wf4ever.github.io/ro/#wfdesc) and [wfprov](http://wf4ever.github.io/ro/2016-01-28/wfprov/). 
 Few points from his comment: 
 
     1. `cwl:CommandLineTool` can be represented as [wfdesc:ProcessImplementation](http://wf4ever.github.io/ro/2016-01-28/wfdesc/#hasImplementation)
