@@ -130,3 +130,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. TOPPAS http://doi.org/10.1021/pr300187f
 #. SBpipe https://pdp10.github.io/sbpipe/ https://github.com/pdp10/sbpipe https://doi.org/10.1186/s12918-017-0423-3
 #. Dray http://dray.it/
+#. GenomeVIP https://github.com/ding-lab/GenomeVIP https://doi.org/10.1101/gr.211656.116
