@@ -26,11 +26,9 @@ Few points from his comment:
 
 This document details the provenance bundle provided as a downloadable object for any Taverna workflow. It contains all the components required to fully understand a workflow run. [wfdesc](http://wf4ever.github.io/ro/2016-01-28/wfdesc/) is used to represent the workflow in abstract representation which we can use to generate an abstract visual representation of the workflow for better readability. In addition, the bundle contains a provenance file for that particular workflow run for which the bundle was created. This file uses provenance vocabularies such as [PROV-O](https://www.w3.org/TR/prov-o/), wfprov and tavernaprov to capture details of inputs, outputs, intermediate results and parameters. There are four more sub-directories in the bundle named as `inputs`, `outputs`, `intermediates` and `.ro` containing inputs to the workflow run, outputs produced as a result of workflow execution, intermediate results from the processes of the workflow, manifest and abstract workflow description (mentioned above). `This document can definitely be used to build upon and add other provenance related factors such as compute and storage requirements (such requirements can be extracted from CWL description and annotated in the provenance file) to provide more information to the users before they enact the workflow.`  
 
-* * https://github.com/apache/incubator-taverna-databundle-viewer
 * http://tinyurl.com/bcospec
 * * https://hive.biochemistry.gwu.edu/htscsrs/workshop_2017_agenda
 * http://www.w3.org/TR/prov-primer/
-* * http://www.w3.org/TR/prov-o
 * * https://www.w3.org/Submission/prov-json/
 * * https://lucmoreau.github.io/ProvToolbox/ 
 * https://json-ld.org/
@@ -41,4 +39,5 @@ This document details the provenance bundle provided as a downloadable object fo
 * * https://view.commonwl.org/workflows/5915270d857aba0001d389cc/graph/svg
 
 * * https://w3id.org/ro/bagit (to be included when we mention the intermediate result capture). 
+* * https://github.com/apache/incubator-taverna-databundle-viewer
 ..
