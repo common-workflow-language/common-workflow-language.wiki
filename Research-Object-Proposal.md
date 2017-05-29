@@ -23,7 +23,9 @@ Few points from his comment:
 
 
 * https://github.com/apache/incubator-taverna-engine/tree/master/taverna-prov#structure-of-exported-provenance
-This document details the provenance bundle provided as a downloadable object for any Taverna workflow. It contains all the components required to fully understand a workflow run. [wfdesc](http://wf4ever.github.io/ro/2016-01-28/wfdesc/) is used to represent the workflow in abstract representation which we can use to generate an abstract visual representation of the workflow for better readability. 
+
+This document details the provenance bundle provided as a downloadable object for any Taverna workflow. It contains all the components required to fully understand a workflow run. [wfdesc](http://wf4ever.github.io/ro/2016-01-28/wfdesc/) is used to represent the workflow in abstract representation which we can use to generate an abstract visual representation of the workflow for better readability. In addition, the bundle contains a provenance file for that particular workflow run for which the bundle was created. This file uses provenance vocabularies such as PROV-O, wfprov and tavernaprov to capture details of inputs, outputs, intermediate results and parameters. 
+
 * * https://github.com/apache/incubator-taverna-databundle-viewer
 * http://tinyurl.com/bcospec
 * * https://hive.biochemistry.gwu.edu/htscsrs/workshop_2017_agenda
