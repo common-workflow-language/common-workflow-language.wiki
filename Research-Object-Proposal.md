@@ -10,7 +10,6 @@ Random link collection (**TODO** Describe and organize)
     @ntijanic Proposed that we specify the properties to extend [wfprov](http://wf4ever.github.io/ro/#wfprov) to include information about command line and environment setup used for the workflow run. He further suggested we can use [EDAM](http://edamontology.org/page), an ontology of bioinformatics operations, types of data and identifiers, application domains and formats. 
 
     @stain suggested [**Research Object**](http://www.researchobject.org/) [bundle](https://w3id.org/bundle/) including all the files generated as a result of a workflow run and copies of CWL workflow and tool descriptions at the time of running. We can also have a discussion about specifications, use and principles,  in their [**gitter channel**](https://gitter.im/ResearchObject/ResearchObject). We can also benefit from existing resources such as many experiments represented as research object bundle using [ROHUB](http://www.rohub.org/portal/home) (Research Object Digital Library) to better capture the required details in the bundle and preserve it for future use. A significant characteristic of ROHUB is keeping track of history of RO to identify the points of difference between two versions of any study. In addition, the quality checks are also worth exploring as this is similar to what we talked about (guiding the user to capture all the necessary domain specific details by providing quality checks of the RO).  A key example case study using RO to aggregate data and metadata that enrich the workflow specifications is [a workflow based experiment](https://doi.org/10.1016/j.websem.2015.01.003) investigating aspects of Huntington’s disease. 
-
 Few points from his comment: 
 
     1. `cwl:CommandLineTool` can be represented as [wfdesc:ProcessImplementation](http://wf4ever.github.io/ro/2016-01-28/wfdesc/#hasImplementation)
@@ -23,8 +22,6 @@ Few points from his comment:
     @stain suggests re-using existing vocabularies such as [JSON-LD context](https://w3id.org/bundle/#json-ld) and adding provenance properties such as `retrievedFrom` and `authoredBy` to core CWL JSON-LD context to facilitate usage without prefixes. 
 
 
-
-* http://www.rohub.org/
 * https://github.com/apache/incubator-taverna-engine/tree/master/taverna-prov#structure-of-exported-provenance
 * * https://github.com/apache/incubator-taverna-databundle-viewer
 * http://tinyurl.com/bcospec
