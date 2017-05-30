@@ -30,21 +30,14 @@ This document details the provenance bundle provided as a downloadable object fo
 
 Biocompute Objects aim to store and transfer inter operable information about NGS computational analysis (mainly carried out chaining different tools together in a workflow) such as version and parameter setting of the tools in a pipeline, availability/reference of the input and output data for authenticity and verification of the results and the pipeline and other important metadata resulting in improved standards for evaluation, validation and verification of the bioinformatics analysis. Currently everything is saved in one JSON file. We can think of ways to connect to the other files for keeping track of the provenance information. A CWL executable workflow with BCO packaged in an RO will hopefully cover enough information and will be inter operable ans portable as suggested by [Stian](https://hive.biochemistry.gwu.edu/prd/htscsrs//content/slideDecks/19_Soiland-Reyes_Stian_Session2ADay2.pdf) in this [workshop](https://hive.biochemistry.gwu.edu/htscsrs/workshop_2017_agenda). 
 
-[Current work](https://view.commonwl.org) produces a RO bundle when provided the link to the workflow specification (an example can be visualized [here](https://view.commonwl.org/workflows/github.com/ProteinsWebTeam/ebi-metagenomics-cwl/tree/2104dc3/tools/rRNA_selection.cwl)). The viewer provides [visual representation](https://view.commonwl.org/workflows/5915270d857aba0001d389cc/graph/svg) of the workflow specification which includes nodes for sub-workflows as well. The resulting bundle contains the workflow specification, manifest file containing metadata and prospective provenance aspects that can be shared as a zipped folder for later use. This can be extended to track retrospective provenance for the workflow run. In this process, the intermediate files can be tracked along with their checksums and metadata using the file system structure called [BagIt](https://w3id.org/ro/bagit)for transferring and archiving files. 
+[Current work](https://view.commonwl.org) produces a RO bundle when provided the link to the workflow specification (an example can be visualized [here](https://view.commonwl.org/workflows/github.com/ProteinsWebTeam/ebi-metagenomics-cwl/tree/2104dc3/tools/rRNA_selection.cwl)). The viewer provides [visual representation](https://view.commonwl.org/workflows/5915270d857aba0001d389cc/graph/svg) of the workflow specification which includes nodes for sub-workflows as well. The resulting bundle contains the workflow specification, manifest file containing metadata and prospective provenance aspects that can be shared as a zipped folder for later use. This can be extended to track retrospective provenance for the workflow run. In this process, the intermediate files can be tracked along with their checksums and metadata using the file system structure called [BagIt](https://w3id.org/ro/bagit) for transferring and archiving files. 
 
 * [**PROV Model Primer**](http://www.w3.org/TR/prov-primer/)
-
-
-
 * * https://www.w3.org/Submission/prov-json/
 * * https://lucmoreau.github.io/ProvToolbox/ 
 * https://json-ld.org/
 * https://w3id.org/ro/2016-01-28/
   * https://w3id.org/ro/2016-01-28/wfdesc
   * https://w3id.org/ro/2016-01-28/wfprov
-
-* * https://view.commonwl.org/workflows/5915270d857aba0001d389cc/graph/svg
-
-* * https://w3id.org/ro/bagit (to be included when we mention the intermediate result capture). 
 * * https://github.com/apache/incubator-taverna-databundle-viewer
 ..
