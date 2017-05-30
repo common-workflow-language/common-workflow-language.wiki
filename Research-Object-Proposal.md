@@ -33,6 +33,7 @@ Biocompute Objects aim to store and transfer inter operable information about NG
 [Current work](https://view.commonwl.org) produces a RO bundle when provided the link to the workflow specification (an example can be visualized [here](https://view.commonwl.org/workflows/github.com/ProteinsWebTeam/ebi-metagenomics-cwl/tree/2104dc3/tools/rRNA_selection.cwl)). The viewer provides [visual representation](https://view.commonwl.org/workflows/5915270d857aba0001d389cc/graph/svg) of the workflow specification which includes nodes for sub-workflows as well. The resulting bundle contains the workflow specification, manifest file containing metadata and `prospective provenance` aspects that can be shared as a zipped folder for later use. This can be extended to track `retrospective provenance` for the workflow run. In this process, the intermediate files can be tracked along with their checksums and metadata using the file system structure called [**BagIt**](https://w3id.org/ro/bagit) for transferring and archiving files. 
 
 * [**PROV Model Primer**](http://www.w3.org/TR/prov-primer/)
+
 * * https://www.w3.org/Submission/prov-json/
 * * https://lucmoreau.github.io/ProvToolbox/ 
 * https://json-ld.org/
