@@ -30,8 +30,7 @@ This document details the provenance bundle provided as a downloadable object fo
 
 Biocompute Objects aim to store and transfer inter operable information about NGS computational analysis (mainly carried out chaining different tools together in a workflow) such as version and parameter setting of the tools in a pipeline, availability/reference of the input and output data for authenticity and verification of the results and the pipeline and other important metadata resulting in improved standards for evaluation, validation and verification of the bioinformatics analysis. Currently everything is saved in one JSON file. We can think of ways to connect to the other files for keeping track of the provenance information. A CWL executable workflow with BCO packaged in an RO will hopefully cover enough information and will be inter operable ans portable as suggested by [Stian](https://hive.biochemistry.gwu.edu/prd/htscsrs//content/slideDecks/19_Soiland-Reyes_Stian_Session2ADay2.pdf) in this [workshop](https://hive.biochemistry.gwu.edu/htscsrs/workshop_2017_agenda). 
 
-* * https://hive.biochemistry.gwu.edu/htscsrs/workshop_2017_agenda
-* http://www.w3.org/TR/prov-primer/
+* [PROV Model Primer](http://www.w3.org/TR/prov-primer/)
 * * https://www.w3.org/Submission/prov-json/
 * * https://lucmoreau.github.io/ProvToolbox/ 
 * https://json-ld.org/
