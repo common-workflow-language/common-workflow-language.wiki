@@ -11,3 +11,5 @@ Welcome to the common-workflow-language wiki!
 [[Tool registries]]
 
 [[Userspace Container Review]]
+
+[[Research Object Proposal]]
