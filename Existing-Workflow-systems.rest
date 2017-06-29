@@ -131,3 +131,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. SBpipe https://pdp10.github.io/sbpipe/ https://github.com/pdp10/sbpipe https://doi.org/10.1186/s12918-017-0423-3
 #. Dray http://dray.it/
 #. GenomeVIP https://github.com/ding-lab/GenomeVIP https://doi.org/10.1101/gr.211656.116
+#. GridSAM https://sourceforge.net/projects/gridsam/
