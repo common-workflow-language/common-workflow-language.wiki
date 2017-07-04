@@ -132,3 +132,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Dray http://dray.it/
 #. GenomeVIP https://github.com/ding-lab/GenomeVIP https://doi.org/10.1101/gr.211656.116
 #. GridSAM https://sourceforge.net/projects/gridsam/
+#. Roddy https://github.com/eilslabs/Roddy
