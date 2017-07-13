@@ -134,3 +134,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. GridSAM https://sourceforge.net/projects/gridsam/
 #. Roddy https://github.com/eilslabs/Roddy
 #. SciFlo (historical; doesn't seem to be maintained anymore) https://web.archive.org/web/20161118011409/https://sciflo.jpl.nasa.gov/SciFloWiki/FrontPage
+#. GNU Guix Workflow Language https://git.roelj.com/guix/gwl.git#gnu-guix-workflow-language-extension
