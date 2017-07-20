@@ -52,6 +52,7 @@ To work for development purposes, you can install cwltool in a virtual environme
 * Check the version which might be different from the version installed in general on any system: `cwltool --version`
 ### Structure of Research Object (RO):
 Following is the proposed structure of a Research Object:
+
 We can have a basic directory structure as
 * **data**: The data directory should have three subdirectories as _inputs_, _outputs_ and _intermediates_. 
 * **workflow**: The workflow directory should contain the input object (json file) with relativised paths, normalised and centralised executable workflow file and a subdirectory named as _main_, containing the workflow specification and tool specifications with relativised paths to re-run inside an RO. 
