@@ -40,3 +40,13 @@ Biocompute Objects aim to store and transfer inter operable information about NG
 * https://json-ld.org/
 * * https://github.com/apache/incubator-taverna-databundle-viewer
 ..
+Notes from Code fest:
+## To work for development purposes, you can install cwltool in a virtual environment: 
+* Install virtualenv via pip: `pip install virtualenv`
+* Clone the cwltool: `git clone https://github.com/common-workflow-language/cwltool.git`
+* Switch to cwltool directory: `cd cwltool`
+* Create a virtual environment: `virtualenv cwltool`
+* To begin using the virtual environment, it needs to be activated: `source bin/activate`
+* To check if you have the virtual environment set up: `type type` and `type python`
+* Install cwltool in the virtual environment: `pip install .`
+* Check the version which might be different from the version installed in general on any system: `cwltool --version`
