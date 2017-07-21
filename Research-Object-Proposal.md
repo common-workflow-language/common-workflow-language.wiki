@@ -59,6 +59,8 @@ We can have a basic directory structure as
 * **snapshot**: This directory contains copies of the original workflow and tool specifications as-is (thus might contain absolute paths or be host-specific). 
 * **metadata**:  The metadata directory contains mainly provenance about the workflow run, its data products and manifest for this Research Object. The **provenance** subdirectory should contain at least two files, _job-environment.jsonld_ and _workflow-execution.jsonld_. _job-environment.jsonld_ should capture arguments to cwltool actual command line and might contain absolute paths to the files (also copied in the snapshot). _workflow-execution.jsonld_ should contain the information about the workflow execution associated with this RO. The _manifest.json_ file must list all the resources aggregated by this RO which may contain external resources like docker images. 
 
+## Level 1 provenance
+
 Potential attributes/elements of the _workflow-execution.jsonld_ provenance document:
 
 We expect that each workflow run at least contains two files that is, the cwl workflow description file and json input object. 
@@ -69,3 +71,56 @@ We expect that each workflow run at least contains two files that is, the cwl wo
 * **wfprov:describedbyProcess** can either be a cwl underlying tool description or it can be simply a step without any underlying tool description but for the cases when the step/process does not require any underlying tool description, this value should be declared `null` or equivalent. 
 * **wfprov:Artifact** Each artifact in the workflow should be given an ID so that it can be linked to more than one processes if required. 
 * **wfprov:describedbyParameter** can have a link to the workflow input object and the workflow description for the exact value and type respectively. 
+
+Draft [JSON-LD](https://json-ld.org/playground/):
+
+```json
+{ "@context": {
+   
+    "prov": "http://www.w3.org/ns/prov#",
+  "wfdesc": "http://purl.org/wf4ever/wfdesc#",
+  "wfprov": "http://purl.org/wf4ever/wfprov#",
+  "@vocab": "http://purl.org/wf4ever/wfprov#",
+  "steps": { "@reverse": "wfprov:wasPartOfWorkflowRun", "@type": "@id" },
+  "workflow": {"@id": "wfprov:describedByWorkflow", "@type": "@id" },
+  "step": {"@id": "wfprov:describedByWorkflow", "@type": "@id" },
+  "inputs": {"@id": "wfprov:describedByProcess","@type": "@id" },
+  "outputs": { "@reverse": "wfprov:wasOutputFrom"}
+},
+ 
+ "@id": "urn:uuid:2e1287e0-6dfb-11e7-8acf-0242ac110002",
+ "@type": "WorkflowRun",
+ "workflow": "workflow/packed.cwl#main",
+ "inputs": [
+   {"@id": "urn:hash:sha256:5891b5b522d5df086d0ff0b110fbd9d21bb4fc7163af34d08286a2e846f6be03",
+    "describedByParameter": "workflow/packed.cwl#main/in1"
+    },
+   
+   {"@id": "workflow/input.json#in2",
+    "describedByParameter": "workflow/packed.cwl#main/in2"
+    },
+
+   {"@id": "workflow/input.json#in3",
+    "describedByParameter": "workflow/packed.cwl#main/in3"
+     } 
+   
+ ],
+ "outputs": [
+    {"@id": "urn:hash:sha256:00688350913f2f292943a274b57019d58889eda272370af261c84e78e204743c",
+      "describedByParameter": "workflow/packed.cwl#main/in1"
+    }
+ ],
+ "steps": [
+   {
+     "@id": "urn:uuid:4305467e-6dfb-11e7-885d-0242ac110002",
+     "@type": "ProcessRun",
+     "step": "workflow/packed.cwl#main/step1"
+   },
+   {
+     "@id": "urn:uuid:c42dc36e-6dfd-11e7-bc24-0242ac110002",
+     "@type": "ProcessRun",
+     "step": "workflow/packed.cwl#main/step2"
+   }   
+ ]
+}
+```
