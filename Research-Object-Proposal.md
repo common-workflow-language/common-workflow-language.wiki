@@ -62,4 +62,6 @@ We can have a basic directory structure as
 Potential attributes/elements of the _workflow-execution.jsonld_ provenance document:
 * **wfprov:WorkflowRun** requires a runID for every workflow execution. This could be achieved by generating a UUID. 
 * **wfprov:describedByWorkflow** can point to the relativised path for workflow specification aggregated in the RO. 
-* **wfprov:ProcessRun** requires an ID or we can 
+* **wfprov:ProcessRun** requires an ID which can be associated to the nested sub-workflow if the process/step consists of a sub-workflow. Every ProcessRun/ProcessExecution will use a set of inputs of possibly various data types. In case of input files or default arguments requiring file object, these should be included into the RO for that run. For all the other input arguments such as string, float, int etc. the ID can be mapped from input object json file to the prov document. 
+* **wfprov:waspartofWorkflowRun* is easy to capture if we decide to have a UUID for the workflow run.
+* **wfprov:describedbyProcess* can either be a cwl underlying tool description  
