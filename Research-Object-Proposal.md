@@ -58,3 +58,8 @@ We can have a basic directory structure as
 * **workflow**: The workflow directory should contain the input object (json file) with relativised paths, normalised and centralised executable workflow file and a subdirectory named as _main_, containing the workflow specification and tool specifications with relativised paths to re-run inside an RO. 
 * **snapshot**: This directory contains copies of the original workflow and tool specifications as-is (thus might contain absolute paths or be host-specific). 
 * **metadata**:  The metadata directory contains mainly provenance about the workflow run, its data products and manifest for this Research Object. The **provenance** subdirectory should contain at least two files, _job-environment.jsonld_ and _workflow-execution.jsonld_. _job-environment.jsonld_ should capture arguments to cwltool actual command line and might contain absolute paths to the files (also copied in the snapshot). _workflow-execution.jsonld_ should contain the information about the workflow execution associated with this RO. The _manifest.json_ file must list all the resources aggregated by this RO which may contain external resources like docker images. 
+
+Potential attributes/elements of the _workflow-execution.jsonld_ provenance document:
+* **wfprov:WorkflowRun** requires a runID for every workflow execution. This could be achieved by generating a UUID. 
+* **wfprov:describedByWorkflow** can point to the relativised path for workflow specification aggregated in the RO. 
+* **wfprov:ProcessRun** requires an ID or we can 
