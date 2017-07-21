@@ -64,4 +64,6 @@ Potential attributes/elements of the _workflow-execution.jsonld_ provenance docu
 * **wfprov:describedByWorkflow** can point to the relativised path for workflow specification aggregated in the RO. 
 * **wfprov:ProcessRun** requires an ID which can be associated to the nested sub-workflow if the process/step consists of a sub-workflow. Every ProcessRun/ProcessExecution will use a set of inputs of possibly various data types. In case of input files or default arguments requiring file object, these should be included into the RO for that run. For all the other input arguments such as string, float, int etc. the ID can be mapped from input object json file to the prov document. 
 * **wfprov:waspartofWorkflowRun** is easy to capture if we decide to have a UUID for the workflow run.
-* **wfprov:describedbyProcess** can either be a cwl underlying tool description or it can be simply a step without any underlying tool description but 
+* **wfprov:describedbyProcess** can either be a cwl underlying tool description or it can be simply a step without any underlying tool description but for the cases when the step/process does not require any underlying tool description, this value should be declared `null` or equivalent. 
+* **wfprov:Artifact** Each artifact in the workflow should be given an ID so that it can be linked to more than one processes if required. 
+* **wfprov:describedbyParameter** can have a link to the workflow input object and the workflow description for the exact value and type respectively. 
