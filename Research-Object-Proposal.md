@@ -59,7 +59,7 @@ We can have a basic directory structure as
 * **snapshot**: This directory contains copies of the original workflow and tool specifications as-is (thus might contain absolute paths or be host-specific). 
 * **metadata**:  The metadata directory contains mainly provenance about the workflow run, its data products and manifest for this Research Object. The **provenance** subdirectory should contain at least two files, _job-environment.jsonld_ and _workflow-execution.jsonld_. _job-environment.jsonld_ should capture arguments to cwltool actual command line and might contain absolute paths to the files (also copied in the snapshot). _workflow-execution.jsonld_ should contain the information about the workflow execution associated with this RO. The _manifest.json_ file must list all the resources aggregated by this RO which may contain external resources like docker images. 
 
-## Level 1 provenance
+### Level 1 provenance
 
 Potential attributes/elements of the _workflow-execution.jsonld_ provenance document:
 
@@ -124,3 +124,9 @@ Draft [JSON-LD](https://json-ld.org/playground/):
  ]
 }
 ```
+### Issues:
+* **unable to run packed.cwl** when tried executing as `../../cwltool.py --debug --provenance fred packed.cwl master-job.json` where `packed.cwl` is the normalized workflow specification file and `master-job.jsob` is the newly created relativised job file, it generated an error as 
+```
+file:/cwltool/fred/workflow/packed.cwl#revtool.cwl
+```
+This is probably because of the fact that `provenance` component is trying to pack already packed cwl workflow specification. 
