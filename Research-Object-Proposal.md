@@ -60,6 +60,8 @@ We can have a basic directory structure as
 * **metadata**:  The metadata directory contains mainly provenance about the workflow run, its data products and manifest for this Research Object. The **provenance** subdirectory should contain at least two files, _job-environment.jsonld_ and _workflow-execution.jsonld_. _job-environment.jsonld_ should capture arguments to cwltool actual command line and might contain absolute paths to the files (also copied in the snapshot). _workflow-execution.jsonld_ should contain the information about the workflow execution associated with this RO. The _manifest.json_ file must list all the resources aggregated by this RO which may contain external resources like docker images. 
 
 Potential attributes/elements of the _workflow-execution.jsonld_ provenance document:
+
+We expect that each workflow run at least contains two files that is, the cwl workflow description file and json input object. 
 * **wfprov:WorkflowRun** requires a runID for every workflow execution. This could be achieved by generating a UUID. 
 * **wfprov:describedByWorkflow** can point to the relativised path for workflow specification aggregated in the RO. 
 * **wfprov:ProcessRun** requires an ID which can be associated to the nested sub-workflow if the process/step consists of a sub-workflow. Every ProcessRun/ProcessExecution will use a set of inputs of possibly various data types. In case of input files or default arguments requiring file object, these should be included into the RO for that run. For all the other input arguments such as string, float, int etc. the ID can be mapped from input object json file to the prov document. 
