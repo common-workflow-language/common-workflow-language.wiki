@@ -136,3 +136,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. SciFlo (historical; doesn't seem to be maintained anymore) https://web.archive.org/web/20161118011409/https://sciflo.jpl.nasa.gov/SciFloWiki/FrontPage
 #. GNU Guix Workflow Language https://git.roelj.com/guix/gwl.git#gnu-guix-workflow-language-extension https://github.com/UMCUGenetics/guix-workflows/blob/master/umcu/workflows/rnaseq.scm
 #. Porcupine https://timvanmourik.github.io/Porcupine/
+#. Parsl (a Parallel Scripting Library for Python) http://parsl-project.org
