@@ -137,3 +137,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. GNU Guix Workflow Language https://git.roelj.com/guix/gwl.git#gnu-guix-workflow-language-extension https://github.com/UMCUGenetics/guix-workflows/blob/master/umcu/workflows/rnaseq.scm
 #. Porcupine https://timvanmourik.github.io/Porcupine/
 #. Parsl (a Parallel Scripting Library for Python) http://parsl-project.org
+#. ECFLOW (Workflow primarily for Meteorological Applications) https://software.ecmwf.int/wiki/display/ECFLOW/ecflow+home
