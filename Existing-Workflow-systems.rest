@@ -138,3 +138,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Porcupine https://timvanmourik.github.io/Porcupine/
 #. Parsl (a Parallel Scripting Library for Python) http://parsl-project.org
 #. ECFLOW (Workflow primarily for Meteorological Applications) https://software.ecmwf.int/wiki/display/ECFLOW/ecflow+home
+#. Ophidia http://ophidia.cmcc.it/
