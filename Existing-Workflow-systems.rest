@@ -141,4 +141,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Ophidia http://ophidia.cmcc.it/
 #. WebLicht https://weblicht.sfs.uni-tuebingen.de/
 #. GATE Cloud https://cloud.gate.ac.uk/
-#. SCIPION http://scipion.cnb.csic.es/m/home/
+#. SCIPION http://scipion.cnb.csic.es/m/home/ https://github.com/I2PC/scipion/wiki/Creating-a-Protocol
