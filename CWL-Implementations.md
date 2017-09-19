@@ -1,10 +1,1 @@
-* [[cwltool (reference implementation)]]
-* [[Rabix]]
-* [[Arvados]]
-* [[Galaxy]]
-* [[Parallel Recipes]]
-* [[Toil]]
-* [[CancerCollaboratory]]
-* [[Airflow|SciDAP]]
-* [[cwl2script]]
-* [[Apache Taverna|Taverna]]
+Moved to https://github.com/common-workflow-language/common-workflow-language#implementations
