@@ -142,3 +142,5 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. WebLicht https://weblicht.sfs.uni-tuebingen.de/
 #. GATE Cloud https://cloud.gate.ac.uk/
 #. SCIPION http://scipion.cnb.csic.es/m/home/ https://github.com/I2PC/scipion/wiki/Creating-a-Protocol
+#. Ergatis http://ergatis.sourceforge.net/
+#. TIGR "Workflow" https://sourceforge.net/projects/tigr-workflow/ http://tigr-workflow.sourceforge.net/
