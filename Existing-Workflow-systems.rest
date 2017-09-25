@@ -68,7 +68,7 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Kronos https://github.com/jtaghiyar/kronos
 #. qsubsec http://doi.org/10.1093/bioinformatics/btv698 https://github.com/alastair-droop/qsubsec
 #. YesWorkflow http://yesworkflow.org
-#. GWF - Grid WorkFlow https://github.com/mailund/gwf http://mailund.github.io/gwf/
+#. gwf - Grid WorkFlow https://github.com/gwforg/gwf http://gwf.readthedocs.io/
 #. Fireworks. https://pythonhosted.org/FireWorks/
 #. NGLess: NGS with less work http://ngless.rtfd.io
 #. pypipegraph https://github.com/TyberiusPrime/pypipegraph
