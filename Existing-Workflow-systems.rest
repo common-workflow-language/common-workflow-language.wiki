@@ -146,3 +146,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. TIGR "Workflow" https://sourceforge.net/projects/tigr-workflow/ http://tigr-workflow.sourceforge.net/
 #. Archivematica https://wiki.archivematica.org/Main_Page (A preservation workflow system that implements the [[ISO-OAIS|https://en.wikipedia.org/wiki/Open_Archival_Information_System]] standard using gearman/MCP)
 #. Martian http://martian-lang.org/about/
+#. BioMAJ http://genouest.github.io/biomaj/
