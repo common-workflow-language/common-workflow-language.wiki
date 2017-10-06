@@ -158,3 +158,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Pwrake https://github.com/misshie/Workflows https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3180464/
 #. Nesoni https://github.com/Victorian-Bioinformatics-Consortium/nesoni
 #. Skam http://skam.sourceforge.net/skam-intro.html
+#. TREVA http://bioinformatics.petermac.org/treva/ http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0095217
