@@ -159,3 +159,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Nesoni https://github.com/Victorian-Bioinformatics-Consortium/nesoni
 #. Skam http://skam.sourceforge.net/skam-intro.html
 #. TREVA http://bioinformatics.petermac.org/treva/ http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0095217
+#. EGene https://www.semanticscholar.org/paper/EGene-a-configurable-pipeline-generation-system-fo-Durham-Kashiwabara/4c0656195b5efcdd3aa7bdcb55fc95a957c150aa https://academic.oup.com/bioinformatics/article/30/18/2659/2475637/EuGene-PP-a-next-generation-automated-annotation
