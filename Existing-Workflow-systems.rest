@@ -153,3 +153,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. BioWBI http://bioinformatics.hsanmartino.it/bits_library/library/00079.pdf
 #. BioWMS http://bioinformatics.hsanmartino.it/bits_library/library/00568.pdf
 #. BioMoby http://biomoby.open-bio.org/ https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-7-523
+#. SIBIOS http://ieeexplore.ieee.org/document/1309094/
