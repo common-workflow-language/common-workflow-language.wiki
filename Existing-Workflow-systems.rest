@@ -172,3 +172,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Eoulsan http://www.outils.genomique.biologie.ens.fr/eoulsan/ https://www.ncbi.nlm.nih.gov/pubmed/22492314
 #. CloudDOE http://clouddoe.iis.sinica.edu.tw/
 #. BioPig https://github.com/JGI-Bioinformatics/biopig https://www.ncbi.nlm.nih.gov/pubmed/24021384
+#. SeqPig https://github.com/HadoopGenomics/SeqPig https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3866557/
