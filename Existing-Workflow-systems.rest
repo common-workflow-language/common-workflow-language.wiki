@@ -179,3 +179,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. NG6 http://ng6.toulouse.inra.fr/ https://www.ncbi.nlm.nih.gov/pubmed/22958229
 #. VIBE http://www.incogen.com/vibe/
 #. VisTrails https://www.vistrails.org/index.php/Main_Page
+#. WDL (Workflow Description Language) https://github.com/broadinstitute/wdl
