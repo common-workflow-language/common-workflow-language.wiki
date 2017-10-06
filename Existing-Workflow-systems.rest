@@ -166,3 +166,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Cyrille2 https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-9-96
 #. PaPy https://code.google.com/archive/p/papy/ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3051902/
 #. JobCenter https://github.com/yeastrc/jobcenter https://scfbm.biomedcentral.com/articles/10.1186/1751-0473-7-8
+#. CoreFlow https://www.ncbi.nlm.nih.gov/pubmed/24503186
