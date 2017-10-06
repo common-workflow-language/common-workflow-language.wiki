@@ -174,3 +174,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. BioPig https://github.com/JGI-Bioinformatics/biopig https://www.ncbi.nlm.nih.gov/pubmed/24021384
 #. SeqPig https://github.com/HadoopGenomics/SeqPig https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3866557/
 #. zymake http://www-personal.umich.edu/~ebreck/code/zymake/ 
+#. JMS https://github.com/RUBi-ZA/JMS http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0134273
