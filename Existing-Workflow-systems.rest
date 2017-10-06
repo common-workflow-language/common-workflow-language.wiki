@@ -168,3 +168,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. JobCenter https://github.com/yeastrc/jobcenter https://scfbm.biomedcentral.com/articles/10.1186/1751-0473-7-8
 #. CoreFlow https://www.ncbi.nlm.nih.gov/pubmed/24503186
 #. dynamic-pipeline https://code.google.com/archive/p/dynamic-pipeline/
+#. XiP http://xip.hgc.jp/wiki/en/Main_Page https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3530915/
