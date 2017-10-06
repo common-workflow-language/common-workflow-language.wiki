@@ -156,3 +156,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. SIBIOS http://ieeexplore.ieee.org/document/1309094/
 #. NGSANE https://github.com/BauerLab/ngsane https://academic.oup.com/bioinformatics/article/30/10/1471/266879/NGSANE-a-lightweight-production-informatics
 #. Pwrake https://github.com/misshie/Workflows https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3180464/
+#. Nesoni https://github.com/Victorian-Bioinformatics-Consortium/nesoni
