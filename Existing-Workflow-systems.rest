@@ -180,3 +180,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. VIBE http://www.incogen.com/vibe/
 #. WDL (Workflow Description Language) https://github.com/broadinstitute/wdl
 #. SciFlow https://github.com/kaizhang/SciFlow (not to be confused with SciFloware and SciFlo).
+#. Bioshake https://github.com/PapenfussLab/bioshake
