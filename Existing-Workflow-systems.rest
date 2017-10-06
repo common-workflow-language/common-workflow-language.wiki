@@ -170,3 +170,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. dynamic-pipeline https://code.google.com/archive/p/dynamic-pipeline/
 #. XiP http://xip.hgc.jp/wiki/en/Main_Page https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3530915/
 #. Eoulsan http://www.outils.genomique.biologie.ens.fr/eoulsan/ https://www.ncbi.nlm.nih.gov/pubmed/22492314
+#. CloudDOE http://clouddoe.iis.sinica.edu.tw/
