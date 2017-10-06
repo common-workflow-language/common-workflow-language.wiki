@@ -177,3 +177,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. JMS https://github.com/RUBi-ZA/JMS http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0134273
 #. CLC Genomics Workbench https://www.qiagenbioinformatics.com/products/clc-genomics-workbench/
 #. NG6 http://ng6.toulouse.inra.fr/ https://www.ncbi.nlm.nih.gov/pubmed/22958229
+#. VIBE http://www.incogen.com/vibe/
