@@ -169,3 +169,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. CoreFlow https://www.ncbi.nlm.nih.gov/pubmed/24503186
 #. dynamic-pipeline https://code.google.com/archive/p/dynamic-pipeline/
 #. XiP http://xip.hgc.jp/wiki/en/Main_Page https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3530915/
+#. Eoulsan http://www.outils.genomique.biologie.ens.fr/eoulsan/ https://www.ncbi.nlm.nih.gov/pubmed/22492314
