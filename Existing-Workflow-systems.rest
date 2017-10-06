@@ -164,3 +164,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Microbase http://www.microbasecloud.com/ 
 #. e-Science Central http://www.esciencecentral.co.uk/ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3538293/
 #. Cyrille2 https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-9-96
+#. PaPy https://code.google.com/archive/p/papy/ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3051902/
