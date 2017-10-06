@@ -178,6 +178,5 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. CLC Genomics Workbench https://www.qiagenbioinformatics.com/products/clc-genomics-workbench/
 #. NG6 http://ng6.toulouse.inra.fr/ https://www.ncbi.nlm.nih.gov/pubmed/22958229
 #. VIBE http://www.incogen.com/vibe/
-#. VisTrails https://www.vistrails.org/index.php/Main_Page
 #. WDL (Workflow Description Language) https://github.com/broadinstitute/wdl
 #. SciFlow https://github.com/kaizhang/SciFlow (not to be confused with SciFloware and SciFlo).
