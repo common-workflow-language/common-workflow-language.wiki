@@ -154,3 +154,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. BioWMS http://bioinformatics.hsanmartino.it/bits_library/library/00568.pdf
 #. BioMoby http://biomoby.open-bio.org/ https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-7-523
 #. SIBIOS http://ieeexplore.ieee.org/document/1309094/
+#. NGSANE https://github.com/BauerLab/ngsane https://academic.oup.com/bioinformatics/article/30/10/1471/266879/NGSANE-a-lightweight-production-informatics
