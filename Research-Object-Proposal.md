@@ -130,3 +130,8 @@ Draft [JSON-LD](https://json-ld.org/playground/):
 file:/cwltool/fred/workflow/packed.cwl#revtool.cwl
 ```
 This is probably because of the fact that `provenance` component is trying to pack already packed cwl workflow specification. 
+* **Resolved:** When a packed cwl file is executed, the command is as follows: 
+```
+../../cwltool.py --debug --provenance fred packed.cwl#main master-job.json
+```
+
