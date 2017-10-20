@@ -124,13 +124,17 @@ Draft [JSON-LD](https://json-ld.org/playground/):
  ]
 }
 ```
+
+
+
 ### Issues:
 * **unable to run packed.cwl** when tried executing as `../../cwltool.py --debug --provenance fred packed.cwl master-job.json` where `packed.cwl` is the normalized workflow specification file and `master-job.jsob` is the newly created relativised job file, it generated an error as 
 ```
 file:/cwltool/fred/workflow/packed.cwl#revtool.cwl
 ```
 This is probably because of the fact that `provenance` component is trying to pack already packed cwl workflow specification. 
-* **Resolved:** When a packed cwl file is executed, the command is as follows: 
+
+**Resolved:** When a packed cwl file is executed, the command is as follows: 
 ```
 ../../cwltool.py --debug --provenance fred packed.cwl#main master-job.json
 ```
