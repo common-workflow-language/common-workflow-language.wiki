@@ -138,4 +138,12 @@ This is probably because of the fact that `provenance` component is trying to pa
 ```
 ../../cwltool.py --debug --provenance fred packed.cwl#main master-job.json
 ```
+### Existing RO: 
+The existing RO contains the relativised inputs, outputs, packed CWL workflow file and master job file containing relative path to the files in the RO. 
+
+**SHA1 OR SHA256:**
+Currently we are using SHA1 hash to relativise the paths of the input and output files with respect to an RO but there has been an interesting discussion [here](https://github.com/common-workflow-language/cwlviewer/issues/173) about hash collisions so possibly we can consider sha256 or stronger in future.The existing cwltool implementation provides sha1 hash checksums for the file objects which will be required to be converted to **sha256** in order to be consistent. 
+
+
+
 
