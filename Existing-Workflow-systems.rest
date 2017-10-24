@@ -182,3 +182,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. SciFlow https://github.com/kaizhang/SciFlow (not to be confused with SciFloware and SciFlo).
 #. Bioshake https://github.com/PapenfussLab/bioshake
 #. SciPipe http://scipipe.org
+#. Kapacitor / TICKscripts https://docs.influxdata.com/kapacitor/v1.3//tick/
