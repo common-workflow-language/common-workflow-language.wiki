@@ -183,3 +183,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Bioshake https://github.com/PapenfussLab/bioshake
 #. SciPipe http://scipipe.org
 #. Kapacitor / TICKscripts https://docs.influxdata.com/kapacitor/v1.3//tick/
+#. AiiDA: Automated Interactive Infrastructure and Database for Computational Science http://www.aiida.net/
