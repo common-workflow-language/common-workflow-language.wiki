@@ -184,3 +184,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. SciPipe http://scipipe.org
 #. Kapacitor / TICKscripts https://docs.influxdata.com/kapacitor/v1.3//tick/
 #. AiiDA: Automated Interactive Infrastructure and Database for Computational Science http://www.aiida.net/
+#. Reflow: a language and runtime for distributed, integrated data processing in the cloud https://github.com/grailbio/reflow
