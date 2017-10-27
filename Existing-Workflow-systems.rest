@@ -186,3 +186,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. AiiDA: Automated Interactive Infrastructure and Database for Computational Science http://www.aiida.net/
 #. Reflow: a language and runtime for distributed, integrated data processing in the cloud https://github.com/grailbio/reflow
 #. Resolwe: an open source dataflow package for Django framework https://github.com/genialis/resolwe
+#. Yahoo! Pipes (historical) https://en.wikipedia.org/wiki/Yahoo!_Pipes
