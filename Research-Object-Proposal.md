@@ -125,6 +125,11 @@ Draft [JSON-LD](https://json-ld.org/playground/):
 }
 ```
 
+#### PROV-N
+
+Attempt to model the above as [PROV-N](https://www.w3.org/TR/prov-n/) with a couple of `wfprov` terms: https://gist.github.com/stain/610e6802b10dfbadf5d32c9d8d258a25
+
+
 
 
 ### Issues:
