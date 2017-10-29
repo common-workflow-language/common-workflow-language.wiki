@@ -188,3 +188,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Resolwe: an open source dataflow package for Django framework https://github.com/genialis/resolwe
 #. Yahoo! Pipes (historical) https://en.wikipedia.org/wiki/Yahoo!_Pipes
 #. Walrus https://github.com/fjukstad/walrus
+#. Apache Beam https://beam.apache.org/
