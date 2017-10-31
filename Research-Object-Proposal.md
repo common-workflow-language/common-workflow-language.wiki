@@ -151,6 +151,8 @@ Currently we are using SHA1 hash to relativise the paths of the input and output
 
 **Getting started with PROV documents:** We can start with [prov Python package](http://prov.readthedocs.io/en/latest/)as format to write this document. The sample PROV document given above is using sha256 identifiers so as mentioned earlier we can relate that to data in the RO (relativised using sha1 hash). 
 
+Here is a [sample PROV document](https://gist.github.com/stain/610e6802b10dfbadf5d32c9d8d258a25) which is using different specifications such as PROV-N, wfdesc and wfprov.  
+
 
 
 
