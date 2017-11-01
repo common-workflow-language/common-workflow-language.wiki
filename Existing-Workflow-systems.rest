@@ -189,3 +189,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Yahoo! Pipes (historical) https://en.wikipedia.org/wiki/Yahoo!_Pipes
 #. Walrus https://github.com/fjukstad/walrus
 #. Apache Beam https://beam.apache.org/
+#. CLOSHA https://closha.kobic.re.kr/ https://www.bioexpress.re.kr/go_tutorial http://docplayer.net/19700397-Closha-manual-ver1-1-kobic-korean-bioinformation-center-kogun82-kribb-re-kr-2016-05-08-bioinformatics-workflow-management-system-in-bio-express.html
