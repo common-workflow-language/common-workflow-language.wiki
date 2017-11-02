@@ -1,6 +1,7 @@
 ============================================
 Computational Data Analysis Workflow Systems
 ============================================
+Permalink: https://s.apache.org/existing-workflow-systems
 
 An incomplete list
 ------------------
