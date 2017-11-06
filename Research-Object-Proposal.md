@@ -72,62 +72,11 @@ We expect that each workflow run at least contains two files that is, the cwl wo
 * **wfprov:Artifact** Each artifact in the workflow should be given an ID so that it can be linked to more than one processes if required. 
 * **wfprov:describedbyParameter** can have a link to the workflow input object and the workflow description for the exact value and type respectively. 
 
-Draft [JSON-LD](https://json-ld.org/playground/):
-
-```json
-{ "@context": {
-   
-    "prov": "http://www.w3.org/ns/prov#",
-  "wfdesc": "http://purl.org/wf4ever/wfdesc#",
-  "wfprov": "http://purl.org/wf4ever/wfprov#",
-  "@vocab": "http://purl.org/wf4ever/wfprov#",
-  "steps": { "@reverse": "wfprov:wasPartOfWorkflowRun", "@type": "@id" },
-  "workflow": {"@id": "wfprov:describedByWorkflow", "@type": "@id" },
-  "step": {"@id": "wfprov:describedByWorkflow", "@type": "@id" },
-  "inputs": {"@id": "wfprov:describedByProcess","@type": "@id" },
-  "outputs": { "@reverse": "wfprov:wasOutputFrom"}
-},
- 
- "@id": "urn:uuid:2e1287e0-6dfb-11e7-8acf-0242ac110002",
- "@type": "WorkflowRun",
- "workflow": "workflow/packed.cwl#main",
- "inputs": [
-   {"@id": "urn:hash:sha256:5891b5b522d5df086d0ff0b110fbd9d21bb4fc7163af34d08286a2e846f6be03",
-    "describedByParameter": "workflow/packed.cwl#main/in1"
-    },
-   
-   {"@id": "workflow/input.json#in2",
-    "describedByParameter": "workflow/packed.cwl#main/in2"
-    },
-
-   {"@id": "workflow/input.json#in3",
-    "describedByParameter": "workflow/packed.cwl#main/in3"
-     } 
-   
- ],
- "outputs": [
-    {"@id": "urn:hash:sha256:00688350913f2f292943a274b57019d58889eda272370af261c84e78e204743c",
-      "describedByParameter": "workflow/packed.cwl#main/in1"
-    }
- ],
- "steps": [
-   {
-     "@id": "urn:uuid:4305467e-6dfb-11e7-885d-0242ac110002",
-     "@type": "ProcessRun",
-     "step": "workflow/packed.cwl#main/step1"
-   },
-   {
-     "@id": "urn:uuid:c42dc36e-6dfd-11e7-bc24-0242ac110002",
-     "@type": "ProcessRun",
-     "step": "workflow/packed.cwl#main/step2"
-   }   
- ]
-}
-```
 
 #### PROV-N
 
-Attempt to model the above as [PROV-N](https://www.w3.org/TR/prov-n/) with a couple of `wfprov` terms: https://gist.github.com/stain/610e6802b10dfbadf5d32c9d8d258a25
+Attempt to model the above as [PROV-N](https://www.w3.org/TR/prov-n/) with a couple of `wfprov` terms: 
+[Example workflow run provenance](Example-workflow-run-provenance)
 
 
 
