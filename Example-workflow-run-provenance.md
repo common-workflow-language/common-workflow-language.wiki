@@ -19,7 +19,7 @@ default <app://579c1b74-b328-4da6-80a8-a2ffef2ac9b5/>
 
 // Level 1 provenance of workflow run
 
-activity(run:2e1287e0-6dfb-11e7-8acf-0242ac110002, , , [prov:type='wfprov:WorkflowRun', prov:label="Run of workflow/packed.cwl#main"])    
+activity(run:2e1287e0-6dfb-11e7-8acf-0242ac110002, -, -, [prov:type='wfprov:WorkflowRun', prov:label="Run of workflow/packed.cwl#main"])    
     start(run:2e1287e0-6dfb-11e7-8acf-0242ac110002, -, -, -, 2017-10-27T14:24:00+01:00)  
 
     // The engine is the SoftwareAgent that is executing our Workflow plan
