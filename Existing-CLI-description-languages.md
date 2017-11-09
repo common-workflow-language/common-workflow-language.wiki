@@ -111,5 +111,8 @@ http://algorun.org/documentation
 http://yabi.readthedocs.io/en/latest/tools.html#tool-description
 
 # Boutiques descriptors
+http://boutiques.github.io/
+
+https://github.com/boutiques/boutiques
 
 https://github.com/boutiques/boutiques/blob/master/schema/README.md
