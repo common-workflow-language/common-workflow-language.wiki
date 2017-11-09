@@ -200,3 +200,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Max/MSP https://cycling74.com/products/max/
 #. NoFlo https://noflojs.org/
 #. Flowstone http://www.dsprobotics.com/flowstone.html
+#. HyperLoom https://code.it4i.cz/ADAS/loom https://code.it4i.cz/ADAS/loom
