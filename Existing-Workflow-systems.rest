@@ -195,3 +195,6 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. WopMars https://github.com/aitgon/wopmars http://wopmars.readthedocs.io/
 #. flowing-clj https://github.com/stain/flowing-clj
 #. Plumbing and Graph https://github.com/plumatic/plumbing
+#. LabView http://www.ni.com/en-us/shop/labview.html
+#. MyOpenLab http://myopenlab.org/
+#. Max/MSP https://cycling74.com/products/max/
