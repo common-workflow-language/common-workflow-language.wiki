@@ -199,3 +199,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. MyOpenLab http://myopenlab.org/
 #. Max/MSP https://cycling74.com/products/max/
 #. NoFlo https://noflojs.org/
+#. Flowstone http://www.dsprobotics.com/flowstone.html
