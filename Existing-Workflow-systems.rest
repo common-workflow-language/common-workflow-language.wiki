@@ -201,3 +201,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. NoFlo https://noflojs.org/
 #. Flowstone http://www.dsprobotics.com/flowstone.html
 #. HyperLoom https://code.it4i.cz/ADAS/loom https://code.it4i.cz/ADAS/loom
+#. Boutiques http://boutiques.github.io/ https://github.com/boutiques/boutiques
