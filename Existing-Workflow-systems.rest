@@ -198,3 +198,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. LabView http://www.ni.com/en-us/shop/labview.html
 #. MyOpenLab http://myopenlab.org/
 #. Max/MSP https://cycling74.com/products/max/
+#. NoFlo https://noflojs.org/
