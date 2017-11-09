@@ -9,7 +9,7 @@ document
 prefix wfprov <http://purl.org/wf4ever/wfprov#>
 prefix prov <http://www.w3.org/ns/prov#>
 prefix wfdesc <http://purl.org/wf4ever/wfdesc#>
-prefix wf <app://579c1b74-b328-4da6-80a8-a2ffef2ac9b5/workflow/packed.cwl#>
+prefix wf <https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df0954/workflows/hello/hello.cwl#>
 prefix input <app://579c1b74-b328-4da6-80a8-a2ffef2ac9b5/workflow/input.json#>
 prefix run <urn:uuid:>
 prefix engine <urn:uuid:>
