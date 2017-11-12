@@ -13,6 +13,12 @@ Authors:
  - @kdmurray91
  - @mr-c
 
+# Update
+
+The `docker` drop in replacements [udocker](https://github.com/indigo-dc/udocker) and [dx-docker](https://github.com/dnanexus/dx-toolkit/blob/master/src/python/scripts/dx-docker) now implement variations on the ideas outlined below and both are support via the CWL reference runner: https://github.com/common-workflow-language/cwltool#running-user-space-implementations-of-docker
+
+---
+
 Candidates:
 -----------
  
