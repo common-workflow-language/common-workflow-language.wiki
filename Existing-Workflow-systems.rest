@@ -203,3 +203,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. HyperLoom https://code.it4i.cz/ADAS/loom https://code.it4i.cz/ADAS/loom
 #. Dask http://dask.pydata.org/en/latest/ https://github.com/dask/dask
 #. Stimela https://github.com/SpheMakh/Stimela https://github.com/SpheMakh/Stimela/wiki https://www.acru.ukzn.ac.za/~cosmosafari2017/wp-content/uploads/2017/02/makhathini.pdf
+#. JTracker http://www.jthub.co/ https://github.com/icgc-dcc/jtracker
