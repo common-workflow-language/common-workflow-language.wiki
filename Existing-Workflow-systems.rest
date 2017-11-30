@@ -206,3 +206,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. JTracker http://www.jthub.co/ https://github.com/icgc-dcc/jtracker
 #. PipelineDog http://pipeline.dog/ https://github.com/zhouanbo/pipelinedog https://doi.org/10.1093/bioinformatics/btx759 
 #. DALiuGE https://arxiv.org/abs/1702.07617 https://github.com/ICRAR/daliuge https://daliuge.readthedocs.io/
+#. Overseer https://github.com/framed-data/overseer
