@@ -91,7 +91,7 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Script of Scripts https://github.com/vatlab/SoS https://vatlab.github.io/sos-docs/
 #. XNAT Pipeline Engine https://wiki.xnat.org/display/XNAT/Pipeline+Engine https://wiki.xnat.org/display/XNAT/XNAT+Pipeline+Development+Schema
 #. Metapipe https://github.com/TorkamaniLab/metapipe
-#. OCCAM (Open Curation for Computer Architecture Modeling) https://occam.cs.pitt.edu/ 
+#. OCCAM (Open Curation for Computer Architecture Modeling) https://occam.cs.pitt.edu/
 #. Copernicus http://www.copernicus-computing.org
 #. iRODS Rule Language https://github.com/samuell/irods-cheatsheets/blob/master/irods-rule-lang-full-guide.md
 #. VisTrails https://www.vistrails.org
@@ -163,7 +163,7 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. TREVA http://bioinformatics.petermac.org/treva/ http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0095217
 #. EGene https://www.semanticscholar.org/paper/EGene-a-configurable-pipeline-generation-system-fo-Durham-Kashiwabara/4c0656195b5efcdd3aa7bdcb55fc95a957c150aa https://academic.oup.com/bioinformatics/article/30/18/2659/2475637/EuGene-PP-a-next-generation-automated-annotation
 #. WEP https://bioinformatics.cineca.it/wep/ https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-14-S7-S11
-#. Microbase http://www.microbasecloud.com/ 
+#. Microbase http://www.microbasecloud.com/
 #. e-Science Central http://www.esciencecentral.co.uk/ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3538293/
 #. Cyrille2 https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-9-96
 #. PaPy https://code.google.com/archive/p/papy/ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3051902/
@@ -175,7 +175,7 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. CloudDOE http://clouddoe.iis.sinica.edu.tw/
 #. BioPig https://github.com/JGI-Bioinformatics/biopig https://www.ncbi.nlm.nih.gov/pubmed/24021384
 #. SeqPig https://github.com/HadoopGenomics/SeqPig https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3866557/
-#. zymake http://www-personal.umich.edu/~ebreck/code/zymake/ 
+#. zymake http://www-personal.umich.edu/~ebreck/code/zymake/
 #. JMS https://github.com/RUBi-ZA/JMS http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0134273
 #. CLC Genomics Workbench https://www.qiagenbioinformatics.com/products/clc-genomics-workbench/
 #. NG6 http://ng6.toulouse.inra.fr/ https://www.ncbi.nlm.nih.gov/pubmed/22958229
@@ -204,7 +204,8 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Dask http://dask.pydata.org/en/latest/ https://github.com/dask/dask
 #. Stimela https://github.com/SpheMakh/Stimela https://github.com/SpheMakh/Stimela/wiki https://www.acru.ukzn.ac.za/~cosmosafari2017/wp-content/uploads/2017/02/makhathini.pdf
 #. JTracker http://www.jthub.co/ https://github.com/icgc-dcc/jtracker
-#. PipelineDog http://pipeline.dog/ https://github.com/zhouanbo/pipelinedog https://doi.org/10.1093/bioinformatics/btx759 
+#. PipelineDog http://pipeline.dog/ https://github.com/zhouanbo/pipelinedog https://doi.org/10.1093/bioinformatics/btx759
 #. DALiuGE https://arxiv.org/abs/1702.07617 https://github.com/ICRAR/daliuge https://daliuge.readthedocs.io/
 #. Overseer https://github.com/framed-data/overseer
 #. Squonk https://squonk.it/
+#. GC3Pie https://github.com/uzh/gc3pie
