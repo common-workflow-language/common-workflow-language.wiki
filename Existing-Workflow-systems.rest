@@ -209,3 +209,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Overseer https://github.com/framed-data/overseer
 #. Squonk https://squonk.it/
 #. GC3Pie https://github.com/uzh/gc3pie
+#. Fractalide https://github.com/fractalide/fractalide
