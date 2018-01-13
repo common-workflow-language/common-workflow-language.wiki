@@ -13,7 +13,8 @@ prefix wf <https://w3id.org/cwl/view/git/933bf2a1a1cce32d88f88f136275535da9df095
 prefix input <app://579c1b74-b328-4da6-80a8-a2ffef2ac9b5/workflow/input.json#>
 prefix run <urn:uuid:>
 prefix engine <urn:uuid:>
-prefix data <urn:hash:sha256:>
+// RFC6920 hash identifiers
+prefix data <nih:sha-256;
 
 default <app://579c1b74-b328-4da6-80a8-a2ffef2ac9b5/>
 
