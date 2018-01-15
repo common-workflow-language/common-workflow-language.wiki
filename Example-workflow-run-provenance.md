@@ -14,7 +14,7 @@ prefix input <app://579c1b74-b328-4da6-80a8-a2ffef2ac9b5/workflow/input.json#>
 prefix run <urn:uuid:>
 prefix engine <urn:uuid:>
 // RFC6920 hash identifiers
-prefix data <nih:sha-256;
+prefix data <nih:sha-256;>
 
 default <app://579c1b74-b328-4da6-80a8-a2ffef2ac9b5/>
 
