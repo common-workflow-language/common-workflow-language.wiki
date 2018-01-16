@@ -210,3 +210,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Squonk https://squonk.it/
 #. GC3Pie https://github.com/uzh/gc3pie
 #. Fractalide https://github.com/fractalide/fractalide
+#. TOGGLe https://doi.org/10.1101/245480 http://toggle.southgreen.fr/
