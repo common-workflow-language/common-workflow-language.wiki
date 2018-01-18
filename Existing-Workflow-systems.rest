@@ -9,6 +9,7 @@ An incomplete list
 Please add new entries at the bottom.
 
 See also: https://github.com/pditommaso/awesome-pipeline
+
 #. Arvados http://arvados.org
 #. Taverna http://www.taverna.org.uk/
 #. Galaxy http://galaxyproject.org/
