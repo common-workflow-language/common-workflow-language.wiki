@@ -9,7 +9,6 @@ An incomplete list
 Please add new entries at the bottom.
 
 See also: https://github.com/pditommaso/awesome-pipeline
-#. Askalon http://www.askalon.org
 #. Arvados http://arvados.org
 #. Taverna http://www.taverna.org.uk/
 #. Galaxy http://galaxyproject.org/
@@ -211,3 +210,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. GC3Pie https://github.com/uzh/gc3pie
 #. Fractalide https://github.com/fractalide/fractalide
 #. TOGGLe https://doi.org/10.1101/245480 http://toggle.southgreen.fr/
+#. Askalon http://www.askalon.org
