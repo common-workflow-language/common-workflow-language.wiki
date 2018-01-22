@@ -212,3 +212,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Fractalide https://github.com/fractalide/fractalide
 #. TOGGLe https://doi.org/10.1101/245480 http://toggle.southgreen.fr/
 #. Askalon http://www.askalon.org
+#. Eclipse ICE (The Integrated Computational Environment) https://www.eclipse.org/ice
