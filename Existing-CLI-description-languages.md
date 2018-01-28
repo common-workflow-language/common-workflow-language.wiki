@@ -120,3 +120,5 @@ https://github.com/boutiques/boutiques/blob/master/schema/README.md
 
 #  Curious Containers
 https://www.curious-containers.cc/
+https://github.com/somnonetz/tds-experiment/blob/master/curious-containers/tds-experiment.json
+https://github.com/curious-containers/faice#faice-description-format
