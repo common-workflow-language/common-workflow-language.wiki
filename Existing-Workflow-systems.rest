@@ -42,7 +42,7 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Azkaban https://azkaban.github.io/
 #. Apache NiFi https://nifi.apache.org/docs/nifi-docs/html/overview.html
 #. flowr (R-based) http://docs.flowr.space/ https://github.com/sahilseth/flowr
-#. Mistral https://github.com/arteria-project https://wiki.openstack.org/wiki/Mistral#What_is_Mistral.3F https://wiki.openstack.org/wiki/Mistral/DSLv2
+#. Mistral https://github.com/arteria-project https://wiki.openstack.org/wiki/Mistral#What_is_Mistral.3F https://docs.openstack.org/mistral/latest/user/wf_lang_v2.html
 #. nipype http://nipy.org/nipype/
 #. End of Day https://github.com/joestubbs/endofday
 #. BioDSL https://github.com/maasha/BioDSL
