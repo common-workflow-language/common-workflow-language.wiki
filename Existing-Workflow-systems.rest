@@ -215,3 +215,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Eclipse ICE (The Integrated Computational Environment) https://www.eclipse.org/ice
 #. Sandia Analysis Workbench (SAW) http://www.sandia.gov/saw/
 #. dispel4py https://github.com/dispel4py/dispel4py
+#. Jobber https://pypi.python.org/pypi/Jobber/0.1.4
