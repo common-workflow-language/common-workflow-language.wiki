@@ -216,3 +216,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Sandia Analysis Workbench (SAW) http://www.sandia.gov/saw/
 #. dispel4py https://github.com/dispel4py/dispel4py
 #. Jobber https://pypi.python.org/pypi/Jobber/0.1.4
+#. NeatSeq-Flow http://neatseq-flow.readthedocs.io/
