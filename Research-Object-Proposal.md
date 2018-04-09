@@ -1,6 +1,9 @@
 **Edit**: This page may be outdated, see instead https://doi.org/10.5281/zenodo.1208477 for the actual PROV workflow trace and Research Object structure.
 
 
+***
+ 
+
 This is a proposal document for Research Objects to capture provenance of CWL workflow runs, as well as associated metadata. 
 
 Draft notes by: @FarahZKhan, @stain
