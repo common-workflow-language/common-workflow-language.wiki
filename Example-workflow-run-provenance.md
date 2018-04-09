@@ -1,3 +1,5 @@
+**Edit**: This example is now outdated, see instead https://doi.org/10.5281/zenodo.1208477 for the actual workflow trace and Research Object structure.
+
 Manual draft of [PROV-N](https://www.w3.org/TR/prov-n/) output for provenance of workflow run as part of [Research Object Proposal](Research-Object-Proposal) work in cwltool.  
 
 (PROV-N serialization used for PROV clarity, other [PROV serializations](https://www.w3.org/TR/prov-overview/) are [available](http://lucmoreau.github.io/ProvToolbox/) -- in particular we will probably prefer a [PROV-O](https://www.w3.org/TR/prov-o/) serialization with a [JSON-LD](https://json-ld.org/) `@context` making it semi-readable JSON.
