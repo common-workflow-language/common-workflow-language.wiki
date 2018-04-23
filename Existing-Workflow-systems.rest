@@ -218,3 +218,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Jobber https://pypi.python.org/pypi/Jobber/0.1.4
 #. NeatSeq-Flow http://neatseq-flow.readthedocs.io/
 #. S4M https://bitbucket.org/uqokorn/s4m_base/wiki/Home
+#. Loom http://med.stanford.edu/gbsc/loom.html https://github.com/StanfordBioinformatics/loom http://loom.readthedocs.io/en/latest/templates.html
