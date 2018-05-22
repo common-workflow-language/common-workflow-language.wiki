@@ -221,3 +221,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Loom http://med.stanford.edu/gbsc/loom.html https://github.com/StanfordBioinformatics/loom http://loom.readthedocs.io/en/latest/templates.html
 #. Watchdog https://doi.org/10.1186/s12859-018-2107-4 https://github.com/klugem/watchdog
 #. phpflo https://github.com/phpflo/phpflo
+#. BASTet: Berkeley Analysis and Storage Toolkit https://openmsi.nersc.gov/openmsi/client/bastet.html https://biorack.github.io/BASTet/ https://doi.org/10.1021/ac402540a
