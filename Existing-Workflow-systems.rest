@@ -222,3 +222,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Watchdog https://doi.org/10.1186/s12859-018-2107-4 https://github.com/klugem/watchdog
 #. phpflo https://github.com/phpflo/phpflo
 #. BASTet: Berkeley Analysis and Storage Toolkit https://openmsi.nersc.gov/openmsi/client/bastet.html https://biorack.github.io/BASTet/ https://doi.org/10.1109/TVCG.2017.2744479
+#. Tavaxy: Pattern based workflow system for the bioinformatics domain http://www.tavaxy.org/
