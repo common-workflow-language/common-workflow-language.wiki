@@ -223,3 +223,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. phpflo https://github.com/phpflo/phpflo
 #. BASTet: Berkeley Analysis and Storage Toolkit https://openmsi.nersc.gov/openmsi/client/bastet.html https://biorack.github.io/BASTet/ https://doi.org/10.1109/TVCG.2017.2744479
 #. Tavaxy: Pattern based workflow system for the bioinformatics domain http://www.tavaxy.org/
+#. Ginflow: Decentralised adaptive workflow engine https://ginflow.inria.fr/
