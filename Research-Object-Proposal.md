@@ -122,10 +122,9 @@ Below is the list of metadata which [CWL-metrics](https://github.com/inutano/cwl
   - Container ID
     - same information which `cwltool --record-container-id` produces
     - CWL-metrics uses `--record-container-id` and `--leave-containers` options and `docker inspect <container id>` to get container runtime information
-    - ref: #649
+    - ref: https://github.com/common-workflow-language/cwltool/pull/649
   - Tool status (success of permanentFail)
   - List of `File` type input and their sizes (including intermediate files)
   - List of `File` type output and their sizes
 
 Current implementation of CWL-metrics parses `cwltool --debug` stdout to get those information, thus it forces users to use many options on running cwltool.
-
