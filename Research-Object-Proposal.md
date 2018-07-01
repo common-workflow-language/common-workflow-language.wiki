@@ -108,6 +108,24 @@ Currently we are using SHA1 hash to relativise the paths of the input and output
 
 Here is a [sample PROV document](https://gist.github.com/stain/610e6802b10dfbadf5d32c9d8d258a25) which is using different specifications such as PROV-N, wfdesc and wfprov.  
 
+## Notes from CoFest 2018
 
+Below is the list of metadata which CWL-metrics currently uses. @inutano wants CWL-prov to have them as well so that CWL-prov can use CWL-prov output as an input of CWL-metrics, and put the metrics data back in the Research Object data.
 
+- Workflow
+  - StartDate
+  - EndDate
+  - CWL filename
+- Steps
+  - Step name
+  - CWL filename
+  - Container ID
+    - same information which `cwltool --record-container-id` produces
+    - CWL-metrics uses `--record-container-id` and `--leave-containers` options and `docker inspect <container id>` to get container runtime information
+    - ref: #649
+  - Tool status (success of permanentFail)
+  - List of `File` type input and their sizes (including intermediate files)
+  - List of `File` type output and their sizes
+
+Current implementation of CWL-metrics parses `cwltool --debug` stdout to get those information, thus it forces users to use many options on running cwltool.
 
