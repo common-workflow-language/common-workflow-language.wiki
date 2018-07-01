@@ -110,7 +110,7 @@ Here is a [sample PROV document](https://gist.github.com/stain/610e6802b10dfbadf
 
 ## Notes from CoFest 2018
 
-Below is the list of metadata which [CWL-metrics](https://github.com/inutano/cwl-metrics) currently uses. @inutano wants CWL-prov to have them as well so that CWL-prov can use CWL-prov output as an input of CWL-metrics, and put the metrics data back in the Research Object data.
+Below is the list of metadata which [CWL-metrics](https://github.com/inutano/cwl-metrics) currently uses. @inutano wants CWL-prov to have them as well so that CWL-metrics can extract the metadata from `cwltool --provenance` output, and put the metrics data back in the Research Object.
 
 - Workflow
   - StartDate
