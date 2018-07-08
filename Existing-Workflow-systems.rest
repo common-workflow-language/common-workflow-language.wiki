@@ -226,3 +226,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Ginflow: Decentralised adaptive workflow engine https://ginflow.inria.fr/
 #. SciApps: A cloud-based platform for reproducible bioinformatics workflows https://doi.org/10.1093/bioinformatics/bty439 https://www.sciapps.org/
 #. Stoa: Script Tracking for Observational Astronomy https://github.com/petehague/Stoa
+#. Collective Knowledge (CK) framework http://cknowledge.org/
