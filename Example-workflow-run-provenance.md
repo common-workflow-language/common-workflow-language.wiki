@@ -1,6 +1,5 @@
-**Edit**: This page is outdated, see instead https://github.com/common-workflow-language/cwlprov for the CWLProv profile.
+This page is outdated, see instead the [CWLProv profile](https://github.com/common-workflow-language/cwlprov).
 ---
-
 
 Manual draft of [PROV-N](https://www.w3.org/TR/prov-n/) output for provenance of workflow run as part of [Research Object Proposal](Research-Object-Proposal) work in cwltool.  
 
