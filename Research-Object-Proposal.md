@@ -1,4 +1,4 @@
-**Edit**: This page may be outdated, see instead https://doi.org/10.5281/zenodo.1208477 for the actual PROV workflow trace and Research Object structure.
+**Edit**: This page is outdated, see instead https://github.com/common-workflow-language/cwlprov for the CWLProv profile.
 
 
 ***
