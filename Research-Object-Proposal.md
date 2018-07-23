@@ -1,4 +1,4 @@
-This page is outdated, see instead https://github.com/common-workflow-language/cwlprov for the CWLProv profile.
+This page is outdated, see instead the [CWLProv profile](https://github.com/common-workflow-language/cwlprov).
 ---
  
 
