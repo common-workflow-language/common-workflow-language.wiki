@@ -1,7 +1,5 @@
 **Edit**: This page is outdated, see instead https://github.com/common-workflow-language/cwlprov for the CWLProv profile.
-
-
-***
+---
  
 
 This is a proposal document for Research Objects to capture provenance of CWL workflow runs, as well as associated metadata. 
