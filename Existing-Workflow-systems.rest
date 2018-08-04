@@ -203,7 +203,7 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. HyperLoom https://code.it4i.cz/ADAS/loom https://code.it4i.cz/ADAS/loom
 #. Dask http://dask.pydata.org/en/latest/ https://github.com/dask/dask
 #. Stimela https://github.com/SpheMakh/Stimela https://github.com/SpheMakh/Stimela/wiki https://www.acru.ukzn.ac.za/~cosmosafari2017/wp-content/uploads/2017/02/makhathini.pdf
-#. JTracker https://jthub.co/ https://github.com/jtracker-io
+#. JTracker https://jtracker.io/ https://github.com/jtracker-io
 #. PipelineDog http://pipeline.dog/ https://github.com/zhouanbo/pipelinedog https://doi.org/10.1093/bioinformatics/btx759
 #. DALiuGE https://arxiv.org/abs/1702.07617 https://github.com/ICRAR/daliuge https://daliuge.readthedocs.io/
 #. Overseer https://github.com/framed-data/overseer
