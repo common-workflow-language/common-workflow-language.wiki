@@ -122,3 +122,7 @@ https://github.com/boutiques/boutiques/blob/master/schema/README.md
 https://www.curious-containers.cc/
 https://github.com/somnonetz/tds-experiment/blob/master/curious-containers/tds-experiment.json
 https://github.com/curious-containers/faice#faice-description-format
+
+# bioGUI
+https://doi.org/10.7287/peerj.preprints.27095v1
+https://github.com/mjoppich/bioGUI
