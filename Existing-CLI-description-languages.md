@@ -126,3 +126,4 @@ https://github.com/curious-containers/faice#faice-description-format
 # bioGUI
 https://doi.org/10.7287/peerj.preprints.27095v1
 https://github.com/mjoppich/bioGUI
+https://www.bio.ifi.lmu.de/software/biogui/index.html
