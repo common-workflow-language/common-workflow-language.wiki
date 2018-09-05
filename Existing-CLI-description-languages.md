@@ -127,3 +127,9 @@ https://github.com/curious-containers/faice#faice-description-format
 https://doi.org/10.7287/peerj.preprints.27095v1
 https://github.com/mjoppich/bioGUI
 https://www.bio.ifi.lmu.de/software/biogui/index.html
+
+# clap
+
+https://docs.rs/clap/2.32.0/clap/struct.App.html#method.from_yaml
+
+clap is a Rust library for command line argument parser with features similar to argparse in Python. It support loading arguments and subcommands from an YAML description.
