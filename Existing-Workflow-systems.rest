@@ -232,3 +232,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. BioWorkbench (Swift-based) https://arxiv.org/abs/1801.03915 https://github.com/mmondelli/bioworkbench
 #. ENVI Task Engine https://gbdxdocs.digitalglobe.com/docs/envi-task-engine https://www.harrisgeospatial.com/Learn/Whitepapers/TabId/2359/ArtMID/10212/ArticleID/17299/Workflow-Tools-in-ENVI.aspx https://envi-py-engine.readthedocs.io/en/latest/index.html
 #. Pypeline https://github.com/cgarciae/pypeln
+#. mpipe http://vmlaker.github.io/mpipe/
