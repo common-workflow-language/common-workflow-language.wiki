@@ -137,3 +137,6 @@ clap is a Rust library for command line argument parser with features similar to
 # DIRAC JDL
 
 https://dirac.readthedocs.io/en/latest/UserGuide/GettingStarted/UserJobs/JDLReference/index.html
+
+Container support is limited to certain Singularity containers compatible with installing their framework into:
+https://dirac.readthedocs.io/en/latest/CodeDocumentation/Resources/Computing/SingularityComputingElement.html
