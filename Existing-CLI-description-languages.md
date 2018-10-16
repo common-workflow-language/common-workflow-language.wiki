@@ -133,3 +133,7 @@ https://www.bio.ifi.lmu.de/software/biogui/index.html
 https://docs.rs/clap/2.32.0/clap/struct.App.html#method.from_yaml
 
 clap is a Rust library for command line argument parser with features similar to argparse in Python. It support loading arguments and subcommands from an YAML description.
+
+# DIRAC JDL
+
+https://dirac.readthedocs.io/en/latest/UserGuide/GettingStarted/UserJobs/JDLReference/index.html
