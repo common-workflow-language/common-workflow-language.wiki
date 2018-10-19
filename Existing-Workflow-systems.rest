@@ -234,3 +234,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Pypeline https://github.com/cgarciae/pypeln
 #. mpipe http://vmlaker.github.io/mpipe/
 #. idseq-dag https://github.com/chanzuckerberg/idseq-dag
+#. Piper (based upon GATK Queue) https://github.com/NationalGenomicsInfrastructure/piper
