@@ -235,3 +235,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. mpipe http://vmlaker.github.io/mpipe/
 #. idseq-dag https://github.com/chanzuckerberg/idseq-dag
 #. Piper (based upon GATK Queue) https://github.com/NationalGenomicsInfrastructure/piper
+#. Apache Object Oriented Data Technology (OODT) http://oodt.apache.org/
