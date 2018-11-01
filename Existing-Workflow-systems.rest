@@ -236,3 +236,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. idseq-dag https://github.com/chanzuckerberg/idseq-dag
 #. Piper (based upon GATK Queue) https://github.com/NationalGenomicsInfrastructure/piper
 #. Apache Object Oriented Data Technology (OODT) http://oodt.apache.org/
+#. JX Workflow (DSL for Makeflow) https://ccl.cse.nd.edu/software/manuals/jx-quick.html http://ccl.cse.nd.edu/research/papers/jx-escience-2018.pdf
