@@ -239,3 +239,5 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. JX Workflow (DSL for Makeflow) https://ccl.cse.nd.edu/software/manuals/jx-quick.html http://ccl.cse.nd.edu/research/papers/jx-escience-2018.pdf
 #. The Adaptable IO System (ADIOS), ADIOS using applications can be the orchestrated into a workflow http://csmd.ornl.gov/adios
 #. GenPipes  https://doi.org/10.1101/459552 https://bitbucket.org/mugqic/genpipes/src/master/
+#. Argo https://argoproj.github.io/ https://github.com/argoproj/argo
+#. Reana https://reana.readthedocs.io/en/latest/ https://github.com/reanahub/reana
