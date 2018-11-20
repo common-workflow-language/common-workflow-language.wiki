@@ -241,3 +241,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. GenPipes  https://doi.org/10.1101/459552 https://bitbucket.org/mugqic/genpipes/src/master/
 #. Argo https://argoproj.github.io/ https://github.com/argoproj/argo
 #. Reana https://reana.readthedocs.io/en/latest/ https://github.com/reanahub/reana
+#. Cuisine Framework https://www.astron.nl/~renting/cuisine.html
