@@ -242,3 +242,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Argo https://argoproj.github.io/ https://github.com/argoproj/argo
 #. Reana https://reana.readthedocs.io/en/latest/ https://github.com/reanahub/reana
 #. Cuisine Framework https://www.astron.nl/~renting/cuisine.html
+#. Niassa https://github.com/oicr-gsi/niassa https://oicr-gsi.github.io/niassa-docs/
