@@ -243,3 +243,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Reana https://reana.readthedocs.io/en/latest/ https://github.com/reanahub/reana
 #. Cuisine Framework https://www.astron.nl/~renting/cuisine.html
 #. Niassa https://github.com/oicr-gsi/niassa https://oicr-gsi.github.io/niassa-docs/
+#. pypeFLOW https://github.com/PacificBiosciences/pypeFLOW
