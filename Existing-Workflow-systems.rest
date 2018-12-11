@@ -245,3 +245,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Niassa https://github.com/oicr-gsi/niassa https://oicr-gsi.github.io/niassa-docs/
 #. pypeFLOW https://github.com/PacificBiosciences/pypeFLOW
 #. Tiny Cloud Engine http://ka.cb.k.u-tokyo.ac.jp/tce/
+#. Xbowflow https://github.com/ChrisSuess/Project-Xbow/tree/master/xbowflow
