@@ -247,3 +247,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Tiny Cloud Engine http://ka.cb.k.u-tokyo.ac.jp/tce/
 #. Xbowflow https://github.com/ChrisSuess/Project-Xbow/tree/master/xbowflow
 #. AdaptiveMd https://github.com/markovmodel/adaptivemd
+#. Meshroom https://github.com/alicevision/meshroom
