@@ -248,3 +248,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Xbowflow https://github.com/ChrisSuess/Project-Xbow/tree/master/xbowflow
 #. AdaptiveMd https://github.com/markovmodel/adaptivemd
 #. Meshroom https://github.com/alicevision/meshroom
+#. LSST Data Management https://github.com/lsst/pipe_base
