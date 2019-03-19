@@ -249,3 +249,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. AdaptiveMd https://github.com/markovmodel/adaptivemd
 #. Meshroom https://github.com/alicevision/meshroom
 #. LSST Data Management https://github.com/lsst/pipe_base
+#. CGAT-core https://github.com/cgat-developers/cgat-core
