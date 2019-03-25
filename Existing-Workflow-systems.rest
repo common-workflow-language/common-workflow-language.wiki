@@ -250,3 +250,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Meshroom https://github.com/alicevision/meshroom
 #. LSST Data Management https://github.com/lsst/pipe_base
 #. CGAT-core https://github.com/cgat-developers/cgat-core
+#. Prefect https://docs.prefect.io/
