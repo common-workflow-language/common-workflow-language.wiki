@@ -251,3 +251,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. LSST Data Management https://github.com/lsst/pipe_base
 #. CGAT-core https://github.com/cgat-developers/cgat-core
 #. Prefect https://docs.prefect.io/
+#. Apache SCXML engine https://commons.apache.org/proper/commons-scxml/guide/core-engine.html https://commons.apache.org/proper/commons-scxml/guide/scxml-documents.html
