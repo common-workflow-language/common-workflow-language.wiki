@@ -79,7 +79,7 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. sushi https://github.com/uzh/sushi
 #. Clinical Trial Processor - A program for processing clinical trials data.  http://mircwiki.rsna.org/index.php?title=MIRC_CTP
 #. Noodles http://nlesc.github.io/noodles/
-#. Swift http://swift-lang.org/main/
+#. Swift & Swift/T http://swift-lang.org/main/ http://swift-lang.org/Swift-T/
 #. Consonance (runs SeqWare & CWL) https://github.com/Consonance/consonance/wiki
 #. Dog https://github.com/dogtools/dog
 #. Produce https://github.com/texttheater/produce
