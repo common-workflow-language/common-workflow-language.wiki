@@ -254,3 +254,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Apache SCXML engine https://commons.apache.org/proper/commons-scxml/guide/core-engine.html https://commons.apache.org/proper/commons-scxml/guide/scxml-documents.html
 #. IceProd https://github.com/WIPACrepo/iceprod
 #. AnADAMA2 http://huttenhower.sph.harvard.edu/anadama2
+#. Luna https://luna-lang.org/
