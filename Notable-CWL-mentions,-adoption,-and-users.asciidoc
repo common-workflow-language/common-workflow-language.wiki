@@ -1,5 +1,7 @@
 :toc: macro
 
+See also https://www.zotero.org/groups/2294829/cwl/items[the list of citations and mentions of CWL in published papers and reports]
+
 toc::[]
 
 # Cross-domain
@@ -22,9 +24,11 @@ https://esciencelab.org.uk/activities/cwl/
 # Life Sciences
 
 ## NIH Data Commons Pilot Phase
-https://commonfund.nih.gov/sites/default/files/RM-17-026_CommonsPilotPhase.pdf[Funding Announcement]
 
-### Outputs (non-exhaustive list):
+### Funding Announcement
+https://commonfund.nih.gov/sites/default/files/RM-17-026_CommonsPilotPhase.pdf
+
+### Outputs (non-exhaustive list)
  * https://public.nihdatacommons.us/deliverables/6M.3.DEMO/
  * http://public.nihdatacommons.us/deliverables/2M.1.FULLSTACKS/
  * https://public.nihdatacommons.us/deliverables/6M.4.DEMO/
