@@ -1,5 +1,7 @@
 :toc: macro
 
+The purpose of this page is to link to announcements, reports, and/or code of *notable* projects, groups, or initiatives using, promoting, or adopting CWL.
+
 See also https://www.zotero.org/groups/2294829/cwl/items[the list of citations and mentions of CWL in published papers and reports]
 
 toc::[]
