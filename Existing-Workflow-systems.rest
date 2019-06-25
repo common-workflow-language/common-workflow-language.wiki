@@ -255,3 +255,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. IceProd https://github.com/WIPACrepo/iceprod
 #. AnADAMA2 http://huttenhower.sph.harvard.edu/anadama2
 #. Luna https://luna-lang.org/
+#. Passerelle https://code.google.com/archive/a/eclipselabs.org/p/passerelle
