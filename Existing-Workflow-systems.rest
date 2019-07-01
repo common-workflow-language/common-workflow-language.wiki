@@ -256,3 +256,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. AnADAMA2 http://huttenhower.sph.harvard.edu/anadama2
 #. Luna https://luna-lang.org/
 #. Passerelle https://code.google.com/archive/a/eclipselabs.org/p/passerelle
+#. Kurator-Akka https://github.com/kurator-org/kurator-akka
