@@ -258,3 +258,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Passerelle https://code.google.com/archive/a/eclipselabs.org/p/passerelle
 #. Kurator-Akka https://github.com/kurator-org/kurator-akka
 #. Jug http://doi.org/10.5334/jors.161
+#. Luigi https://luigi.readthedocs.io
