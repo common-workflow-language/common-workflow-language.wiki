@@ -10,6 +10,14 @@ Please add new entries at the bottom.
 
 See also: https://github.com/pditommaso/awesome-pipeline
 
+.. |ss| raw:: html
+
+   <strike>
+
+.. |se| raw:: html
+
+   </strike>
+
 #. Arvados http://arvados.org
 #. Taverna http://www.taverna.org.uk/
 #. Galaxy http://galaxyproject.org/
@@ -113,7 +121,7 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. OpenAlea http://openalea.gforge.inria.fr/dokuwiki/doku.php https://hal.archives-ouvertes.fr/hal-01166298/file/openalea-PradalCohen-Boulakia.pdf
 #. COMBUSTI/O https://github.com/jarlebass/combustio http://hdl.handle.net/10037/9361
 #. BioCloud https://github.com/ccwang002/biocloud-server-kai http://doi.org/10.6342/NTU201601295
-#. Triana http://www.trianacode.org/
+#. |ss| Triana http://www.trianacode.org/ |se| (website seems to have been taken over by SEO)
 #. Kepler https://kepler-project.org/
 #. Anduril http://anduril.org/site/
 #. dgsh http://www.dmst.aueb.gr/dds/sw/dgsh/
