@@ -267,3 +267,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Kurator-Akka https://github.com/kurator-org/kurator-akka
 #. Jug http://doi.org/10.5334/jors.161
 #. Node-RED https://nodered.org/
+#. Databolt Flow https://github.com/d6t/d6tflow
