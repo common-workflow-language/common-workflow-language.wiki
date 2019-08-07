@@ -268,3 +268,5 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Jug http://doi.org/10.5334/jors.161
 #. Node-RED https://nodered.org/
 #. Databolt Flow https://github.com/d6t/d6tflow
+#. Frictionless Data Package Pipelines https://github.com/frictionlessdata/datapackage-pipelines
+#. DataFlows https://github.com/datahq/dataflows
