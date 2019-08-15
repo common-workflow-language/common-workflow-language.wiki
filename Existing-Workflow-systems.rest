@@ -271,3 +271,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Frictionless Data Package Pipelines https://github.com/frictionlessdata/datapackage-pipelines
 #. DataFlows https://github.com/datahq/dataflows
 #. Volcano https://github.com/volcano-sh/volcano
+#. DataJoint https://datajoint.io/
