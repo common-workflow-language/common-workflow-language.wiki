@@ -272,3 +272,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. DataFlows https://github.com/datahq/dataflows
 #. Volcano https://github.com/volcano-sh/volcano
 #. DataJoint https://datajoint.io/
+#. DIRAC3 (LHCb grid software) https://iopscience.iop.org/article/10.1088/1742-6596/219/6/062029
