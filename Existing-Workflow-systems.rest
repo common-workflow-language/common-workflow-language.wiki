@@ -265,13 +265,13 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Luna https://luna-lang.org/
 #. Passerelle https://code.google.com/archive/a/eclipselabs.org/p/passerelle
 #. Kurator-Akka https://github.com/kurator-org/kurator-akka
-#. Jug http://doi.org/10.5334/jors.161
+#. Jug https://doi.org/10.5334/jors.161
 #. Node-RED https://nodered.org/
 #. Databolt Flow https://github.com/d6t/d6tflow
 #. Frictionless Data Package Pipelines https://github.com/frictionlessdata/datapackage-pipelines
 #. DataFlows https://github.com/datahq/dataflows
 #. Volcano https://github.com/volcano-sh/volcano
 #. DataJoint https://datajoint.io/
-#. DIRAC3 (LHCb grid software) https://iopscience.iop.org/article/10.1088/1742-6596/219/6/062029
+#. DIRAC3 (LHCb grid software) https://doi.org/10.1088/1742-6596/219/6/062029
 #. Orange https://orange.biolab.si/ http://jmlr.org/papers/v14/demsar13a.html
 #. Ensemble Toolkit (EnTK) https://radicalentk.readthedocs.io/en/latest/entk.html https://arxiv.org/abs/1602.00678v2
