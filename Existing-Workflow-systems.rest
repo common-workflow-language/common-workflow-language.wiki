@@ -274,3 +274,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. DataJoint https://datajoint.io/
 #. DIRAC3 (LHCb grid software) https://iopscience.iop.org/article/10.1088/1742-6596/219/6/062029
 #. Orange https://orange.biolab.si/ http://jmlr.org/papers/v14/demsar13a.html
+#. Ensemble Toolkit (EnTK) https://radicalentk.readthedocs.io/en/latest/entk.html https://arxiv.org/abs/1602.00678v2
