@@ -275,4 +275,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. DIRAC3 (LHCb grid software) https://doi.org/10.1088/1742-6596/219/6/062029
 #. Orange https://orange.biolab.si/ http://jmlr.org/papers/v14/demsar13a.html
 #. Ensemble Toolkit (EnTK) https://radicalentk.readthedocs.io/en/latest/entk.html https://arxiv.org/abs/1602.00678v2
-#. http://www.bioqueue.org/ https://doi.org/10.1093/bioinformatics/btx403
+#. BioQueue http://www.bioqueue.org/ https://doi.org/10.1093/bioinformatics/btx403
