@@ -23,7 +23,7 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Galaxy http://galaxyproject.org/
 #. SHIWA https://www.shiwa-workflow.eu/
 #. Oozie https://oozie.apache.org/
-#. DNANexus https://wiki.dnanexus.com/API-Specification-v1.0.0/IO-and-Run-Specifications# https://wiki.dnanexus.com/API-Specification-v1.0.0/Workflows-and-Analyses#
+#. DNANexus https://wiki.dnanexus.com/API-Specification-v1.0.0/IO-and-Run-Specifications https://wiki.dnanexus.com/API-Specification-v1.0.0/Workflows-and-Analyses
 #. BioDT http://www.biodatomics.com/
 #. Agave http://agaveapi.co/live-docs/
 #. DiscoveryEnvironment http://www.iplantcollaborative.org/ci/discovery-environment
