@@ -67,16 +67,16 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Airavata http://airavata.apache.org/
 #. Pyflow https://github.com/Illumina/pyflow
 #. Cluster Flow http://clusterflow.io
-#. Unipro UGENE http://ugene.net/ https://dx.doi.org/10.7717/peerj.644
+#. Unipro UGENE http://ugene.net/ https://doi.org/10.7717/peerj.644
 #. CloudSlang http://www.cloudslang.io/
 #. Stacks http://catchenlab.life.illinois.edu/stacks/
 #. Leaf http://www.francesconapolitano.it/leaf/index.html
 #. omictools http://omictools.com/
 #. Job Description Language. The Job Description Language, JDL, is a high-level, user-oriented language based on Condor classified advertisements for describing jobs and aggregates of jobs such as Direct Acyclic Graphs and Collections. https://edms.cern.ch/ui/file/590869/1/WMS-JDL.pdf
-#. YAWL yet another workflow language http://dx.doi.org/10.1016/j.is.2004.02.002 http://www.yawlfoundation.org/
+#. YAWL yet another workflow language https://doi.org/10.1016/j.is.2004.02.002 http://www.yawlfoundation.org/
 #. Triquetrum https://projects.eclipse.org/projects/technology.triquetrum https://github.com/eclipse/triquetrum/
 #. Kronos https://github.com/jtaghiyar/kronos
-#. qsubsec http://doi.org/10.1093/bioinformatics/btv698 https://github.com/alastair-droop/qsubsec
+#. qsubsec https://github.com/alastair-droop/qsubsec https://doi.org/10.1093/bioinformatics/btv698 
 #. YesWorkflow http://yesworkflow.org
 #. gwf - Grid WorkFlow https://github.com/gwforg/gwf http://gwf.readthedocs.io/
 #. Fireworks. https://pythonhosted.org/FireWorks/
@@ -115,12 +115,12 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. High-performance integrated virtual environment (HIVE) https://hive.biochemistry.gwu.edu
 #. Cloudgene http://cloudgene.uibk.ac.at/cloudgene-yaml
 #. FASTR https://bitbucket.org/bigr_erasmusmc/fastr/ http://fastr.readthedocs.io/en/stable/
-#. BioMake https://github.com/evoldoers/biomake http://dx.doi.org/10.1101/093245
+#. BioMake https://github.com/evoldoers/biomake https://doi.org/10.1101/093245
 #. remake https://github.com/richfitz/remake
 #. SciFloware http://www-sop.inria.fr/members/Didier.Parigot/pmwiki/Scifloware/
 #. OpenAlea http://openalea.gforge.inria.fr/dokuwiki/doku.php https://hal.archives-ouvertes.fr/hal-01166298/file/openalea-PradalCohen-Boulakia.pdf
 #. COMBUSTI/O https://github.com/jarlebass/combustio http://hdl.handle.net/10037/9361
-#. BioCloud https://github.com/ccwang002/biocloud-server-kai http://doi.org/10.6342/NTU201601295
+#. BioCloud https://github.com/ccwang002/biocloud-server-kai https://doi.org/10.6342/NTU201601295
 #. |ss| Triana http://www.trianacode.org/ |se| (website seems to have been taken over by SEO)
 #. Kepler https://kepler-project.org/
 #. Anduril http://anduril.org/site/
@@ -137,7 +137,7 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. OpenMOLE https://github.com/openmole/openmole https://www.openmole.org/ https://doi.org/10.3389/fninf.2017.00021
 #. Biopet https://github.com/biopet/biopet
 #. Nephele https://nephele.niaid.nih.gov/
-#. TOPPAS http://doi.org/10.1021/pr300187f
+#. TOPPAS https://doi.org/10.1021/pr300187f
 #. SBpipe https://pdp10.github.io/sbpipe/ https://github.com/pdp10/sbpipe https://doi.org/10.1186/s12918-017-0423-3
 #. Dray http://dray.it/
 #. GenomeVIP https://github.com/ding-lab/GenomeVIP https://doi.org/10.1101/gr.211656.116
@@ -218,7 +218,7 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Squonk https://squonk.it/
 #. GC3Pie https://github.com/uzh/gc3pie
 #. Fractalide https://github.com/fractalide/fractalide
-#. TOGGLe https://doi.org/10.1101/245480 http://toggle.southgreen.fr/
+#. TOGGLe http://toggle.southgreen.fr/ https://doi.org/10.1101/245480
 #. Askalon http://www.askalon.org
 #. Eclipse ICE (The Integrated Computational Environment) https://www.eclipse.org/ice
 #. Sandia Analysis Workbench (SAW) http://www.sandia.gov/saw/
@@ -246,7 +246,7 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Apache Object Oriented Data Technology (OODT) http://oodt.apache.org/
 #. JX Workflow (DSL for Makeflow) https://ccl.cse.nd.edu/software/manuals/jx-quick.html http://ccl.cse.nd.edu/research/papers/jx-escience-2018.pdf
 #. The Adaptable IO System (ADIOS), ADIOS using applications can be the orchestrated into a workflow http://csmd.ornl.gov/adios
-#. GenPipes  https://doi.org/10.1101/459552 https://bitbucket.org/mugqic/genpipes/src/master/
+#. GenPipes  https://bitbucket.org/mugqic/genpipes https://doi.org/10.1101/459552
 #. Argo https://argoproj.github.io/ https://github.com/argoproj/argo https://github.com/argoproj/argo/blob/master/examples/README.md
 #. Reana https://reana.readthedocs.io/en/latest/ https://github.com/reanahub/reana
 #. Cuisine Framework https://www.astron.nl/~renting/cuisine.html
@@ -275,3 +275,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. DIRAC3 (LHCb grid software) https://doi.org/10.1088/1742-6596/219/6/062029
 #. Orange https://orange.biolab.si/ http://jmlr.org/papers/v14/demsar13a.html
 #. Ensemble Toolkit (EnTK) https://radicalentk.readthedocs.io/en/latest/entk.html https://arxiv.org/abs/1602.00678v2
+#. http://www.bioqueue.org/ https://doi.org/10.1093/bioinformatics/btx403
