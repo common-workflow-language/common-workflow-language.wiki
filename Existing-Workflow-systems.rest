@@ -276,3 +276,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Orange https://orange.biolab.si/ http://jmlr.org/papers/v14/demsar13a.html
 #. Ensemble Toolkit (EnTK) https://radicalentk.readthedocs.io/en/latest/entk.html https://arxiv.org/abs/1602.00678v2
 #. BioQueue http://www.bioqueue.org/ https://github.com/liyao001/BioQueue https://doi.org/10.1093/bioinformatics/btx403
+#. mlr3pipelines https://mlr3pipelines.mlr-org.com/
