@@ -1,1 +1,1 @@
-http://www.commonwl.org/v1.0/UserGuide.html
+http://www.commonwl.org/user_guide
