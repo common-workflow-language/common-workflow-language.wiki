@@ -279,3 +279,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. mlr3pipelines https://mlr3pipelines.mlr-org.com/
 #. Kedro - Production-Ready Data & ML Pipelines https://github.com/quantumblacklabs/kedro
 #. DATAVIEW - DATAVIEW is a big data workflow management system. https://github.com/shiyonglu/DATAVIEW
+#. SecDATAVIEW - SecDATAVIEW is a secure big data workflow management system compatible with the heterogeneous computing environments. https://github.com/shiyonglu/SecDATAVIEW
