@@ -278,3 +278,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. BioQueue http://www.bioqueue.org/ https://github.com/liyao001/BioQueue https://doi.org/10.1093/bioinformatics/btx403
 #. mlr3pipelines https://mlr3pipelines.mlr-org.com/
 #. Kedro - Production-Ready Data & ML Pipelines https://github.com/quantumblacklabs/kedro
+#. DATAVIEW - DATAVIEW is a big data workflow management system. https://github.com/shiyonglu/DATAVIEW
