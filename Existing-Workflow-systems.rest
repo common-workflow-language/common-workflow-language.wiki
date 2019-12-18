@@ -283,3 +283,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Giraffe Tools https://giraffe.tools/
 #. CERAMICCA - Cloud Engine Resource for Accelerated Medical Image Computing for Clinical Applications: https://ceramicca.ensc.sfu.ca 
 #. uap - Universal Analysis Pipeline. A workflow management system dedicated to robust, consistent, and reproducible HTS data analysis. https://github.com/yigbt/uap
+#. signac https://signac.io/
