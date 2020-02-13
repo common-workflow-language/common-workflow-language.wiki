@@ -289,4 +289,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. REANA - RE usable ANAlyses https://reana.readthedocs.io/en/latest/index.html
 #. CWLEXEC - CWL executor for IBM Spectrum LSF clusters https://github.com/IBMSpectrumComputing/cwlexec
 #. Cromwell - Scientific workflow system supporting WDL & CWL https://cromwell.readthedocs.io/en/stable/ https://github.com/broadinstitute/cromwell
-
+#. WatchDog - XML Schema-based bioinformatics workflow system https://www.bio.ifi.lmu.de/software/watchdog/ https://doi.org/10.1186/s12859-018-2107-4  https://github.com/klugem/watchdog 
