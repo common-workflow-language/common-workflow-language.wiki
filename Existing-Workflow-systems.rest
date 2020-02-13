@@ -227,7 +227,7 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. NeatSeq-Flow http://neatseq-flow.readthedocs.io/
 #. S4M https://bitbucket.org/uqokorn/s4m_base/wiki/Home
 #. Loom http://med.stanford.edu/gbsc/loom.html https://github.com/StanfordBioinformatics/loom http://loom.readthedocs.io/en/latest/templates.html
-#. Watchdog https://doi.org/10.1186/s12859-018-2107-4 https://github.com/klugem/watchdog
+#. Watchdog - XML Schema-based bioinformatics workflow system https://www.bio.ifi.lmu.de/software/watchdog/ https://doi.org/10.1186/s12859-018-2107-4  https://github.com/klugem/watchdog 
 #. phpflo https://github.com/phpflo/phpflo
 #. BASTet: Berkeley Analysis and Storage Toolkit https://openmsi.nersc.gov/openmsi/client/bastet.html https://biorack.github.io/BASTet/ https://doi.org/10.1109/TVCG.2017.2744479
 #. Tavaxy: Pattern based workflow system for the bioinformatics domain http://www.tavaxy.org/
@@ -289,4 +289,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. REANA - RE usable ANAlyses https://reana.readthedocs.io/en/latest/index.html
 #. CWLEXEC - CWL executor for IBM Spectrum LSF clusters https://github.com/IBMSpectrumComputing/cwlexec
 #. Cromwell - Scientific workflow system supporting WDL & CWL https://cromwell.readthedocs.io/en/stable/ https://github.com/broadinstitute/cromwell
-#. WatchDog - XML Schema-based bioinformatics workflow system https://www.bio.ifi.lmu.de/software/watchdog/ https://doi.org/10.1186/s12859-018-2107-4  https://github.com/klugem/watchdog 
+
