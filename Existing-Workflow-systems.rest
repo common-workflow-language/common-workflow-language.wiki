@@ -18,7 +18,7 @@ See also: https://github.com/pditommaso/awesome-pipeline
 
    </strike>
 
-#. Arvados http://arvados.org
+#. Arvados - CWL-based distributed computing platform for data analysis on massive data sets.https://arvados.org/ https://github.com/arvados/arvados
 #. Taverna http://www.taverna.org.uk/
 #. Galaxy http://galaxyproject.org/
 #. SHIWA https://www.shiwa-workflow.eu/
@@ -285,8 +285,6 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. uap - Universal Analysis Pipeline. A workflow management system dedicated to robust, consistent, and reproducible HTS data analysis. https://github.com/yigbt/uap
 #. signac https://signac.io/
 #. cwltool - reference implementation of Common Workflow Language (CWL) https://github.com/common-workflow-language/cwltool/
-#. Arvados - CWL-based distributed computing platform for data analysis on massive data sets.https://arvados.org/ https://github.com/arvados/arvados
-#. REANA - RE usable ANAlyses https://reana.readthedocs.io/en/latest/index.html
 #. CWLEXEC - CWL executor for IBM Spectrum LSF clusters https://github.com/IBMSpectrumComputing/cwlexec
-#. Cromwell - Scientific workflow system supporting WDL & CWL https://cromwell.readthedocs.io/en/stable/ https://github.com/broadinstitute/cromwell
+#. drmr https://github.com/ParkerLab/drmr/ https://drmr.readthedocs.io/
 
