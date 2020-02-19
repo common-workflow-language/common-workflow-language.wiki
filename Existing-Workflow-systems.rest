@@ -288,4 +288,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. CWLEXEC - CWL executor for IBM Spectrum LSF clusters https://github.com/IBMSpectrumComputing/cwlexec
 #. drmr https://github.com/ParkerLab/drmr/ https://drmr.readthedocs.io/
 #. Autosubmit - a versatile tool to manage Weather and Climate Experiments in diverse Supercomputing Environments. https://www.bsc.es/research-and-development/software-and-apps/software-list/autosubmit https://autosubmit.readthedocs.io/en/latest/
-
+#. JUDI https://doi.org/10.1093/bioinformatics/btz956 https://github.com/ncbi/JUDI
