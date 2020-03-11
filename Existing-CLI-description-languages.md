@@ -140,3 +140,7 @@ https://dirac.readthedocs.io/en/latest/UserGuide/GettingStarted/UserJobs/JDLRefe
 
 Container support is limited to certain Singularity containers compatible with installing their framework into:
 https://dirac.readthedocs.io/en/latest/CodeDocumentation/Resources/Computing/SingularityComputingElement.html
+
+# Pline
+
+http://wasabiapp.org/pline/ https://arxiv.org/abs/2002.08363
