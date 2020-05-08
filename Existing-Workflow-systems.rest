@@ -291,3 +291,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. JUDI https://doi.org/10.1093/bioinformatics/btz956 https://github.com/ncbi/JUDI
 #. Sumatra - a tool for managing and tracking projects based on numerical simulation or analysis, with the aim of supporting reproducible research https://neuralensemble.org/sumatra/
 #. Netflix Conductor: https://netflix.github.io/conductor/
+#. Pipengine https://doi.org/10.21105/joss.00341 https://github.com/fstrozzi/bioruby-pipengine
