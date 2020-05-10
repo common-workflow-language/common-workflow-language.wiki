@@ -293,3 +293,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Netflix Conductor: https://netflix.github.io/conductor/
 #. Pipengine https://doi.org/10.21105/joss.00341 https://github.com/fstrozzi/bioruby-pipengine
 #. MyQueue https://doi.org/10.21105/joss.01844 https://gitlab.com/myqueue/myqueue
+#. Drake R package https://doi.org/10.21105/joss.00550 https://github.com/ropensci/drake
