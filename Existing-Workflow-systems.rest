@@ -295,3 +295,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. MyQueue https://doi.org/10.21105/joss.01844 https://gitlab.com/myqueue/myqueue
 #. Drake R package https://doi.org/10.21105/joss.00550 https://github.com/ropensci/drake
 #. MaDaTS https://10.21105/joss.00830 https://github.com/dghoshal-lbl/madats
+#. Cadence https://cadenceworkflow.io/
