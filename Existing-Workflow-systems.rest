@@ -296,3 +296,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Drake R package https://doi.org/10.21105/joss.00550 https://github.com/ropensci/drake
 #. MaDaTS https://10.21105/joss.00830 https://github.com/dghoshal-lbl/madats
 #. Cadence https://cadenceworkflow.io/
+#. Merlin https://merlin.readthedocs.io/
