@@ -297,3 +297,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. MaDaTS https://10.21105/joss.00830 https://github.com/dghoshal-lbl/madats
 #. Cadence https://cadenceworkflow.io/
 #. Merlin https://merlin.readthedocs.io/
+#. Janis https://janis.readthedocs.io/en/latest/index.html
