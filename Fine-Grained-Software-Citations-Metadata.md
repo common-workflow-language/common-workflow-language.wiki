@@ -12,7 +12,7 @@ class: CommandLineTool
 $namespaces:
   schema: http://schema.org/
 $schemas:
-- http://schema.org/docs/schema_org_rdfa.html
+- https://schema.org/version/latest/schema.rdf
 
 schema:publication:
 - class: schema:ScholarlyArticle
