@@ -299,3 +299,5 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Merlin https://merlin.readthedocs.io/
 #. Janis https://janis.readthedocs.io/en/latest/index.html
 #. AlphaSQL https://github.com/Matts966/alphasql
+#. zeebe https://github.com/zeebe-io/zeebe
+#. durabletask https://github.com/Azure/durabletask
