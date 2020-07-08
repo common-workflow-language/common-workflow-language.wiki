@@ -301,3 +301,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. AlphaSQL https://github.com/Matts966/alphasql
 #. zeebe https://github.com/zeebe-io/zeebe
 #. durabletask https://github.com/Azure/durabletask
+#. Illumina State Language https://iap-docs.readme.io/docs/wes_illumina-states-language
