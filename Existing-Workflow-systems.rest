@@ -302,3 +302,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. zeebe https://github.com/zeebe-io/zeebe
 #. durabletask https://github.com/Azure/durabletask
 #. Illumina State Language https://iap-docs.readme.io/docs/wes_illumina-states-language
+#. Moteur http://www.i3s.unice.fr/~johan/publis/MOTEUR-poster-A4.pdf https://indico.cern.ch/event/286/contributions/654974/attachments/530521/731563/userForumEGEE_MOTEUR.pdf
