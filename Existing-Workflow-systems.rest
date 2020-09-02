@@ -43,6 +43,7 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Ketrew https://github.com/hammerlab/ketrew
 #. Pegasus http://pegasus.isi.edu/
 #. Apache Airflow https://github.com/apache/airflow
+#. Couler https://github.com/couler-proj/couler - Unified interface for constructing and managing workflows on different workflow engines, such as Argo Workflows, Tekton Pipelines, and Apache Airflow.
 #. Cosmos https://cosmos.hms.harvard.edu/documentation/index.html http://bioinformatics.oxfordjournals.org/content/early/2014/07/24/bioinformatics.btu385.full [paper] Cosmos2: https://github.com/LPM-HMS/COSMOS2 http://cosmos.hms.harvard.edu/COSMOS2/
 #. Pinball https://github.com/pinterest/pinball
 #. bcbio https://bcbio-nextgen.readthedocs.org/en/latest/
