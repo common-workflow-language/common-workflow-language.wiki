@@ -18,7 +18,7 @@ See also: https://github.com/pditommaso/awesome-pipeline
 
    </strike>
 
-#. Arvados - CWL-based distributed computing platform for data analysis on massive data sets.https://arvados.org/ https://github.com/arvados/arvados
+#. Arvados - CWL-based distributed computing platform for data analysis on massive data sets. https://arvados.org/ https://github.com/arvados/arvados
 #. Apache Taverna http://www.taverna.org.uk/ https://taverna.incubator.apache.org/
 #. Galaxy http://galaxyproject.org/
 #. SHIWA https://www.shiwa-workflow.eu/
