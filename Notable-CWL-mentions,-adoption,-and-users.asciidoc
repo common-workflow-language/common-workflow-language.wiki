@@ -50,6 +50,15 @@ https://commonfund.nih.gov/sites/default/files/RM-17-026_CommonsPilotPhase.pdf
  * https://public.nihdatacommons.us/deliverables/6M.4.DEMO/
  * https://fair-research.org/deliverables/cross-stack-4m.html
 
+## European Open Science Cloud - Life (EOSC-Life)
+
+https://www.eosc-life.eu/
+
+### WorkflowHub
+
+* https://workflowhub.eu/
+* https://about.workflowhub.eu/About-WorkflowHub/
+
 ## BioExcel, Centre of Excellence for Computational Biomolecular Research
 https://bioexcel.eu/common-workflow-language/
 
