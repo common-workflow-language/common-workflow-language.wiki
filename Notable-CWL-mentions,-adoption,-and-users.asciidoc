@@ -12,7 +12,9 @@ toc::[]
 
 ## The [Netherlands] National Plan Open Science
 https://www.openscience.nl/files/openscience/2019-02/nationalplanopenscience_en.pdf#page=16
+
 ## University of Manchester, eScience Lab
+
 https://esciencelab.org.uk/activities/cwl/
 
 # Radio Astronomy
@@ -60,6 +62,7 @@ https://www.eosc-life.eu/
 * https://about.workflowhub.eu/About-WorkflowHub/
 
 ## BioExcel, Centre of Excellence for Computational Biomolecular Research
+
 https://bioexcel.eu/common-workflow-language/
 
 ## ELIXIR
