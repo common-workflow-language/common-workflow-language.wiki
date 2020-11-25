@@ -66,10 +66,11 @@ https://www.eosc-life.eu/
 https://bioexcel.eu/common-workflow-language/
 
 ## ELIXIR
- * Interoperability Platform: https://elixir-europe.org/platforms/interoperability
- * Marine Metagenomics Community: https://elixir-europe.org/communities/marine-metagenomics
+ * https://elixir-europe.org/platforms/interoperability[Interoperability Platform]
+ * https://elixir-europe.org/communities/marine-metagenomics[Marine Metagenomics Community]
  * 2018 Implementation Study: https://elixir-europe.org/about-us/implementation-studies/cwl-2018[Enabling the reuse, extension, scaling, and reproducibility of scientific workflows]
  * 2018 Implementation Study: https://elixir-europe.org/about-us/implementation-studies/compatible-cloud-2018[Compatible Cloud Analysis Platform]
+ * ELIXIR Cloud https://github.com/elixir-cloud-aai/cwl-WES[CWL-WES]
 
 ## Wellcome Trust Sanger Institute
 
