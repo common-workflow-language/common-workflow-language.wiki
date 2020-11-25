@@ -2,6 +2,8 @@
 
 The purpose of this page is to link to announcements, reports, and/or code of *notable* projects, groups, or initiatives using, promoting, or adopting CWL.
 
+Listing does not imply endorsements of the CWL standards by the entity nor endorsement of the entity by the CWL project
+
 See also https://www.zotero.org/groups/2294829/cwl/items[the list of citations and mentions of CWL in published papers and reports]
 
 toc::[]
@@ -25,12 +27,16 @@ https://esciencelab.org.uk/activities/cwl/
 
 # Life Sciences
 
-## NIH Data Commons Pilot Phase
+## NIH
 
-### Funding Announcement
+RAPT: https://ncbiinsights.ncbi.nlm.nih.gov/2020/11/24/read-assembly-and-annotation-pipeline-tool-rapt-is-available-for-use-and-testing/
+
+### NIH Data Commons Pilot Phase
+
+#### Funding Announcement
 https://commonfund.nih.gov/sites/default/files/RM-17-026_CommonsPilotPhase.pdf
 
-### Outputs (non-exhaustive list)
+#### Outputs (non-exhaustive list)
  * https://public.nihdatacommons.us/deliverables/6M.3.DEMO/
  * http://public.nihdatacommons.us/deliverables/2M.1.FULLSTACKS/
  * https://public.nihdatacommons.us/deliverables/6M.4.DEMO/
@@ -52,3 +58,19 @@ https://github.com/wtsi-hgi/arvados-pipelines/tree/master/cwl
 
 ### Cellular Genetics Informatics, Cellular Genetics
 https://www.sanger.ac.uk/science/groups/cellular-genetics-informatics
+
+# Geospatial
+
+## Open Geospatial Consortium
+
+Integrated CWL as part of their Exploitation (data analytics) Platforms
+
+Webinar: https://register.gotowebinar.com/recording/4458989551587584774
+
+~5 minutes each promotional videos: 
+
+. https://www.youtube.com/watch?v=bWcNyIe5jiA[Terradue: Earth Observations Applications Architecture]
+. https://www.youtube.com/watch?v=no3REyoxE38[OGC EO Apps pilot - Applications]
+. https://www.youtube.com/watch?v=QkdDFGEfIAY[OGC EO Apps pilot - Platforms]
+. https://www.youtube.com/watch?v=L9HreYAXUNo[EO Applications Architecture for Application Developers - Urban app deployment and execution (DLR)]
+
