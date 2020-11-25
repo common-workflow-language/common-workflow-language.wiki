@@ -27,7 +27,15 @@ https://esciencelab.org.uk/activities/cwl/
 
 # Life Sciences
 
-## NIH
+## US Food and Drug Administration (FDA)
+
+### BioCompute Object / IEEE Std 2791-2020
+
+* https://www.biocomputeobject.org/
+* https://standards.ieee.org/standard/2791-2020.html
+* https://www.govinfo.gov/content/pkg/FR-2020-07-22/pdf/2020-15907.pdf
+
+## US National Institutes of Health (NIH)
 
 RAPT: https://ncbiinsights.ncbi.nlm.nih.gov/2020/11/24/read-assembly-and-annotation-pipeline-tool-rapt-is-available-for-use-and-testing/
 
