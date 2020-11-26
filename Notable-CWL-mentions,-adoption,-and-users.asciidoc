@@ -85,7 +85,8 @@ https://www.sanger.ac.uk/science/groups/cellular-genetics-informatics
 ### MSK-ACCESS team
 https://github.com/msk-access?q=&type=&language=common+workflow+language
 
-## UNLOCK: An open infrastructure for exploring new horizons for research on microbial communities
+## UNLOCK
+UNLOCK is an open infrastructure for exploring new horizons for research on microbial communities
 
 https://git.wur.nl/unlock/cwl
 
