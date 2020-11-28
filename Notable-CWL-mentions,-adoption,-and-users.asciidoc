@@ -90,6 +90,11 @@ UNLOCK is an open infrastructure for exploring new horizons for research on micr
 
 https://git.wur.nl/unlock/cwl
 
+## PubSeq
+
+http://covid19.genenetwork.org/ is a public data and workflow initiative targeting COVID19 (initially). 
+PubSeq uses RDF/SPARQL, CWL and Arvados extensively.
+
 # Geospatial
 
 ## Open Geospatial Consortium
