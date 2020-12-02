@@ -43,11 +43,11 @@ RAPT: https://ncbiinsights.ncbi.nlm.nih.gov/2020/11/24/read-assembly-and-annotat
 
 ### NCI
 
-* [Cancer Genomics Cloud](https://www.cancergenomicscloud.org/)
+* https://www.cancergenomicscloud.org/[Cancer Genomics Cloud]
 
 ### NIH Data Commons Pilot Phase
 
-* [NHLBI BioData catalyst powered by Seven Bridges](https://biodatacatalyst.nhlbi.nih.gov/platforms/seven-bridges)
+* https://biodatacatalyst.nhlbi.nih.gov/platforms/seven-bridges[NHLBI BioData catalyst powered by Seven Bridges]
 
 #### Funding Announcement
 https://commonfund.nih.gov/sites/default/files/RM-17-026_CommonsPilotPhase.pdf
@@ -60,7 +60,7 @@ https://commonfund.nih.gov/sites/default/files/RM-17-026_CommonsPilotPhase.pdf
 
 ## Children's Hospital of Philadelphia
 
-* [CAVATICA](https://d3b.center/our-research/cavatica/)
+* https://d3b.center/our-research/cavatica/[CAVATICA]
 
 
 ## European Open Science Cloud - Life (EOSC-Life)
