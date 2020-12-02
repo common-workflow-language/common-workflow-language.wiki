@@ -41,7 +41,13 @@ https://esciencelab.org.uk/activities/cwl/
 
 RAPT: https://ncbiinsights.ncbi.nlm.nih.gov/2020/11/24/read-assembly-and-annotation-pipeline-tool-rapt-is-available-for-use-and-testing/
 
+### NCI
+
+* [Cancer Genomics Cloud](https://www.cancergenomicscloud.org/)
+
 ### NIH Data Commons Pilot Phase
+
+* [NHLBI BioData catalyst powered by Seven Bridges](https://biodatacatalyst.nhlbi.nih.gov/platforms/seven-bridges)
 
 #### Funding Announcement
 https://commonfund.nih.gov/sites/default/files/RM-17-026_CommonsPilotPhase.pdf
@@ -51,6 +57,11 @@ https://commonfund.nih.gov/sites/default/files/RM-17-026_CommonsPilotPhase.pdf
  * http://public.nihdatacommons.us/deliverables/2M.1.FULLSTACKS/
  * https://public.nihdatacommons.us/deliverables/6M.4.DEMO/
  * https://fair-research.org/deliverables/cross-stack-4m.html
+
+## Children's Hospital of Philadelphia
+
+* [CAVATICA](https://d3b.center/our-research/cavatica/)
+
 
 ## European Open Science Cloud - Life (EOSC-Life)
 
