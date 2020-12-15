@@ -66,3 +66,9 @@ The sign up form is at https://forms.gle/WX6SXPVDNPAgxNMC8 or if Google Forms ar
 7. If you are interested in giving a talk: What topic(s) would you like to present?
 8. Do you have suggestions of a session you would like to have or lead during the conference?
 9. Any other comments or questions?
+
+## Further updates
+
+Any updates will be posted to this page and emailed to those who register using the above procedure.
+
+To find out about future CWL events, please consider signing up for one or more of the [CWL support channels](https://www.commonwl.org/#Support) (the CWL Discourse forum, the CWL Google Group, the CWL Gitter chat room) and/or following [@commonwl](https://twitter.com/commonwl)
