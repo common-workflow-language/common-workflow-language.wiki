@@ -1,6 +1,27 @@
-Hello all,
+# 2021 Common Workflow Language Virtual Mini Conference. 
 
-We are happy to announce our 2021 Common Workflow Language Virtual MiniConference. 
+## When
+🌎🌍 **Session 1 (Americas-EMEA friendly time)**
+ - Monday, January 11th 09:00 - 13:00 USA Eastern Standard Time 
+ - [Monday, January 11th 14:00 - 18:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=CWL+Mini+Conference+Session+1&iso=20210111T09&p1=1440&ah=4)
+ - Monday, January 11th 23:00 - Tuesday, January 12th 03:00 Japan Standard Time 
+
+🌍🌏 **Session 2 (EMEA-APAC friendly time)**
+ - Tuesday, January 12th 02:00 - 06:00 USA Eastern Standard Time 
+ - [Tuesday, January 12th  07:00 - 11:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=CWL+Mini+Conference+Session+2&iso=20210112T07&p1=1440&ah=4)
+ - Tuesday, January 12th 16:00 - 20:00 Japan Standard Time 
+
+🌏🌎 **Session 3 (APAC-Americas friendly time)**
+ - Tuesday, January 12th 19:00 - 23:00 USA Eastern Standard Time 
+ - [Wednesday January 13th  00:00 - 04:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=CWL+Mini+Conference+Session+3&iso=20210113T00&p1=1440&ah=4)
+ - Wednesday, January 13th 09:00 - 13:00 Japan Standard Time 
+
+## Where
+
+- Online live sessions
+- Pre-recorded talks released ahead of time on https://cwl.discourse.group/
+
+## Who
 
 Please consider joining us if you are a: 
 
@@ -14,13 +35,13 @@ Please consider joining us if you are a:
 
 …. Or if you just want to learn more about CWL
 
+## Code of Conduct
+
+This event, like all CWL events, will be subject to the [CWL Code Of Conduct](https://github.com/common-workflow-language/common-workflow-language/blob/main/CODE_OF_CONDUCT.md).
+
+## More details
+
 Over the three day period there will be three 4-hour long sessions of talks, discussions and co-working time. The session times were chosen to make them accessible to our global community. We understand that you might not be able to make all of the time for all three days, please join us when you can (That is the great benefit of virtual conferences!)
-
-**Session 1 (Americas-EMEA friendly time)**: Monday, January 11th 09:00 - 13:00 US EST / Monday, January 11th 14:00 - 18:00 UTC / Monday, January 11th 23:00 - Tuesday, January 12th 03:00 Tokyo
-
-**Session 2 (EMEA-APAC friendly time)**: Tuesday, January 12th 02:00 - 06:00 US EST / Tuesday, January 12th  07:00 - 11:00 UTC  / Tuesday, January 12th 16:00 - 20:00 Tokyo 
-
-**Session 3 (APAC-Americas friendly time)**: Tuesday, January 12th 19:00 - 23:00 US EST / Wednesday January 13th  00:00 - 04:00 UTC / Wednesday, January 13th 09:00 - 13:00 Tokyo
 
 We want to have presentations from you, the CWL community. Presentations can be 5,10, or 15 minutes and will be pre-recorded and publicly available before the conference. The session time with time focused on discussion and interaction. Please let us know (via the sign up form) if you are interested in giving a talk and we will follow up with details.
 
@@ -28,10 +49,12 @@ We want to customize the sessions based on your ideas. Please let us know what t
 
 We will follow up with details regarding schedule and all the information regarding the virtual conferencing and chat system we will use for the conference itself.
 
-This event, like all CWL events, will be subject to the [CWL Code Of Conduct](https://github.com/common-workflow-language/common-workflow-language/blob/main/CODE_OF_CONDUCT.md). Please let us know if you need any accessibility accommodations for this conference such as live captioning or video subtitling. 
+ Please let us know if you need any accessibility accommodations for this conference such as live captioning or video subtitling. 
 
 Cheers,
 Sarah, Peter and Michael
+
+## Sign up
 
 The sign up form is at https://forms.gle/WX6SXPVDNPAgxNMC8 or please email mrc@commonwl.org with answers to the questions below:
 1. Email Address
