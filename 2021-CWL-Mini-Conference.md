@@ -56,7 +56,7 @@ Sarah, Peter and Michael
 
 ## Sign up
 
-The sign up form is at https://forms.gle/WX6SXPVDNPAgxNMC8 or please email mrc@commonwl.org with answers to the questions below:
+The sign up form is at https://forms.gle/WX6SXPVDNPAgxNMC8 or if Google Forms are not accessible for you then please email mrc@commonwl.org with answers to the questions below:
 1. Email Address
 2. Your name
 3. What is affiliation would you like to use (Work Place, School, etc)?
