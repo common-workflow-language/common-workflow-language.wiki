@@ -1,20 +1,23 @@
 # 2021 Common Workflow Language Virtual Mini Conference. 
 
 ## When
-🌎🌍 **Session 1 (Americas-EMEA friendly time)**
- - Monday, January 11th 09:00 - 13:00 USA Eastern Standard Time 
- - [Monday, January 11th 14:00 - 18:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=CWL+Mini+Conference+Session+1&iso=20210111T09&p1=1440&ah=4)
- - Monday, January 11th 23:00 - Tuesday, January 12th 03:00 Japan Standard Time 
+🌎🌍 Session 1 (Americas-EMEA friendly time)
 
-🌍🌏 **Session 2 (EMEA-APAC friendly time)**
- - Tuesday, January 12th 02:00 - 06:00 USA Eastern Standard Time 
- - [Tuesday, January 12th  07:00 - 11:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=CWL+Mini+Conference+Session+2&iso=20210112T07&p1=1440&ah=4)
- - Tuesday, January 12th 16:00 - 20:00 Japan Standard Time 
+* Monday, February 8th 09:00 - 13:00 USA Eastern Standard Time
+* [Monday, February 8th 14:00 - 18:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=CWL+Mini+Conference+Session+1&iso=20210208T09&p1=1440&ah=4)
+* Monday, February 8th 23:00 - Tuesday, February 9th 03:00 Japan Standard Time
 
-🌏🌎 **Session 3 (APAC-Americas friendly time)**
- - Tuesday, January 12th 19:00 - 23:00 USA Eastern Standard Time 
- - [Wednesday January 13th  00:00 - 04:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=CWL+Mini+Conference+Session+3&iso=20210113T00&p1=1440&ah=4)
- - Wednesday, January 13th 09:00 - 13:00 Japan Standard Time 
+🌍🌏 Session 2 (EMEA-APAC friendly time)
+
+* Tuesday, February 9th 02:00 - 06:00 USA Eastern Standard Time
+* [Tuesday, February 9th 07:00 - 11:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=CWL+Mini+Conference+Session+2&iso=20210209T07&p1=1440&ah=4)
+* Tuesday, February 9th 16:00 - 20:00 Japan Standard Time
+
+🌏🌎 Session 3 (APAC-Americas friendly time)
+
+* Tuesday, February 10th 19:00 - 23:00 USA Eastern Standard Time
+* [Wednesday February 10th 00:00 - 04:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=CWL+Mini+Conference+Session+3&iso=20210210T00&p1=1440&ah=4)
+* Wednesday, February 10th 09:00 - 13:00 Japan Standard Time
 
 ## Where
 
