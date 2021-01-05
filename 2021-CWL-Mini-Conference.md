@@ -1,5 +1,7 @@
 # 2021 Common Workflow Language Virtual Mini Conference. 
 
+Organizing issue: https://github.com/common-workflow-language/common-workflow-language/issues/919
+
 ## When
 🌎🌍 Session 1 (Americas-EMEA friendly time)
 
