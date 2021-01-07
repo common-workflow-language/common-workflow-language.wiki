@@ -52,10 +52,11 @@ Over the three day period there will be three 4-hour long sessions of talks, dis
 
 ~~We want to customize the sessions based on your ideas. Please let us know what topics and formats would be most useful or of the most interest to you via the sign up form linked above.~~
 
+Presentation sign-ups are closed, but we welcome additional participants for the question and answer sessions after the talks, and the discussion break outs.
 
 We will follow up with details regarding schedule and all the information regarding the virtual conferencing and chat system we will use for the conference itself.
 
- Please let us know if you need any accessibility accommodations for this conference such as live captioning or video subtitling. 
+Please let us know if you need any accessibility accommodations for this conference such as live captioning or video subtitling. 
 
 Cheers,
 Sarah, Peter and Michael
@@ -67,10 +68,11 @@ The sign up form is at https://forms.gle/WX6SXPVDNPAgxNMC8 or if Google Forms ar
 2. Your name
 3. What is affiliation would you like to use (Work Place, School, etc)?
 4. Which sessions will you attending? (see the list above)
-5. Are you interested in giving a talk? "Yes", "No", or "Maybe"
-6. If you are interested in giving a talk: What length of talk(s) are you interested in giving? 5, 10, and/or 15 minutes.
-7. If you are interested in giving a talk: What topic(s) would you like to present?
-8. Do you have suggestions of a session you would like to have or lead during the conference?
+5. ~~Are you interested in giving a talk? "Yes", "No", or "Maybe"~~
+6. ~~If you are interested in giving a talk: What length of talk(s) are you interested in giving? 5, 10, and/or 15 minutes.~~
+7. ~~If you are interested in giving a talk: What topic(s) would you like to present?~~
+(Presentation sign-ups are closed, but we welcome additional participants for the question and answer sessions after the talks, and the discussion break outs.)
+8. Do you have suggestions of a discussion session you would like to have or lead during the conference?
 9. Any other comments or questions?
 
 ## Further updates
