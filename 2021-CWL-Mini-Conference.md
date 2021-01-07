@@ -48,9 +48,10 @@ This event, like all CWL events, will be subject to the [CWL Code Of Conduct](ht
 
 Over the three day period there will be three 4-hour long sessions of talks, discussions and co-working time. The session times were chosen to make them accessible to our global community. We understand that you might not be able to make all of the time for all three days, please join us when you can (That is the great benefit of virtual conferences!)
 
-We want to have presentations from you, the CWL community. Presentations can be 5,10, or 15 minutes and will be pre-recorded and publicly available before the conference. The session time with time focused on discussion and interaction. Please let us know (via the sign up form) if you are interested in giving a talk and we will follow up with details.
+~~We want to have presentations from you, the CWL community. Presentations can be 5,10, or 15 minutes and will be pre-recorded and publicly available before the conference. The session time with time focused on discussion and interaction. Please let us know (via the sign up form) if you are interested in giving a talk and we will follow up with details.~~
 
-We want to customize the sessions based on your ideas. Please let us know what topics and formats would be most useful or of the most interest to you via the sign up form linked above.
+~~We want to customize the sessions based on your ideas. Please let us know what topics and formats would be most useful or of the most interest to you via the sign up form linked above.~~
+
 
 We will follow up with details regarding schedule and all the information regarding the virtual conferencing and chat system we will use for the conference itself.
 
