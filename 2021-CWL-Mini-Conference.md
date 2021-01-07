@@ -6,7 +6,7 @@ Organizing issue: https://github.com/common-workflow-language/common-workflow-la
 🌎🌍 Session 1 (Americas-EMEA friendly time)
 
 * Monday, February 8th 09:00 - 13:00 USA Eastern Standard Time
-* [Monday, February 8th 14:00 - 18:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=CWL+Mini+Conference+Session+1&iso=20210208T09&p1=1440&ah=4)
+* [Monday, February 8th 14:00 - 18:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=CWL+Mini+Conference+Session+1&iso=20210208T14&p1=1440&ah=4)
 * Monday, February 8th 23:00 - Tuesday, February 9th 03:00 Japan Standard Time
 
 🌍🌏 Session 2 (EMEA-APAC friendly time)
