@@ -17,7 +17,7 @@ Organizing issue: https://github.com/common-workflow-language/common-workflow-la
 
 🌏🌎 Session 3 (APAC-Americas friendly time)
 
-* Tuesday, February 10th 19:00 - 23:00 USA Eastern Standard Time
+* Tuesday, February 9th 19:00 - 23:00 USA Eastern Standard Time
 * [Wednesday February 10th 00:00 - 04:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=CWL+Mini+Conference+Session+3&iso=20210210T00&p1=1440&ah=4)
 * Wednesday, February 10th 09:00 - 13:00 Japan Standard Time
 
