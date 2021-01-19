@@ -7,7 +7,7 @@ Talks are due: **January 25th, 2020**
 
 **Please contact** [**swz@curii.com**](mailto:swz@curii.com) **if you have any questions or issues with the submission process.**
 
-#Recording Guidelines
+# Recording Guidelines
 
 Since the presentations will be uploaded to YouTube, we need your talk recording format to match the [requirements for YouTube](https://support.google.com/youtube/answer/1722171?hl=en).
 
