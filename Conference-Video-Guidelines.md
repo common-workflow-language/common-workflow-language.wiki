@@ -64,6 +64,6 @@ Naming Conventions for Submitted Talk Materials
 
 - For submission, please make a folder with your Family Name and title of tile and name the files with your Family Name and the title of the talk (e.g. FAMILYNAME\_NameofTalk\_Recording.mp4, FAMILYNAME\_NameofTalk\_Captions.srt and FAMILYNAME\_NameofTalk\_Summary.txt)
 
-Regarding Licensing and Posting Your Talk On YouTube
+## Regarding Licensing and Posting Your Talk On YouTube
 
 Please release your talk video under the CC-BY 3.0 license so that we can share and use your video on YouTube. We will choose this license when uploading to YouTube. If you have issues with this, please contact us.
