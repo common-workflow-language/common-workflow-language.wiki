@@ -53,9 +53,6 @@ Then you will need to export your captions to a .srt file for submission:
   - Note: You will need to publish them if they have not already been published by clicking PUBLISH
 - Choose &quot;Download&quot; (using the arrow; you can choose which format you want to download, [.srt](https://en.wikipedia.org/wiki/SubRip) is best)
 
-Alternative Subtitle Generation:
-- If you having trouble with your talk in YouTube, VEET.io has a free service for generating subtitles and downloading them as an .srt. For  those with a slower bandwidth, we have found it works better than YouTube because it doesn't reprocess it to a different format. Note: Only works for videos less than 10 minutes long and less than 50MB. 
-* [How to video for using VEET](https://youtu.be/3aaH7v8m31s) 
 
 ## Submitting Your Talk
 
