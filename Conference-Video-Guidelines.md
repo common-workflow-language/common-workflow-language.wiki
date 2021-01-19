@@ -51,7 +51,7 @@ Then you will need to export your captions to a .srt file for submission:
 - Click the video you want to download captions or subtitles from.
 - Under &quot;Subtitles&quot;, click More ![](RackMultipart20210119-4-1v4o2ad_html_e26422e6995580c3.png) next to download subtitles you want to edit.
   - Note: You will need to publish them if they have not already been published by clicking PUBLISH
-- Choose &quot;Download&quot; (using the -\&gt; you can choose which format you want to download, [.srt](https://en.wikipedia.org/wiki/SubRip) is best)
+- Choose &quot;Download&quot; (using the arrow; you can choose which format you want to download, [.srt](https://en.wikipedia.org/wiki/SubRip) is best)
 
 ## Submitting Your Talk
 
