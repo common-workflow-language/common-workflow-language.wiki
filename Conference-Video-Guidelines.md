@@ -1,5 +1,5 @@
 #
-## Preparing and Submitting Your Virtual Presentation
+# Preparing and Submitting Your Virtual Presentation
 
 All authors of talks for the CWL Miniconference are required to upload a pre-recorded video presentation and a short summary (aka blurb) describing their talk (\&lt;150 words).
 
@@ -7,7 +7,7 @@ Talks are due: **January 25th, 2020**
 
 **Please contact** [**swz@curii.com**](mailto:swz@curii.com) **if you have any questions or issues with the submission process.**
 
-# Recording Guidelines
+## Recording Guidelines
 
 Since the presentations will be uploaded to YouTube, we need your talk recording format to match the [requirements for YouTube](https://support.google.com/youtube/answer/1722171?hl=en).
 
@@ -26,7 +26,7 @@ Listed are several tools available to record your presentation with additional l
 - Zoom:[Local Recording – Zoom Help Center](https://support.zoom.us/hc/en-us/articles/201362473-Local-Recording)
 - Powerpoint:[Create Voice Over Powerpoint](http://support.office.com/en-us/article/record-a-slide-show-with-narration-and-slide-timings-0b9502c6-5f6c-40ae-b1e7-e47d8741161c) and [convert to MP4](https://nursing.vanderbilt.edu/knowledge-base/knowledgebase/how-to-save-voppt-to-mp4/)
 
-#Adding Captions to Your Talk
+## Adding Captions to Your Talk
 
 The easiest way to provide captions for your talk is to use the auto-generation of captions via YouTube and then correct them.
 
@@ -53,7 +53,7 @@ Then you will need to export your captions to a .srt file for submission:
   - Note: You will need to publish them if they have not already been published by clicking PUBLISH
 - Choose &quot;Download&quot; (using the -\&gt; you can choose which format you want to download, [.srt](https://en.wikipedia.org/wiki/SubRip) is best)
 
-#Submitting Your Talk
+## Submitting Your Talk
 
 To submit your talk, place the talk in the following Google folder
 
