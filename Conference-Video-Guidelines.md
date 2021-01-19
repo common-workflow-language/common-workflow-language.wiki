@@ -59,6 +59,7 @@ To submit your talk, place the talk in the following Google folder
 
 - [https://drive.google.com/drive/folders/1U1CufhNjOKwcL\_pzn39HiOhwPlnDaNv7?usp=sharing](https://drive.google.com/drive/folders/1U1CufhNjOKwcL_pzn39HiOhwPlnDaNv7?usp=sharing)
 - If you can not access this directory (i.e. can&#39;t access Google GSuite due to your country location), please let us know and we can work out another option for your submission
+- We will give edit submissions to those who have registered for giving a talk using the e-mail that they listed.  If you need access, please contact us. 
 
 Naming Conventions for Submitted Talk Materials
 
