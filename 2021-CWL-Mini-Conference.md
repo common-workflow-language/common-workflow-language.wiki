@@ -24,7 +24,7 @@ Organizing issue: https://github.com/common-workflow-language/common-workflow-la
 ## Where
 
 - Online live sessions
-- Pre-recorded talks released ahead of time on https://cwl.discourse.group/
+- Talks are available for viewing and for you to post questions before conference sessions. There are accessible [in the CWL Forum](https://github.com/common-workflow-language/common-workflow-language/wiki/2021-CWL-Mini-Conference)
 
 ## Who
 
