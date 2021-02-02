@@ -2,6 +2,10 @@
 
 Organizing issue: https://github.com/common-workflow-language/common-workflow-language/issues/919
 
+## Presentation recordings
+
+https://cwl.discourse.group/c/cwlcon-2021/9
+
 ## When
 🌎🌍 Session 1 (Americas-EMEA friendly time)
 
