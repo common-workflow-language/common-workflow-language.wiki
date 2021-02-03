@@ -39,6 +39,12 @@ https://cwl.discourse.group/c/cwlcon-2021/9
 * [Wednesday February 10th 00:00 - 04:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=CWL+Mini+Conference+Session+3&iso=20210210T00&p1=1440&ah=4)
 * Wednesday, February 10th 09:00 - 13:00 Japan Standard Time
 
+1. [ML Processing Pipelines using CWL, Deployment in Context of Research Teams and OGC-API Integration](https://cwl.discourse.group/t/ml-processing-pipelines-using-cwl-deployment-in-context-of-research-teams-and-ogc-api-integration/269) by Francis Charette Migneault, Computer Research Institute of Montréal (CRIM)
+2. [Publishing CWL Workflows: Workflows for Publishing Workflows, The GigaScience Experience](https://cwl.discourse.group/t/publishing-cwl-workflows-workflows-for-publishing-workflows-the-gigascience-experience/270) by Scott Edmunds, GigaScience
+3. [A Brief Overview of Toil, a CWL Runner](https://cwl.discourse.group/t/a-brief-overview-of-toil-a-cwl-runner/271) by Lon Blauvelt, UC Santa Cruz Genomics Institute
+4. [CWL @UMCCR using Illumina's Connected Analytics (ICA)](https://cwl.discourse.group/t/cwl-umccr-using-illuminas-connected-analytics-ica/272) by Sehrish Kanwal and Alexis Lucattini, The University of Melbourne Centre for Cancer Research
+5. [CWL for Software Medical Devices](https://cwl.discourse.group/t/cwl-for-software-medical-devices/273) by Paul Wighton, CorticoMetrics LLC
+
 ## Where
 
 - Online live sessions
