@@ -1,4 +1,4 @@
-# 2021 Common Workflow Language Virtual Mini Conference.   #CWLcon2021
+# 2021 Common Workflow Language Virtual Conference.   #CWLcon2021
 
 Organizing issue: https://github.com/common-workflow-language/common-workflow-language/issues/919
 
