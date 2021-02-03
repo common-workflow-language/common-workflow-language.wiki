@@ -24,6 +24,8 @@ https://cwl.discourse.group/c/cwlcon-2021/9
 6. [Writing Portable CWL](https://cwl.discourse.group/t/writing-portable-cwl/267) by Kaushik Ghose, Seven Bridges.
 7. [CWL as a medium for reproducible analyses; and a Web-based CWL authoring tool](https://cwl.discourse.group/t/cwl-as-a-medium-for-reproducible-analyses-and-a-web-based-cwl-authoring-tool/265) by Stephen Piccolo, Brigham Young University.
 
+After the presentations will be small group discussions.
+
 🌍🌏 Session 2 (EMEA-APAC friendly time)
 
 * Tuesday, February 9th 02:00 - 06:00 USA Eastern Standard Time
@@ -33,6 +35,8 @@ https://cwl.discourse.group/c/cwlcon-2021/9
 1. [Sapporo: An Implementation Of Workflow Execution Service](https://cwl.discourse.group/t/sapporo-an-implementation-of-workflow-execution-service/277) by Tazro Ohta, Database Center for Life Science
 2. [StreamFlow: cross-breeding cloud with HPC](https://cwl.discourse.group/t/streamflow-cross-breeding-cloud-with-hpc/266) by Iacopo Colonnelli, Università di Torino
 3. [A Way to Know How Well an Engine Supports Features in CWL Spec (Check the Conformance Badges!)](https://cwl.discourse.group/t/a-way-to-know-how-well-an-engine-supports-features-in-cwl-spec-check-the-conformance-badges/268) by Tomoya Tanjo, National Institute of Informatics (Tokyo, Japan)
+
+After the presentations will be small group discussions.
 
 🌏🌎 Session 3 (APAC-Americas friendly time)
 
@@ -46,10 +50,12 @@ https://cwl.discourse.group/c/cwlcon-2021/9
 4. [CWL @UMCCR using Illumina's Connected Analytics (ICA)](https://cwl.discourse.group/t/cwl-umccr-using-illuminas-connected-analytics-ica/272) by Sehrish Kanwal and Alexis Lucattini, The University of Melbourne Centre for Cancer Research
 5. [CWL for Software Medical Devices](https://cwl.discourse.group/t/cwl-for-software-medical-devices/273) by Paul Wighton, CorticoMetrics LLC
 
+After the presentations will be small group discussions.
+
 ## Where
 
 - Online live sessions
-- Talks are available for viewing and for you to post questions before conference sessions. The videos are accessible [in the CWL Forum](https://github.com/common-workflow-language/common-workflow-language/wiki/2021-CWL-Mini-Conference)
+- Talks are available for viewing and for you to post questions before the conference sessions. The videos are accessible via the links above.
 
 ## Who
 
