@@ -30,6 +30,9 @@ https://cwl.discourse.group/c/cwlcon-2021/9
 * [Tuesday, February 9th 07:00 - 11:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=CWL+Mini+Conference+Session+2&iso=20210209T07&p1=1440&ah=4)
 * Tuesday, February 9th 16:00 - 20:00 Japan Standard Time
 
+1. [StreamFlow: cross-breeding cloud with HPC](https://cwl.discourse.group/t/streamflow-cross-breeding-cloud-with-hpc/266) by Iacopo Colonnelli, Università di Torino
+2. [A Way to Know How Well an Engine Supports Features in CWL Spec (Check the Conformance Badges!)](https://cwl.discourse.group/t/a-way-to-know-how-well-an-engine-supports-features-in-cwl-spec-check-the-conformance-badges/268) by Tomoya Tanjo, National Institute of Informatics (Tokyo, Japan)
+
 🌏🌎 Session 3 (APAC-Americas friendly time)
 
 * Tuesday, February 9th 19:00 - 23:00 USA Eastern Standard Time
