@@ -34,9 +34,10 @@ After the presentations will be small group discussions.
 * [Tuesday, February 9th 07:00 - 11:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=CWL+Mini+Conference+Session+2&iso=20210209T07&p1=1440&ah=4)
 * Tuesday, February 9th 16:00 - 20:00 Japan Standard Time
 
-1. [Sapporo: An Implementation Of Workflow Execution Service](https://cwl.discourse.group/t/sapporo-an-implementation-of-workflow-execution-service/277) by Tazro Ohta, Database Center for Life Science
-2. [StreamFlow: cross-breeding cloud with HPC](https://cwl.discourse.group/t/streamflow-cross-breeding-cloud-with-hpc/266) by Iacopo Colonnelli, Università di Torino
-3. [A Way to Know How Well an Engine Supports Features in CWL Spec (Check the Conformance Badges!)](https://cwl.discourse.group/t/a-way-to-know-how-well-an-engine-supports-features-in-cwl-spec-check-the-conformance-badges/268) by Tomoya Tanjo, National Institute of Informatics (Tokyo, Japan)
+1. [CWL Intro + CWL 1.2](https://cwl.discourse.group/t/cwl-intro-cwl-1-2/285) by Michael R. Crusoe, ELIXIR-NL
+2. [Sapporo: An Implementation Of Workflow Execution Service](https://cwl.discourse.group/t/sapporo-an-implementation-of-workflow-execution-service/277) by Tazro Ohta, Database Center for Life Science
+3. [StreamFlow: cross-breeding cloud with HPC](https://cwl.discourse.group/t/streamflow-cross-breeding-cloud-with-hpc/266) by Iacopo Colonnelli, Università di Torino
+4. [A Way to Know How Well an Engine Supports Features in CWL Spec (Check the Conformance Badges!)](https://cwl.discourse.group/t/a-way-to-know-how-well-an-engine-supports-features-in-cwl-spec-check-the-conformance-badges/268) by Tomoya Tanjo, National Institute of Informatics (Tokyo, Japan)
 
 After the presentations will be small group discussions.
 
@@ -46,11 +47,12 @@ After the presentations will be small group discussions.
 * [Wednesday February 10th 00:00 - 04:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=CWL+Mini+Conference+Session+3&iso=20210210T00&p1=1440&ah=4)
 * Wednesday, February 10th 09:00 - 13:00 Japan Standard Time
 
-1. [ML Processing Pipelines using CWL, Deployment in Context of Research Teams and OGC-API Integration](https://cwl.discourse.group/t/ml-processing-pipelines-using-cwl-deployment-in-context-of-research-teams-and-ogc-api-integration/269) by Francis Charette Migneault, Computer Research Institute of Montréal (CRIM)
-2. [Publishing CWL Workflows: Workflows for Publishing Workflows, The GigaScience Experience](https://cwl.discourse.group/t/publishing-cwl-workflows-workflows-for-publishing-workflows-the-gigascience-experience/270) by Scott Edmunds, GigaScience
-3. [A Brief Overview of Toil, a CWL Runner](https://cwl.discourse.group/t/a-brief-overview-of-toil-a-cwl-runner/271) by Lon Blauvelt, UC Santa Cruz Genomics Institute
-4. [CWL @UMCCR using Illumina's Connected Analytics (ICA)](https://cwl.discourse.group/t/cwl-umccr-using-illuminas-connected-analytics-ica/272) by Sehrish Kanwal and Alexis Lucattini, The University of Melbourne Centre for Cancer Research
-5. [CWL for Software Medical Devices](https://cwl.discourse.group/t/cwl-for-software-medical-devices/273) by Paul Wighton, CorticoMetrics LLC
+1. [CWL Intro + CWL 1.2](https://cwl.discourse.group/t/cwl-intro-cwl-1-2/285) by Michael R. Crusoe, ELIXIR-NL
+2. [ML Processing Pipelines using CWL, Deployment in Context of Research Teams and OGC-API Integration](https://cwl.discourse.group/t/ml-processing-pipelines-using-cwl-deployment-in-context-of-research-teams-and-ogc-api-integration/269) by Francis Charette Migneault, Computer Research Institute of Montréal (CRIM)
+3. [Publishing CWL Workflows: Workflows for Publishing Workflows, The GigaScience Experience](https://cwl.discourse.group/t/publishing-cwl-workflows-workflows-for-publishing-workflows-the-gigascience-experience/270) by Scott Edmunds, GigaScience
+4. [A Brief Overview of Toil, a CWL Runner](https://cwl.discourse.group/t/a-brief-overview-of-toil-a-cwl-runner/271) by Lon Blauvelt, UC Santa Cruz Genomics Institute
+5. [CWL @UMCCR using Illumina's Connected Analytics (ICA)](https://cwl.discourse.group/t/cwl-umccr-using-illuminas-connected-analytics-ica/272) by Sehrish Kanwal and Alexis Lucattini, The University of Melbourne Centre for Cancer Research
+6. [CWL for Software Medical Devices](https://cwl.discourse.group/t/cwl-for-software-medical-devices/273) by Paul Wighton, CorticoMetrics LLC
 
 After the presentations will be small group discussions.
 
