@@ -16,14 +16,15 @@ https://cwl.discourse.group/c/cwlcon-2021/9
 * [Monday, February 8th 14:00 - 18:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?msg=CWL+Mini+Conference+Session+1&iso=20210208T14&p1=1440&ah=4)
 * Monday, February 8th 23:00 - Tuesday, February 9th 03:00 Japan Standard Time
 
-1. [Building a clinically validated de-novo assembly workflow with CWL and Galaxy](https://cwl.discourse.group/t/building-a-clinically-validated-de-novo-assembly-workflow-with-cwl-and-galaxy/262) by Andrey Tovchigrechko, Kite Pharma.
-2. [Metagenomic Data Analysis Workflows In CWL](https://cwl.discourse.group/t/metagenomic-data-analysis-workflows-in-cwl/261), by Juan Caballero, EMBL - EBI
-3. [How We Test, Run and Monitor Software Tools and Workflows on AWS cloud using Tibanna](https://cwl.discourse.group/t/how-we-test-run-and-monitor-software-tools-and-workflows-on-aws-cloud-using-tibanna/276) by Soo Lee, Harvard Medical School.
-4. [Scattering CWL across tabular samples and interactive computing environments from CWL](https://cwl.discourse.group/t/scattering-cwl-across-tabular-samples-and-interactive-computing-environments-from-cwl/263) by Nathan Sheffield, University of Virginia.
-5. [CWL-Airflow: Recent Updates & Changes](https://cwl.discourse.group/t/cwl-airflow-recent-updates-changes/264) by Michael Kotliar, Cincinnati Children's Hospital Medical Center.
-6. [SABER: Scalable Analytics for Brain Exploration Research](https://cwl.discourse.group/t/saber-scalable-analytics-for-brain-exploration-research/278) by Erik Johnson, Johns Hopkins University APL
-7. [Writing Portable CWL](https://cwl.discourse.group/t/writing-portable-cwl/267) by Kaushik Ghose, Seven Bridges.
-8. [CWL as a medium for reproducible analyses; and a Web-based CWL authoring tool](https://cwl.discourse.group/t/cwl-as-a-medium-for-reproducible-analyses-and-a-web-based-cwl-authoring-tool/265) by Stephen Piccolo, Brigham Young University.
+1. [CWL Intro + CWL 1.2](https://cwl.discourse.group/t/cwl-intro-cwl-1-2/285) by Michael R. Crusoe, ELIXIR-NL
+2. [Building a clinically validated de-novo assembly workflow with CWL and Galaxy](https://cwl.discourse.group/t/building-a-clinically-validated-de-novo-assembly-workflow-with-cwl-and-galaxy/262) by Andrey Tovchigrechko, Kite Pharma.
+3. [Metagenomic Data Analysis Workflows In CWL](https://cwl.discourse.group/t/metagenomic-data-analysis-workflows-in-cwl/261), by Juan Caballero, EMBL - EBI
+4. [How We Test, Run and Monitor Software Tools and Workflows on AWS cloud using Tibanna](https://cwl.discourse.group/t/how-we-test-run-and-monitor-software-tools-and-workflows-on-aws-cloud-using-tibanna/276) by Soo Lee, Harvard Medical School.
+5. [Scattering CWL across tabular samples and interactive computing environments from CWL](https://cwl.discourse.group/t/scattering-cwl-across-tabular-samples-and-interactive-computing-environments-from-cwl/263) by Nathan Sheffield, University of Virginia.
+6. [CWL-Airflow: Recent Updates & Changes](https://cwl.discourse.group/t/cwl-airflow-recent-updates-changes/264) by Michael Kotliar, Cincinnati Children's Hospital Medical Center.
+7. [SABER: Scalable Analytics for Brain Exploration Research](https://cwl.discourse.group/t/saber-scalable-analytics-for-brain-exploration-research/278) by Erik Johnson, Johns Hopkins University APL
+8. [Writing Portable CWL](https://cwl.discourse.group/t/writing-portable-cwl/267) by Kaushik Ghose, Seven Bridges.
+9. [CWL as a medium for reproducible analyses; and a Web-based CWL authoring tool](https://cwl.discourse.group/t/cwl-as-a-medium-for-reproducible-analyses-and-a-web-based-cwl-authoring-tool/265) by Stephen Piccolo, Brigham Young University.
 
 After the presentations will be small group discussions.
 
