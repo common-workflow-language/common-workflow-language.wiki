@@ -36,8 +36,9 @@ After the presentations will be small group discussions.
 
 1. [CWL Intro + CWL 1.2](https://cwl.discourse.group/t/cwl-intro-cwl-1-2/285) by Michael R. Crusoe, ELIXIR-NL
 2. [Sapporo: An Implementation Of Workflow Execution Service](https://cwl.discourse.group/t/sapporo-an-implementation-of-workflow-execution-service/277) by Tazro Ohta, Database Center for Life Science
-3. [StreamFlow: cross-breeding cloud with HPC](https://cwl.discourse.group/t/streamflow-cross-breeding-cloud-with-hpc/266) by Iacopo Colonnelli, Università di Torino
-4. [A Way to Know How Well an Engine Supports Features in CWL Spec (Check the Conformance Badges!)](https://cwl.discourse.group/t/a-way-to-know-how-well-an-engine-supports-features-in-cwl-spec-check-the-conformance-badges/268) by Tomoya Tanjo, National Institute of Informatics (Tokyo, Japan)
+3. [Publishing workflows in WorkflowHub.eu using CWL and packaging with RO-Crate](https://cwl.discourse.group/t/publishing-workflows-in-workflowhub-eu-using-cwl-and-packaging-with-ro-crate/293) by Stian Soiland-Reyes, University of Manchester
+4. [StreamFlow: cross-breeding cloud with HPC](https://cwl.discourse.group/t/streamflow-cross-breeding-cloud-with-hpc/266) by Iacopo Colonnelli, Università di Torino
+5. [A Way to Know How Well an Engine Supports Features in CWL Spec (Check the Conformance Badges!)](https://cwl.discourse.group/t/a-way-to-know-how-well-an-engine-supports-features-in-cwl-spec-check-the-conformance-badges/268) by Tomoya Tanjo, National Institute of Informatics (Tokyo, Japan)
 
 After the presentations will be small group discussions.
 
