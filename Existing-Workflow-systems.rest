@@ -308,3 +308,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Maestro Workflow Conductor https://github.com/LLNL/maestrowf
 #. HyWare https://doi.org/10.1007/s41060-020-00237-x
 #. HyperFlow https://github.com/hyperflow-wms/
+#. BRANE Framework https://onnovalkering.github.io/brane/
