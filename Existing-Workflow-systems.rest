@@ -310,3 +310,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. HyperFlow https://github.com/hyperflow-wms/
 #. BRANE Framework https://onnovalkering.github.io/brane/
 #. ApolloWF https://apollowf.github.io/
+#. IS-EPOS Platform https://ieeexplore.ieee.org/document/9308147 https://tcs.ah-epos.eu/
