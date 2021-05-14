@@ -294,7 +294,7 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Netflix Conductor: https://netflix.github.io/conductor/
 #. Pipengine https://doi.org/10.21105/joss.00341 https://github.com/fstrozzi/bioruby-pipengine
 #. MyQueue https://doi.org/10.21105/joss.01844 https://gitlab.com/myqueue/myqueue
-#. Drake R package https://doi.org/10.21105/joss.00550 https://github.com/ropensci/drake
+#. Drake R package https://doi.org/10.21105/joss.00550 https://github.com/ropensci/drake (superseded by `targets`)
 #. MaDaTS https://10.21105/joss.00830 https://github.com/dghoshal-lbl/madats
 #. Cadence https://cadenceworkflow.io/
 #. Merlin https://merlin.readthedocs.io/
@@ -312,3 +312,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. ApolloWF https://apollowf.github.io/
 #. IS-EPOS Platform https://ieeexplore.ieee.org/document/9308147 https://tcs.ah-epos.eu/
 #. pyinvoke http://www.pyinvoke.org/
+#. targets R package https://cran.r-project.org/package=targets
