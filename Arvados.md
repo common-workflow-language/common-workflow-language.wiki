@@ -1,11 +1,12 @@
 # Running CWL on Arvados
-See [Running Common Workflow Language (CWL) workflows on Arvados (https://dev.arvados.org/projects/arvados/wiki/Running_Common_Workflow_Language_%28CWL%29_workflows_on_Arvados)
+[CWL workflows on Arvados](https://dev.arvados.org/projects/arvados/wiki/Running_Common_Workflow_Language_%28CWL%29_workflows_on_Arvados)
 
 # [About Arvados](http://arvados.org)
 <img align="right" src="http://i.imgur.com/niVZ8Qx.png">
-The Arvados Project  is an open-source bioinformatics data analysis platform, funded by Boston-based startup [Curii](https://curii.com/). It's designed to be scalable, working on local and cloud-based systems.
 
-The Arvados core is a platform for production data science with very large data sets. It is made up of two major systems and a number of related services and components including APIs, SDKs, and visual tools.  You can watch a video introducing Arvados and the technical components. [Watch here >](https://arvados.org/technology/)
+Arvados is an open source platform for managing, processing, and sharing genomic and other large scientific and biomedical data.
+
+The Arvados architecture provides a modern open source platform for organizing, managing and processing terabytes to petabytes of data. It allows you to track your methods and datasets, share them securely, and easily re-run analyses.   You can watch a video introducing Arvados and the technical components. [Watch here >](https://arvados.org/technology/). The platform’s key components are a content addressable storage system and a containerized workflow engine.
 
 ## Keep
 Keep is the Arvados storage system for managing and storing large collections of files. Keep combines content addressing and a distributed storage architecture resulting in both high reliability and high throughput. Every file stored in Keep can be accurately verified every time it is retrieved. Keep supports the creation of collections as a flexible way to define data sets without having to re-organize or needlessly copy data. Keep works on a wide range of underlying filesystems and object stores. [Learn More >](https://dev.arvados.org/projects/arvados/wiki/Keep)
