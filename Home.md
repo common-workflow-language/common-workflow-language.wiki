@@ -1,5 +1,7 @@
 Welcome to the common-workflow-language wiki!
 
+[Notable CWL mentions, adoption, and users](https://github.com/common-workflow-language/common-workflow-language/wiki/Notable-CWL-mentions,-adoption,-and-users)
+
 [CWL Implementations](https://github.com/common-workflow-language/common-workflow-language#implementations)
 
 [[Existing CLI description languages]]
