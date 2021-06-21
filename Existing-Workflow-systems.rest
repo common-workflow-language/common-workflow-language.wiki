@@ -313,3 +313,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. IS-EPOS Platform https://ieeexplore.ieee.org/document/9308147 https://tcs.ah-epos.eu/
 #. pyinvoke http://www.pyinvoke.org/
 #. targets R package https://cran.r-project.org/package=targets
+#. Compi https://doi.org/10.7717/peerj-cs.593 https://github.com/sing-group/compi https://www.sing-group.org/compi
