@@ -4,7 +4,7 @@ The purpose of this page is to link to announcements, reports, and/or code of *n
 
 Listing does not imply endorsements of the CWL standards by the entity nor endorsement of the entity by the CWL project
 
-See also https://www.zotero.org/groups/2294829/cwl/items[the list of over 300 citations and mentions of CWL in published papers and reports]
+See also https://www.zotero.org/groups/2294829/cwl/items[the list of over 390 citations and mentions of CWL in published papers and reports]
 
 toc::[]
 
