@@ -45,6 +45,8 @@ RAPT: https://ncbiinsights.ncbi.nlm.nih.gov/2020/11/24/read-assembly-and-annotat
 
 * https://www.cancergenomicscloud.org/[Cancer Genomics Cloud]
 
+"Within the 15 months since the launch of the CGC, over 1,900 researchers have registered on the platform, representing 150 institutions across 30 countries. In total, CGC users have deployed more than 5,000 tools or workflows and performed 80,000 executions, representing over 97 years of total computation. There is significant collaboration among users, with an average of seven members per project on the platform."
+
 ### NIH BioData Catalyst
 
 * https://biodatacatalyst.nhlbi.nih.gov/platforms/seven-bridges[NHLBI BioData catalyst powered by Seven Bridges]
