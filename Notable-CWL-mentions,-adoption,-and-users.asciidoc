@@ -41,11 +41,11 @@ https://esciencelab.org.uk/activities/cwl/
 
 RAPT: https://ncbiinsights.ncbi.nlm.nih.gov/2020/11/24/read-assembly-and-annotation-pipeline-tool-rapt-is-available-for-use-and-testing/
 
-### NCI
+### NCI Cancer Genomics Cloud
 
 * https://www.cancergenomicscloud.org/[Cancer Genomics Cloud]
 
-### NIH Data Commons Pilot Phase
+### NIH BioData Catalyst
 
 * https://biodatacatalyst.nhlbi.nih.gov/platforms/seven-bridges[NHLBI BioData catalyst powered by Seven Bridges]
 
