@@ -10,7 +10,9 @@ The Week of October 4th 2021
 
 ## How to Participate:
 
+
 ## Getting Help:
+
 
 ## Tests:
 List of clarifications and new conformance tests for v1.2.1 can be found here: 
