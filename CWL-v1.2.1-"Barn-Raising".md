@@ -5,7 +5,8 @@ A barn raising is an example of collective action where a barn is built collecti
 
 In order to make the CWL v1.2.1 standards ready, we have a series of tasks (e.g. writing conformance tests and implementing specification clarification) that need to be finished.
 
-## Date: The Week of October 4th 2021 
+## Date: 
+The Week of October 4th 2021 
 
 ## How to Participate:
 
