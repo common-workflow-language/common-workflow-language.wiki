@@ -325,5 +325,5 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Compi https://doi.org/10.7717/peerj-cs.593 https://github.com/sing-group/compi https://www.sing-group.org/compi
 #. TriggerFlow: Event-based Orchestration of Serverless Workflows (https://github.com/triggerflow/triggerflow)
 #. Google Cloud Workflows: Orchestrate and automate Google Cloud and HTTP-based API services with serverless workflows. (https://cloud.google.com/workflows/docs)
-#. PanDA Workflow Management System: https://doi.org/10.1051/epjconf/201921403050 10.1051/epjconf/201610801003 https://github.com/PanDAWMS 
+#. PanDA Workflow Management System: https://doi.org/10.1051/epjconf/201921403050 https://doi.org/10.1051/epjconf/201610801003  https://github.com/PanDAWMS 
 #. Harvester: https://github.com/HSF/harvester
