@@ -21,6 +21,6 @@ List of clarifications and new conformance tests for v1.2.1 can be found here:
 https://github.com/common-workflow-language/cwl-v1.2/issues/54
 
 ## Participants:
-Michael R. Crusoe (ELIXIR-NL)
-Peter Amstutz (Curii/Arvados)
-Sarah Zaranek  Curii/Arvados
+* Michael R. Crusoe (ELIXIR-NL)
+* Peter Amstutz (Curii/Arvados)
+* Sarah Zaranek  Curii/Arvados
