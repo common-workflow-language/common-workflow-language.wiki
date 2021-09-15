@@ -10,7 +10,8 @@ The Week of October 4th 2021
 There will be a kick off meeting on the 4th and a summary meeting on the 8th. Weekly check ins (15 minutes) will be arranged.  
 
 ## How to Participate:
-Attend the kick off meeting (and/or pick a item off the list), and if you get stuck attend the weekly check in and/or ask on Gitter.   
+* If you are interested in participating, add you name to participants section below.
+* Attend the kick off meeting (and/or pick a item off the list below), and if you get stuck attend the weekly check in and/or ask on Gitter.   
 
 ## Getting Help:
 Any questions or discussions can occur on the CWL Gitter channel. Also, can attend the weekly check in.  
@@ -18,3 +19,8 @@ Any questions or discussions can occur on the CWL Gitter channel. Also, can atte
 ## Tests:
 List of clarifications and new conformance tests for v1.2.1 can be found here: 
 https://github.com/common-workflow-language/cwl-v1.2/issues/54
+
+## Participants:
+Michael R. Crusoe (ELIXIR-NL)
+Peter Amstutz (Curii/Arvados)
+Sarah Zaranek  Curii/Arvados
