@@ -1,7 +1,7 @@
 # CWL v1.2.1 "Barn Raising"
 
 ## Background:
-A barn raising is an example of collective action where a barn is built collectively by members of the community.  In this case - we are using the term to mean that we as community will work collectively to "build the barn" of v1.2.1.
+A barn raising is an example of collective action where a barn is built collectively by members of the community.  In this case - we are using the term to mean that we as a community will work collectively to "build the barn" of v1.2.1.
 
 In order to make the CWL v1.2.1 standards ready, we have a series of tasks (e.g. writing conformance tests and implementing specification clarification) that need to be finished. A whole week is set aside for these activities, but it isn't assumed that you will spend the entire week on the activities.  Please, feel free to participate with whatever amount of time you have available. 
 
