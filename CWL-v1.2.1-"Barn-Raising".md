@@ -3,12 +3,13 @@
 ## Background:
 A barn raising is an example of collective action where a barn is built collectively by members of the community.  In this case - we are using the term to mean that we as community will work collectively to "build the barn" of v1.2.1.
 
-In order to make the CWL v1.2.1 standards ready, we have a series of tasks (e.g. writing conformance tests and implementing specification clarification) that need to be finished.
+In order to make the CWL v1.2.1 standards ready, we have a series of tasks (e.g. writing conformance tests and implementing specification clarification) that need to be finished. A whole week is set aside for these activities, but it isn't assumed that you will spend the entire week on the activities.  Please, feel free to participate with whatever amount of time you have available. 
 
 ## Date: 
 The Week of October 4th 2021.
 
 There will be a kick off meeting on the 4th and a summary meeting on the 8th. Daily check ins (15 minutes) will be arranged.  
+Links to meetings will be sent to the list of participants below. 
 
 ## How to Participate:
 * If you are interested in participating, add you name to participants section below.
