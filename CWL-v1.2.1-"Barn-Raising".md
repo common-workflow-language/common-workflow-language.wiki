@@ -16,7 +16,7 @@ Links to meetings will be sent to the list of participants below.
 * Attend the kick off meeting (and/or pick a item off the list below), and if you get stuck attend the weekly check in and/or ask on Gitter.   
 
 ## Getting Help:
-Any questions or discussions can occur on the CWL Gitter channel. Also, can attend the weekly check in.  
+Any questions or discussions can occur on the [CWL Gitter channel](https://gitter.im/common-workflow-language/common-workflow-language) Also, you can attend the weekly check in.  
 
 ## Tests:
 List of clarifications and new conformance tests for v1.2.1 can be found here: 
