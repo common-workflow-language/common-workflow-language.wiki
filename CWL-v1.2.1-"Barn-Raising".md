@@ -26,3 +26,4 @@ https://github.com/common-workflow-language/cwl-v1.2/issues/54
 * Michael R. Crusoe (ELIXIR-NL)
 * Peter Amstutz (Curii/Arvados)
 * Sarah Zaranek  Curii/Arvados
+* Rupert Nash (University of Edinburgh)
