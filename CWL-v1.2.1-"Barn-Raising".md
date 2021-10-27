@@ -5,8 +5,11 @@ A barn raising is an example of collective action where a barn is built collecti
 
 In order to make the CWL v1.2.1 standards ready, we have a series of tasks (e.g. writing conformance tests and implementing specification clarification) that need to be finished. A whole week is set aside for these activities, but it isn't assumed that you will spend the entire week on the activities.  Please, feel free to participate with whatever amount of time you have available. 
 
-## Date: 
-The Week of October 4th 2021.
+## 1st Edition Date: 
+The Week of October 4th, 2021.
+
+## 2nd Edition Date: 
+The Week of November 1st, 2021.
 
 There are daily (Monday, Tuesday, Wednesday, Thursday, Friday) check-ins voice/video chats (15 minutes) at [07:00 UTC](https://arewemeetingyet.com/UTC/2021-10-05/07:00/CWL%20v1.2.1%20Barn%20Raising%20EMEA-APAC%20check-in#eyJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vY29tbW9uLXdvcmtmbG93LWxhbmd1YWdlL2NvbW1vbi13b3JrZmxvdy1sYW5ndWFnZS93aWtpL0NXTC12MS4yLjEtJTIyQmFybi1SYWlzaW5nJTIyIn0=) and [15:00 UTC](https://arewemeetingyet.com/UTC/2021-10-04/15:00/CWL%20v1.2.1%20Barn%20Raising%20Americas-EMEA%20check-in#eyJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vY29tbW9uLXdvcmtmbG93LWxhbmd1YWdlL2NvbW1vbi13b3JrZmxvdy1sYW5ndWFnZS93aWtpL0NXTC12MS4yLjEtJTIyQmFybi1SYWlzaW5nJTIyIn0=). We'll use the Monday meetings as a kick-off and the Friday meetings to summarize everything accomplished and pending. Feel free to also send summaries to the chat room (or GitHub) in addition or instead of attending.
 
