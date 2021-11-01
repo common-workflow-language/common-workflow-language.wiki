@@ -34,3 +34,4 @@ https://github.com/common-workflow-language/cwl-v1.2/issues/54
 * Ryan Golhar (Bristol-Myers Squibb)
 * Osakpolor Obaseki (Outreachy)
 * Surya Saha (Seven Bridges)
+* Toni Ruža (Seven Bridges)
