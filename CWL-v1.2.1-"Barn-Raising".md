@@ -31,7 +31,6 @@ https://github.com/common-workflow-language/cwl-v1.2/issues/54
 * Peter Amstutz (Curii/Arvados)
 * Sarah Zaranek  Curii/Arvados
 * Rupert Nash (University of Edinburgh)
-* Ryan Golhar (Bristol-Myers Squibb)
 * Osakpolor Obaseki (Outreachy)
 * Surya Saha (Seven Bridges)
 * Toni Ruža (Seven Bridges)
