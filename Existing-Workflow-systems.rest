@@ -328,3 +328,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. PanDA Workflow Management System: https://doi.org/10.1051/epjconf/201921403050 https://doi.org/10.1051/epjconf/201610801003  https://github.com/PanDAWMS 
 #. Harvester: https://github.com/HSF/harvester
 #. BD-Processor https://github.com/big-data-processor/bd-processor/
+#. redun (yet another redundant workflow engine) https://github.com/insitro/redun
