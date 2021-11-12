@@ -329,3 +329,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Harvester: https://github.com/HSF/harvester
 #. BD-Processor https://github.com/big-data-processor/bd-processor/
 #. redun (yet another redundant workflow engine) https://github.com/insitro/redun
+#. pyiron (The materials science IDE) https://pyiron.org/
