@@ -41,6 +41,10 @@ https://esciencelab.org.uk/activities/cwl/
 
 RAPT: https://ncbiinsights.ncbi.nlm.nih.gov/2020/11/24/read-assembly-and-annotation-pipeline-tool-rapt-is-available-for-use-and-testing/
 
+### NCI Genomic Data Commons 
+* https://doi.org/10.1038/s41467-021-21254-9
+* Workflows at https://github.com/NCI-GDC/gdc-workflow-overview
+
 ### NCI Cancer Genomics Cloud
 
 * https://www.cancergenomicscloud.org/[Cancer Genomics Cloud]
