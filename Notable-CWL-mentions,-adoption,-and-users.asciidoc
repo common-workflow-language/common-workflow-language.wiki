@@ -48,6 +48,7 @@ RAPT: https://ncbiinsights.ncbi.nlm.nih.gov/2020/11/24/read-assembly-and-annotat
 
 Zhang, Z., Hernandez, K., Savage, J. et al. Uniform genomic data analysis in the NCI Genomic Data Commons. Nat Commun 12, 1226 (2021). https://doi.org/10.1038/s41467-021-21254-9
 
+The GDC workflows are at https://github.com/NCI-GDC/gdc-workflow-overview
 
 ### NCI Cancer Genomics Cloud
 
