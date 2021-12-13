@@ -42,8 +42,12 @@ https://esciencelab.org.uk/activities/cwl/
 RAPT: https://ncbiinsights.ncbi.nlm.nih.gov/2020/11/24/read-assembly-and-annotation-pipeline-tool-rapt-is-available-for-use-and-testing/
 
 ### NCI Genomic Data Commons 
-* https://doi.org/10.1038/s41467-021-21254-9
-* Workflows at https://github.com/NCI-GDC/gdc-workflow-overview
+
+"All major GDC data production pipelines are written in the Common Workflow Language."
+"CWL provides an additional transparent layer between workflow description and workflow execution, that allows even better scalability through parallel execution and portability. "
+
+Zhang, Z., Hernandez, K., Savage, J. et al. Uniform genomic data analysis in the NCI Genomic Data Commons. Nat Commun 12, 1226 (2021). https://doi.org/10.1038/s41467-021-21254-9
+
 
 ### NCI Cancer Genomics Cloud
 
