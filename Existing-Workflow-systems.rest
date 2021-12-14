@@ -6,7 +6,7 @@ Peter Amstutz, Maxim Mikheev, Michael R. Crusoe, Nebojša Tijanić, Samuel Lampa
 **Existing Workflow systems.**   
 *Common Workflow Language wiki*, GitHub.
 https://s.apache.org/existing-workflow-systems
-updated 2021-09-13, accessed 2021-09-16.
+updated 2021-12-14, accessed 2021-12-1.
 
 ============================================
 Computational Data Analysis Workflow Systems
@@ -331,3 +331,5 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. redun (yet another redundant workflow engine) https://github.com/insitro/redun
 #. pyiron (The materials science IDE) https://pyiron.org/
 #. looper (pipeline submitting engine) https://github.com/pepkit/looper
+#. dagster (Python based data orchestration platform) https://dagster.io/
+#. StackStorm (Devops automation engine) https://stackstorm.com/
