@@ -333,3 +333,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. looper (pipeline submitting engine) https://github.com/pepkit/looper
 #. dagster (Python based data orchestration platform) https://dagster.io/
 #. StackStorm (Devops automation engine) https://stackstorm.com/
+#. GeoWeaver (compose and execute full-stack deep learning workflows ) https://esipfed.github.io/Geoweaver/
