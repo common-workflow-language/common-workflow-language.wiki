@@ -70,10 +70,20 @@ https://commonfund.nih.gov/sites/default/files/RM-17-026_CommonsPilotPhase.pdf
  * https://public.nihdatacommons.us/deliverables/6M.4.DEMO/
  * https://fair-research.org/deliverables/cross-stack-4m.html
 
+
+## Gabriella Miller Kids First Data Resource Center
+The NIH Common Fund-supported https://kidsfirstdrc.org/[Gabriella Miller Kids First Data Resource Center] enables researchers, clinicians, and patients to work together to accelerate research and promote new discoveries for children affected with cancer and structural birth defects. The group collects patient data and processes the data with CWL workflows in order to create a dataset that is ready for further research to better know the diseases and ultimately improve outcomes for children with similar problems in the future.
+
+### Example workflows
+- https://github.com/kids-first/kf-alignment-workflow 
+- https://github.com/kids-first/kf-rnaseq-workflow 
+- https://github.com/kids-first/kf-somatic-workflow 
+- https://github.com/kids-first/kf-jointgenotyping-workflow 
+- https://github.com/kids-first/kf-genotype-refinement-workflow
+
 ## Children's Hospital of Philadelphia
 
 * https://d3b.center/our-research/cavatica/[CAVATICA]
-
 
 ## European Open Science Cloud - Life (EOSC-Life)
 
