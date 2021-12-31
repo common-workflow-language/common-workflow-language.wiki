@@ -334,3 +334,5 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. dagster (Python based data orchestration platform) https://dagster.io/
 #. StackStorm (Devops automation engine) https://stackstorm.com/
 #. Geoweaver (compose and execute full-stack deep learning workflows ) https://esipfed.github.io/Geoweaver/
+#. Popper: Container-native task automation engine. (https://github.com/getpopper/popper)
+#. Cloud Build: Build, test, and deploy on our serverless CI/CD platform. (https://cloud.google.com/build)
