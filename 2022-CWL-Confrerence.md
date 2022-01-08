@@ -79,7 +79,7 @@ Sarah, Peter, Michael, and Melissa
 The sign up form is at [TBD] or if Google Forms are not accessible for you then please email mrc@commonwl.org with answers to the questions below:
 1. Email Address
 2. Your name
-3. What affiliation would you like to use (Work Place, School, etc)?
+3. What affiliation would you like to use (workplace, school etc.)?
 4. Which sessions will you be attending? (see the list above)
 5. ~~Are you interested in giving a talk? "Yes", "No", or "Maybe"~~
 6. ~~If you are interested in giving a talk: What length of talk(s) are you interested in giving? 5, 10, and/or 15 minutes.~~
