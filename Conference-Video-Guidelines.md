@@ -70,4 +70,7 @@ Naming Conventions for Submitted Talk Materials
 Please release your talk video under the CC-BY 3.0 license so that we can share and use your video on YouTube. We will choose this license when uploading to YouTube. If you have issues with this, please contact us.
 
 ## Recording Examples
--- Previous conference talks are available on the CWL discourse forum: (https://cwl.discourse.group/c/cwlcon-2021/9)
+Previous conference talks are available on the CWL discourse forum: (https://cwl.discourse.group/c/cwlcon-2021/9)
+
+## Code Of Conduct
+This event, like all CWL events, will be subject to the CWL Code Of Conduct (https://github.com/common-workflow-language/common-workflow-language/blob/6a955874ade22080b8ef962b4e0d6e408112c1ef/CODE_OF_CONDUCT.md)
