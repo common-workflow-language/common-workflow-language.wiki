@@ -81,10 +81,10 @@ The sign up form is at [TBD] or if Google Forms are not accessible for you then 
 2. Your name
 3. What affiliation would you like to use (workplace, school etc.)?
 4. Which sessions will you be attending? (see the list above)
-5. ~~Are you interested in giving a talk? "Yes", "No", or "Maybe"~~
-6. ~~If you are interested in giving a talk: What length of talk(s) are you interested in giving? 5, 10, and/or 15 minutes.~~
-7. ~~If you are interested in giving a talk: What topic(s) would you like to present?~~
-(Presentation sign-ups are closed, but we welcome additional participants for the question and answer sessions after the talks, and the discussion break outs.)
+5. Are you interested in giving a talk? "Yes", "No", or "Maybe"
+6. If you are interested in giving a talk: What length of talk(s) are you interested in giving? 5, 10, and/or 15 minutes.~~
+7. If you are interested in giving a talk: What topic(s) would you like to present?
+
 8. Do you have suggestions of a discussion session you would like to have or lead during the conference?
 9. Any other comments or questions?
 
