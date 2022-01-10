@@ -56,8 +56,8 @@ Then you will need to export your captions to a .srt file for submission:
 
 To submit your talk, place the talk in the following Google folder
 
-- [https://drive.google.com/drive/folders/1MX6-sMZqklLWVZ-pcpqtGHwhIfCzdrXC?usp=sharing]   (Note: this folder is shared only with speakers, if you don't have access and need it, please let us know)
-
+- Google folder for submission(https://drive.google.com/drive/folders/1MX6-sMZqklLWVZ-pcpqtGHwhIfCzdrXC?usp=sharing)  
+-- Note: this folder is shared only with speakers, if you don't have access and need it, please let us know
 - If you can not access this directory (i.e. can&#39;t access Google GSuite due to your country location), please let us know and we can work out another option for your submission
 - We will give edit permissions to those who have registered for giving a talk using the e-mail that they listed.  If you need access, please contact us. 
 
