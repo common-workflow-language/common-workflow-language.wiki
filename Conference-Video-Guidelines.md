@@ -1,11 +1,9 @@
 #
 # Preparing and Submitting Your Virtual Presentation
 
-All authors of talks for the CWL Miniconference are required to upload a pre-recorded video presentation and a short summary (aka blurb) describing their talk (<150 words).
+All authors of talks for the CWL Conference are required to upload a pre-recorded video presentation and a short summary (aka blurb) describing their talk (<150 words).
 
-Talks are due for the 2021 CWL Conference: **January 25th, 2020**
-
-**Please contact** [**swz@curii.com**](mailto:swz@curii.com) **if you have any questions or issues with the submission process.**
+**Please contact** [**melissa@curii.com**](mailto:melissa@curii.com) **if you have any questions or issues with the submission process.**
 
 ## Recording Guidelines
 
