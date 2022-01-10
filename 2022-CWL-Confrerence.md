@@ -1,14 +1,8 @@
 # 2022 Common Workflow Language Virtual Conference -- #CWLcon2022
 
-Organizing issue: 
+Organizing project: https://github.com/orgs/common-workflow-language/projects/4
 
-## Presentation recordings
-
-
-
-<a name="When">
-
-## Schedule and confirmed presentations (TBD)
+## Schedule 
 
 🌎🌍 Session 1 (Americas-EMEA friendly time)
 
@@ -37,7 +31,7 @@ After the presentations there will be small group discussions.
 ## Where
 
 - Online live sessions
-- Talks are available for viewing and for you to post questions before the conference sessions. The videos are accessible via the links above.
+- Videos will be available for viewing prior to the conference and post-conference
 
 ## Who
 
