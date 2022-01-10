@@ -68,3 +68,6 @@ Naming Conventions for Submitted Talk Materials
 ## Regarding Licensing and Posting Your Talk On YouTube
 
 Please release your talk video under the CC-BY 3.0 license so that we can share and use your video on YouTube. We will choose this license when uploading to YouTube. If you have issues with this, please contact us.
+
+## Recording Examples
+-- Previous conference talks are available on the CWL discourse forum: (https://cwl.discourse.group/c/cwlcon-2021/9)
