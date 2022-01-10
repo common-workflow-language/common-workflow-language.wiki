@@ -56,7 +56,7 @@ Then you will need to export your captions to a .srt file for submission:
 
 To submit your talk, place the talk in the following Google folder
 
-- Google folder for submission(https://drive.google.com/drive/folders/1MX6-sMZqklLWVZ-pcpqtGHwhIfCzdrXC?usp=sharing)  
+- [Google folder for submission](https://drive.google.com/drive/folders/1MX6-sMZqklLWVZ-pcpqtGHwhIfCzdrXC?usp=sharing)  
 -- Note: this folder is shared only with speakers, if you don't have access and need it, please let us know
 - If you can not access this directory (i.e. can&#39;t access Google GSuite due to your country location), please let us know and we can work out another option for your submission
 - We will give edit permissions to those who have registered for giving a talk using the e-mail that they listed.  If you need access, please contact us. 
@@ -73,4 +73,4 @@ Please release your talk video under the CC-BY 3.0 license so that we can share 
 Previous conference talks are available on the CWL discourse forum: (https://cwl.discourse.group/c/cwlcon-2021/9)
 
 ## Code Of Conduct
-This event, like all CWL events, will be subject to the[CWL Code of Conduct](https://github.com/common-workflow-language/common-workflow-language/blob/6a955874ade22080b8ef962b4e0d6e408112c1ef/CODE_OF_CONDUCT.md)
+This event, like all CWL events, will be subject to the [CWL Code of Conduct](https://github.com/common-workflow-language/common-workflow-language/blob/6a955874ade22080b8ef962b4e0d6e408112c1ef/CODE_OF_CONDUCT.md)
