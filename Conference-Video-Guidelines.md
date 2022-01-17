@@ -3,7 +3,7 @@
 
 All authors of talks for the CWL Conference are required to upload a pre-recorded video presentation and a short summary (aka blurb) describing their talk (<150 words).
 
-**Please contact** [**melissa@curii.com**](mailto:melissa@curii.com) **if you have any questions or issues with the submission process.**
+**Please contact** [**conference@commonwl.org**](mailto:conference@commonwl.org) **if you have any questions or issues with the submission process.**
 
 ## Recording Guidelines
 
