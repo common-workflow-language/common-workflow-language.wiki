@@ -13,8 +13,8 @@ Since the presentations will be uploaded to YouTube, we need your talk recording
 - Frame Rate: Content should be encoded and uploaded in the same frame rate it was recorded. Common frame rates include: 24, 25, 30, 48, 50, 60 frames per second (other frame rates are also acceptable).
 - Aspect Ratio: The standard aspect ratio for YouTube on a computer is 16:9. When uploading other aspect ratios such as vertical or square, the player automatically adapts itself to the size of the video.
 - BitRate:
-  - For Frame rate of (24, 25, 30) the suggested Video Bitrate is 35-45 Mbps
-  - For Frame rate of (48, 50, 60) the suggested Video Bitrate is 53-68 Mbps.
+  - For Frame rate of (24, 25, 30) the suggested Video Bitrate is 35-45 Mbps (2160p  / "4K"), 16 Mbps (1440p / "2K"), or 8 Mbps (1080p)
+  - For Frame rate of (48, 50, 60) the suggested Video Bitrate is 53-68 Mbps (2160p  / "4K"), 24 Mbps (1440p / "2K"), or 12 Mbps (1080p).
 - Resolution: Ideally, we want the talks in high resolution. For the default 16:9 aspect ratio, we suggest encoding at 1080p: 1920x1080 (see more [here](https://lumen5.com/learn/youtube-video-dimension-and-size/%20)))
 
 Listed are several tools available to record your presentation with additional links on getting started with these tools. You can show your face via webcam (if you&#39;d like) and display your slides as you talk. Please use whatever tool you find most convenient. Do not feel you have to use one from this list if you have a favorite you are already using.
