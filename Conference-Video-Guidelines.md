@@ -21,14 +21,14 @@ Listed are several tools available to record your presentation with additional l
 
 - OBS Studio:[OBS Quick Start](https://photography.tutsplus.com/tutorials/obs-for-screen-recording-quick-start--cms-28549) and [Best Settings for OBS](https://medium.com/@MarvinJWendt/recording-in-obs-studio-the-best-settings-ef3c6190c82b)
 - Google Meet: [Record a video meeting - Meet Help](https://support.google.com/meet/answer/9308681?hl=en)
-- Zoom:[Local Recording – Zoom Help Center](https://support.zoom.us/hc/en-us/articles/201362473-Local-Recording)
-- Powerpoint:[Create Voice Over Powerpoint](http://support.office.com/en-us/article/record-a-slide-show-with-narration-and-slide-timings-0b9502c6-5f6c-40ae-b1e7-e47d8741161c) and [convert to MP4](https://nursing.vanderbilt.edu/knowledge-base/knowledgebase/how-to-save-voppt-to-mp4/)
+- Zoom: [Local Recording – Zoom Help Center](https://support.zoom.us/hc/en-us/articles/201362473-Local-Recording)
+- Powerpoint: [Create Voice Over Powerpoint](http://support.office.com/en-us/article/record-a-slide-show-with-narration-and-slide-timings-0b9502c6-5f6c-40ae-b1e7-e47d8741161c) and [convert to MP4](https://nursing.vanderbilt.edu/knowledge-base/knowledgebase/how-to-save-voppt-to-mp4/)
 
 ## Adding Captions to Your Talk
 
 The easiest way to provide captions for your talk is to use the auto-generation of captions via YouTube and then correct them.
 
-To do this you will need to upload your talk to YouTube ( Note: Your talk automatically will be considered private).
+To do this you will need to upload your talk to YouTube (Note: Your talk automatically will be considered private).
 
 Guide to uploading your video to YouTube and generating/editing captions:
 
@@ -36,7 +36,7 @@ Guide to uploading your video to YouTube and generating/editing captions:
 
 After uploading to YouTube you can review the automatic captions and make changes, if needed:
 
-- Sign in to [YouTube Studio.](https://studio.youtube.com/)
+- Sign in to [YouTube Studio](https://studio.youtube.com/).
 - From the left menu, select Subtitles.
 - Click the video you want to add captions or subtitles to.
 - Click EDIT next to the subtitles you want to edit.
