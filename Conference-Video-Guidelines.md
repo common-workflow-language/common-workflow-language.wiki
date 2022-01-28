@@ -15,7 +15,7 @@ Since the presentations will be uploaded to YouTube, we need your talk recording
 - BitRate:
   - For Frame rate of (24, 25, 30) the suggested Video Bitrate is 35-45 Mbps (2160p  / "4K"), 16 Mbps (1440p / "2K"), or 8 Mbps (1080p)
   - For Frame rate of (48, 50, 60) the suggested Video Bitrate is 53-68 Mbps (2160p  / "4K"), 24 Mbps (1440p / "2K"), or 12 Mbps (1080p).
-- Resolution: Ideally, we want the talks in high resolution. For the default 16:9 aspect ratio, we suggest encoding at 1080p: 1920x1080 (see more [here](https://lumen5.com/learn/youtube-video-dimension-and-size/%20)))
+- Resolution: Ideally, we want the talks in high resolution. For the default 16:9 aspect ratio, we suggest encoding at 1080p: 1920x1080 (see more [here](https://lumen5.com/learn/youtube-video-dimension-and-size/%20))
 
 Listed are several tools available to record your presentation with additional links on getting started with these tools. You can show your face via webcam (if you&#39;d like) and display your slides as you talk. Please use whatever tool you find most convenient. Do not feel you have to use one from this list if you have a favorite you are already using.
 
@@ -28,7 +28,7 @@ Listed are several tools available to record your presentation with additional l
 
 The easiest way to provide captions for your talk is to use the auto-generation of captions via YouTube and then correct them.
 
-To do this you will need to upload your talk to YouTube (Note: Your talk automatically will be considered private).
+To do this you will need to upload your talk to YouTube (note: your talk automatically will be considered private).
 
 Guide to uploading your video to YouTube and generating/editing captions:
 
@@ -40,7 +40,7 @@ After uploading to YouTube you can review the automatic captions and make change
 - From the left menu, select Subtitles.
 - Click the video you want to add captions or subtitles to.
 - Click EDIT next to the subtitles you want to edit.
-- Review automatic captions and [edit or remove](https://support.google.com/youtube/answer/2734705) any parts that haven&#39;t been properly transcribed.
+- Review automatic captions and [edit or remove](https://support.google.com/youtube/answer/2734705) any parts that haven't been properly transcribed.
 
 Then you will need to export your captions to a .srt file for submission:
 
@@ -57,9 +57,9 @@ Then you will need to export your captions to a .srt file for submission:
 To submit your talk, place the talk in the following Google folder
 
 - [Google folder for submission](https://drive.google.com/drive/folders/1MX6-sMZqklLWVZ-pcpqtGHwhIfCzdrXC?usp=sharing)  
--- Note: this folder is shared only with speakers, if you don't have access and need it, please let us know
-- If you can not access this directory (i.e. can&#39;t access Google GSuite due to your country location), please let us know and we can work out another option for your submission
-- We will give edit permissions to those who have registered for giving a talk using the e-mail that they listed.  If you need access, please contact us. 
+-- Note: this folder is shared only with speakers, if you don't have access and need it, please let us know.
+- If you can not access this directory (i.e. can't access Google GSuite due to your country location), please let us know and we can work out another option for your submission.
+- We will give edit permissions to those who have registered for giving a talk using the e-mail that they listed. If you need access, please contact us.
 
 Naming Conventions for Submitted Talk Materials
 
