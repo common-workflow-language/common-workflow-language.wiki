@@ -11,7 +11,7 @@ Since the presentations will be uploaded to YouTube, we need your talk recording
 
 - Container: MP4
 - Frame Rate: Content should be encoded and uploaded in the same frame rate it was recorded. Common frame rates include: 24, 25, 30, 48, 50, 60 frames per second (other frame rates are also acceptable).
-- Aspect Ratio: The standard aspect ratio for YouTube on a computer is 16:9. When uploading other aspect ratios such as vertical or square, the player automatically adapts itself to the size of the video.
+- Aspect Ratio: The standard aspect ratio for YouTube on a computer is 16:9.
 - BitRate:
   - For Frame rate of (24, 25, 30) the suggested Video Bitrate is 35-45 Mbps (2160p  / "4K"), 16 Mbps (1440p / "2K"), or 8 Mbps (1080p)
   - For Frame rate of (48, 50, 60) the suggested Video Bitrate is 53-68 Mbps (2160p  / "4K"), 24 Mbps (1440p / "2K"), or 12 Mbps (1080p).
