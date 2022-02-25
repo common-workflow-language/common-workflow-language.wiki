@@ -17,6 +17,10 @@ https://www.openscience.nl/files/openscience/2019-02/nationalplanopenscience_en.
 
 https://esciencelab.org.uk/activities/cwl/
 
+## The ACROSS European Project
+
+https://www.acrossproject.eu/
+
 # Radio Astronomy
 
 ## The European Open Science Cloud for Research Pilot Project
