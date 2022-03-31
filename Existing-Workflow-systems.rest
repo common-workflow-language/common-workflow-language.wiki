@@ -8,6 +8,8 @@ Peter Amstutz, Maxim Mikheev, Michael R. Crusoe, Nebojša Tijanić, Samuel Lampa
 https://s.apache.org/existing-workflow-systems
 updated 2021-12-14, accessed 2021-12-1.
 
+
+
 ============================================
 Computational Data Analysis Workflow Systems
 ============================================
@@ -16,6 +18,8 @@ An incomplete list
 ------------------
 
 Please add new entries at the bottom.
+
+In addition to this list, actively developed free/open-source systems should be registered at https://workflows.community/systems
 
 See also: https://github.com/pditommaso/awesome-pipeline
 
