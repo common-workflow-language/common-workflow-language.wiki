@@ -324,7 +324,7 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. BRANE Framework https://onnovalkering.github.io/brane/
 #. ApolloWF https://apollowf.github.io/
 #. IS-EPOS Platform https://ieeexplore.ieee.org/document/9308147 https://tcs.ah-epos.eu/
-#. pyinvoke http://www.pyinvoke.org/
+#. pyinvoke: Pythonic task management & command execution, uses python as workflow language. http://www.pyinvoke.org/
 #. targets R package https://cran.r-project.org/package=targets
 #. Compi https://doi.org/10.7717/peerj-cs.593 https://github.com/sing-group/compi https://www.sing-group.org/compi
 #. TriggerFlow: Event-based Orchestration of Serverless Workflows (https://github.com/triggerflow/triggerflow)
@@ -341,3 +341,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Popper: Container-native task automation engine. (https://github.com/getpopper/popper)
 #. Cloud Build: Build, test, and deploy on our serverless CI/CD platform. (https://cloud.google.com/build)
 #. Task/Taskfile: A task runner / simpler Make alternative written in Go ( https://github.com/go-task/task / https://taskfile.dev/ )
+#. pypyr: task runner for automation pipelines script sequential task workflow steps in yaml conditional execution, loops, error handling & retries (https://pypyr.io/)
