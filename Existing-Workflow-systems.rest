@@ -342,3 +342,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Cloud Build: Build, test, and deploy on our serverless CI/CD platform. (https://cloud.google.com/build)
 #. Task/Taskfile: A task runner / simpler Make alternative written in Go ( https://github.com/go-task/task / https://taskfile.dev/ )
 #. pypyr: task runner for automation pipelines script sequential task workflow steps in yaml conditional execution, loops, error handling & retries (https://pypyr.io/)
+#. SimTool/Sim2Ls: Jupyter notebook-based pipelines of Simulation Tools for the HUBzero platform lead by nanoHUB https://github.com/hubzero/simtool https://simtool.readthedocs.io/ https://doi.org/10.1371/journal.pone.0264492
