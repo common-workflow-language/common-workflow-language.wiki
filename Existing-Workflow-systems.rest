@@ -42,7 +42,7 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. DiscoveryEnvironment http://www.iplantcollaborative.org/ci/discovery-environment
 #. Wings http://www.wings-workflows.org/
 #. Knime https://www.knime.org/
-#. make, rake, drake, ant, scons & many others. Software development relies heavily on tools to manage workflows related to compiling and packaging applications.  For the most part these are file based and usually run on a single node, usually supporting parallel steps (make -j) and in some cases able to dispatch build steps to other machines (https://code.google.com/p/distcc/) https://github.com/Factual/drake
+#. make, rake, drake, ant, scons & many others. Software development relies heavily on tools to manage workflows related to compiling and packaging applications.  For the most part these are file based and usually run on a single node, usually supporting parallel steps (make -j) and in some cases able to dispatch build steps to other machines https://code.google.com/p/distcc/ https://github.com/Factual/drake
 #. Snakemake https://snakemake.github.io
 #. BPipe http://bpipe.org http://docs.bpipe.org/
 #. Ruffus https://github.com/cgat-developers/ruffus
@@ -327,8 +327,8 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. pyinvoke: Pythonic task management & command execution, uses python as workflow language. http://www.pyinvoke.org/
 #. targets R package https://cran.r-project.org/package=targets
 #. Compi https://doi.org/10.7717/peerj-cs.593 https://github.com/sing-group/compi https://www.sing-group.org/compi
-#. TriggerFlow: Event-based Orchestration of Serverless Workflows (https://github.com/triggerflow/triggerflow)
-#. Google Cloud Workflows: Orchestrate and automate Google Cloud and HTTP-based API services with serverless workflows. (https://cloud.google.com/workflows/docs)
+#. TriggerFlow: Event-based Orchestration of Serverless Workflows https://github.com/triggerflow/triggerflow
+#. Google Cloud Workflows: Orchestrate and automate Google Cloud and HTTP-based API services with serverless workflows. https://cloud.google.com/workflows/docs
 #. PanDA Workflow Management System: https://doi.org/10.1051/epjconf/201921403050 https://doi.org/10.1051/epjconf/201610801003  https://github.com/PanDAWMS 
 #. Harvester: https://github.com/HSF/harvester
 #. BD-Processor https://github.com/big-data-processor/bd-processor/
@@ -337,9 +337,9 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. looper (pipeline submitting engine) https://github.com/pepkit/looper
 #. dagster (Python based data orchestration platform) https://dagster.io/
 #. StackStorm (Devops automation engine) https://stackstorm.com/
-#. Geoweaver (compose and execute full-stack deep learning workflows ) https://esipfed.github.io/Geoweaver/
-#. Popper: Container-native task automation engine. (https://github.com/getpopper/popper)
-#. Cloud Build: Build, test, and deploy on our serverless CI/CD platform. (https://cloud.google.com/build)
-#. Task/Taskfile: A task runner / simpler Make alternative written in Go ( https://github.com/go-task/task / https://taskfile.dev/ )
-#. pypyr: task runner for automation pipelines script sequential task workflow steps in yaml conditional execution, loops, error handling & retries (https://pypyr.io/)
+#. Geoweaver (compose and execute full-stack deep learning workflows) https://esipfed.github.io/Geoweaver/
+#. Popper: Container-native task automation engine https://github.com/getpopper/popper
+#. Cloud Build: Build, test, and deploy on our serverless CI/CD platform https://cloud.google.com/build
+#. Task/Taskfile: A task runner / simpler Make alternative written in Go  https://github.com/go-task/task https://taskfile.dev/ 
+#. pypyr: task runner for automation pipelines script sequential task workflow steps in yaml conditional execution, loops, error handling & retries https://pypyr.io/
 #. SimTool/Sim2Ls: Jupyter notebook-based pipelines of Simulation Tools for the HUBzero platform lead by nanoHUB https://github.com/hubzero/simtool https://simtool.readthedocs.io/ https://doi.org/10.1371/journal.pone.0264492
