@@ -44,17 +44,18 @@ Biology:
 Note: http://packages.qa.debian.org/packagename has a corresponding RDF/XML 
 http://packages.qa.debian.org/b/bowtie.rdf
 
-Example:
+CWL/schema salad example:
+
 ```yaml
 
-"@context":
+"$namespaces":
   "foaf": "http://xmlns.com/foaf/0.1/"
   "doap": "http://usefulinc.com/ns/doap"
   "adms": "http://purl.org/adms/"
   "admssw": "http://purl.org/adms/sw/"
 
-adms:Asset
-  admssw:SoftwareProject
+adms:Asset:
+  admssw:SoftwareProject:
     doap:name: "STAR"
     doap:description: >
       Aligns RNA-seq reads to a reference genome using uncompressed suffix arrays.
@@ -80,7 +81,7 @@ adms:Asset
         foaf:name: "Alexander Dobin"
         foaf:mbox: "mailto:dobin at cshl.edu"
         foaf:fundedBy: "This work was funded by NHGRI (NIH) grant U54HG004557"
-  adms:AssetDistribution
+  adms:AssetDistribution:
     doap:name: "STAR.cwl"
     doap:specification: "http://common-workflow-language.github.io/draft-3/"
     doap:release: "cwl:draft-3.dev2"
