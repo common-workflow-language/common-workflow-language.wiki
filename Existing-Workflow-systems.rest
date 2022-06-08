@@ -344,3 +344,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. pypyr: task runner for automation pipelines script sequential task workflow steps in yaml conditional execution, loops, error handling & retries https://pypyr.io/
 #. SimTool/Sim2Ls: Jupyter notebook-based pipelines of Simulation Tools for the HUBzero platform lead by nanoHUB https://github.com/hubzero/simtool https://simtool.readthedocs.io/ https://doi.org/10.1371/journal.pone.0264492
 #. SideIO: A Side I/O system framework for hybrid scientific workflow _(no project/source code available)_ https://doi.org/10.1016/j.jpdc.2016.07.001
+#. Flyte https://flyte.org/
