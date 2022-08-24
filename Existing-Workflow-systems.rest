@@ -348,4 +348,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Jupyter Workflow https://jupyter-workflow.di.unito.it/
 #. Nnodes: a simple workflow manager for Python functions and command line tools https://github.com/icui/nnodes
 #. Orchest: A GUI for developing, running and managing container workflows https://github.com/orchest/orchest
-#. Wasmflow: platform for building applications out of WebAssembly code containers https://wasmflow.com/
+#. Wasmflow: platform for building applications out of WebAssembly code containers https://github.com/wasmflow/wasmflow https://wasmflow.com/
