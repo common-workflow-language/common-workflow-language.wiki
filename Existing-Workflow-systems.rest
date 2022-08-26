@@ -6,7 +6,7 @@ Peter Amstutz, Maxim Mikheev, Michael R. Crusoe, Nebojša Tijanić, Samuel Lampa
 **Existing Workflow systems.**   
 *Common Workflow Language wiki*, GitHub.
 https://s.apache.org/existing-workflow-systems
-updated 2022-08-24, accessed 2022-08-24.
+updated 2022-08-26, accessed 2022-08-26.
 
 
 ============================================
@@ -349,3 +349,5 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Nnodes: a simple workflow manager for Python functions and command line tools https://github.com/icui/nnodes
 #. Orchest: A GUI for developing, running and managing container workflows https://github.com/orchest/orchest
 #. Wasmflow: platform for building applications out of WebAssembly code containers https://github.com/wasmflow/wasmflow https://wasmflow.com/
+#. HyperShell: cross-platform, high-performance computing utility for processing shell commands over a distributed, asynchronous queue.  https://doi.org/10.1145/3491418.3535138 https://github.com/glentner/hyper-shell
+#. Covalent: Pythonic distributed workflow tool used to prototype and run high performance classical and quantum software https://github.com/AgnostiqHQ/covalent
