@@ -6,7 +6,7 @@ Peter Amstutz, Maxim Mikheev, Michael R. Crusoe, Nebojša Tijanić, Samuel Lampa
 **Existing Workflow systems.**   
 *Common Workflow Language wiki*, GitHub.
 https://s.apache.org/existing-workflow-systems
-updated 2022-08-26, accessed 2022-08-26.
+updated 2022-08-30, accessed 2022-08-30.
 
 
 ============================================
@@ -351,3 +351,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Wasmflow: platform for building applications out of WebAssembly code containers https://github.com/wasmflow/wasmflow https://wasmflow.com/
 #. HyperShell: cross-platform, high-performance computing utility for processing shell commands over a distributed, asynchronous queue.  https://doi.org/10.1145/3491418.3535138 https://github.com/glentner/hyper-shell
 #. Covalent: Pythonic distributed workflow tool used to prototype and run high performance classical and quantum software https://github.com/AgnostiqHQ/covalent
+#. Icolos: workflow manager for structure-based workflows in computational chemistry https://github.com/MolecularAI/Icolos https://doi.org/10.26434/chemrxiv-2022-vqbxg
