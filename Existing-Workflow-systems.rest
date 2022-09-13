@@ -352,3 +352,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. HyperShell: cross-platform, high-performance computing utility for processing shell commands over a distributed, asynchronous queue.  https://doi.org/10.1145/3491418.3535138 https://github.com/glentner/hyper-shell
 #. Covalent: Pythonic distributed workflow tool used to prototype and run high performance classical and quantum software https://github.com/AgnostiqHQ/covalent
 #. Icolos: workflow manager for structure-based workflows in computational chemistry https://github.com/MolecularAI/Icolos https://doi.org/10.26434/chemrxiv-2022-vqbxg
+#. dwork Task graph scheduler with a minimalistic API. https://github.com/frobnitzem/dwork
