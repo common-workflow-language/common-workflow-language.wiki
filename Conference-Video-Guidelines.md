@@ -54,16 +54,14 @@ Then you will need to export your captions to a .srt file for submission:
 
 ## Submitting Your Talk
 
-To submit your talk, place the talk in the following Google folder
+Naming Conventions for Submitted Talk Materials:
 
-- [Google folder for submission](https://drive.google.com/drive/folders/1MX6-sMZqklLWVZ-pcpqtGHwhIfCzdrXC?usp=sharing)  
--- Note: this folder is shared only with speakers, if you don't have access and need it, please let us know.
-- If you can not access this directory (i.e. can't access Google GSuite due to your country location), please let us know and we can work out another option for your submission.
-- We will give edit permissions to those who have registered for giving a talk using the e-mail that they listed. If you need access, please contact us.
+For submission, please name the files with your Family Name and the title of the talk.
+- `FAMILYNAME_NameofTalk_Recording.mp4`
+- `FAMILYNAME_NameofTalk_Captions.srt`
+- `FAMILYNAME_NameofTalk_Summary.txt`
 
-Naming Conventions for Submitted Talk Materials
-
-- For submission, please make a folder with your Family Name and title of tile and name the files with your Family Name and the title of the talk (e.g. FAMILYNAME\_NameofTalk\_Recording.mp4, FAMILYNAME\_NameofTalk\_Captions.srt and FAMILYNAME\_NameofTalk\_Summary.txt)
+To submit your talk, upload your [EMBL ownCloud uploader](https://oc.embl.de/index.php/s/onuQ8CMMsjafTOd)  
 
 ## Regarding Licensing and Posting Your Talk On YouTube
 
