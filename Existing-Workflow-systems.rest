@@ -354,3 +354,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Icolos: workflow manager for structure-based workflows in computational chemistry https://github.com/MolecularAI/Icolos https://doi.org/10.26434/chemrxiv-2022-vqbxg
 #. dwork Task graph scheduler with a minimalistic API. https://github.com/frobnitzem/dwork
 #. pmake parallel make developed for use within batch jobs https://docs.olcf.ornl.gov/software/workflows/pmake.html#workflows-pmake
+#. Texera - Collaborative Data Analytics Using Workflows https://github.com/Texera/texera
