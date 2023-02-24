@@ -51,6 +51,7 @@ Then you will need to export your captions to a .srt file for submission:
   - Note: You will need to publish them if they have not already been published by clicking PUBLISH
 - Choose &quot;Download&quot; (using the arrow; you can choose which format you want to download, [.srt](https://en.wikipedia.org/wiki/SubRip) is best)
 
+Please open you captions in a plain text editor, and fix any mistakes from the voice transcriber. Anything that will help the readability of the captions is appreciated; don't stress about it :-)
 
 ## Submitting Your Talk
 
@@ -61,7 +62,7 @@ For submission, please name the files with your Family Name and the title of the
 - `FAMILYNAME_NameofTalk_Captions.srt`
 - `FAMILYNAME_NameofTalk_Summary.txt`
 
-To submit your talk, upload using the [EMBL ownCloud uploader](https://oc.embl.de/index.php/s/onuQ8CMMsjafTOd)  
+To submit your talk, upload your [EMBL ownCloud uploader](https://oc.embl.de/index.php/s/onuQ8CMMsjafTOd)  
 
 ## Regarding Licensing and Posting Your Talk On YouTube
 
