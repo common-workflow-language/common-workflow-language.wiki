@@ -62,7 +62,7 @@ For submission, please name the files with your Family Name and the title of the
 - `FAMILYNAME_NameofTalk_Captions.srt`
 - `FAMILYNAME_NameofTalk_Summary.txt`
 
-To submit your talk, upload your [EMBL ownCloud uploader](https://oc.embl.de/index.php/s/onuQ8CMMsjafTOd)  
+To submit your talk, go to the [EMBL anonymous uploader](https://oc.embl.de/index.php/s/onuQ8CMMsjafTOd) and click to upload through your web browser.
 
 ## Regarding Licensing and Posting Your Talk On YouTube
 
