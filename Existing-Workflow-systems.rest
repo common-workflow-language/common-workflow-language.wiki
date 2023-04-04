@@ -131,7 +131,7 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. BioMake https://github.com/evoldoers/biomake https://doi.org/10.1101/093245
 #. remake https://github.com/richfitz/remake
 #. SciFloware http://www-sop.inria.fr/members/Didier.Parigot/pmwiki/Scifloware/
-#. OpenAlea http://openalea.gforge.inria.fr/dokuwiki/doku.php https://hal.archives-ouvertes.fr/hal-01166298/file/openalea-PradalCohen-Boulakia.pdf
+#. OpenAlea http://openalea.rtfd.io https://hal.archives-ouvertes.fr/hal-01166298/file/openalea-PradalCohen-Boulakia.pdf
 #. COMBUSTI/O https://github.com/jarlebass/combustio http://hdl.handle.net/10037/9361
 #. BioCloud https://github.com/ccwang002/biocloud-server-kai https://doi.org/10.6342/NTU201601295
 #. |ss| Triana http://www.trianacode.org/ |se| (website seems to have been taken over by SEO)
