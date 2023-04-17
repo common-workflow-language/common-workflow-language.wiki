@@ -356,3 +356,6 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. pmake parallel make developed for use within batch jobs https://docs.olcf.ornl.gov/software/workflows/pmake.html#workflows-pmake
 #. Texera - Collaborative Data Analytics Using Workflows https://github.com/Texera/texera
 #. swif2 - The Scientific Workflow Indefatigable Factotum https://scicomp.jlab.org/docs/swif2
+#. Jobflow - jobflow is a library for writing computational workflows https://github.com/materialsproject/jobflow
+#. Atomate2 - atomate2 is a library of computational materials science workflows https://github.com/materialsproject/atomate2
+#. Quacc- A platform to enable high-throughput, database-driven quantum chemistry and computational materials science https://github.com/arosen93/quacc
