@@ -352,10 +352,11 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. HyperShell: cross-platform, high-performance computing utility for processing shell commands over a distributed, asynchronous queue.  https://doi.org/10.1145/3491418.3535138 https://github.com/glentner/hyper-shell
 #. Covalent: Pythonic distributed workflow tool used to prototype and run high performance classical and quantum software https://github.com/AgnostiqHQ/covalent
 #. Icolos: workflow manager for structure-based workflows in computational chemistry https://github.com/MolecularAI/Icolos https://doi.org/10.26434/chemrxiv-2022-vqbxg
-#. dwork Task graph scheduler with a minimalistic API. https://github.com/frobnitzem/dwork
-#. pmake parallel make developed for use within batch jobs https://docs.olcf.ornl.gov/software/workflows/pmake.html#workflows-pmake
-#. Texera - Collaborative Data Analytics Using Workflows https://github.com/Texera/texera
-#. swif2 - The Scientific Workflow Indefatigable Factotum https://scicomp.jlab.org/docs/swif2
-#. Jobflow - jobflow is a library for writing computational workflows https://github.com/materialsproject/jobflow
-#. Atomate2 - atomate2 is a library of computational materials science workflows https://github.com/materialsproject/atomate2
-#. Quacc- A platform to enable high-throughput, database-driven quantum chemistry and computational materials science https://github.com/arosen93/quacc
+#. dwork: Task graph scheduler with a minimalistic API. https://github.com/frobnitzem/dwork
+#. pmake: parallel make developed for use within batch jobs https://docs.olcf.ornl.gov/software/workflows/pmake.html#workflows-pmake
+#. Texera: Collaborative Data Analytics Using Workflows https://github.com/Texera/texera
+#. swif2: The Scientific Workflow Indefatigable Factotum https://scicomp.jlab.org/docs/swif2
+#. Jobflow: jobflow is a library for writing computational workflows https://github.com/materialsproject/jobflow
+#. Atomate2: atomate2 is a library of computational materials science workflows https://github.com/materialsproject/atomate2
+#. Quacc: A platform to enable high-throughput, database-driven quantum chemistry and computational materials science https://github.com/arosen93/quacc
+#. Balsam: High throughput workflows and automation for HPC https://github.com/argonne-lcf/balsam
