@@ -359,3 +359,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Jobflow: jobflow is a library for writing computational workflows https://github.com/materialsproject/jobflow
 #. Balsam: High throughput workflows and automation for HPC https://github.com/argonne-lcf/balsam
 #. Task Vine: Dynamic workflows that run on HPC clusters, GPU clusters, and commercial clouds https://ccl.cse.nd.edu/software/taskvine/
+#. Globus Compute: High Performance Function Serving for Science https://github.com/funcx-faas/funcX
