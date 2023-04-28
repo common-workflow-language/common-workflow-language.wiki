@@ -360,3 +360,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Balsam: High throughput workflows and automation for HPC https://github.com/argonne-lcf/balsam
 #. Task Vine: Dynamic workflows that run on HPC clusters, GPU clusters, and commercial clouds https://ccl.cse.nd.edu/software/taskvine/
 #. Globus Compute: High Performance Function Serving for Science https://github.com/funcx-faas/funcX
+#. mkite: Distributed computing for high-throughput materials simulation https://github.com/mkite-group
