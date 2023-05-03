@@ -6,7 +6,7 @@ Peter Amstutz, Maxim Mikheev, Michael R. Crusoe, Nebojša Tijanić, Samuel Lampa
 **Existing Workflow systems.**   
 *Common Workflow Language wiki*, GitHub.
 https://s.apache.org/existing-workflow-systems
-updated 2023-04-18, accessed 2023-04-18.
+updated 2023-05-03, accessed 2023-05-03.
 
 
 ============================================
@@ -361,3 +361,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Task Vine: Dynamic workflows that run on HPC clusters, GPU clusters, and commercial clouds https://ccl.cse.nd.edu/software/taskvine/
 #. Globus Compute: High Performance Function Serving for Science https://github.com/funcx-faas/funcX
 #. mkite: Distributed computing for high-throughput materials simulation https://github.com/mkite-group
+#. hpcflow: Automated simulate, process, archive workflows on HPC systems https://github.com/LightForm-group/hpcflow
