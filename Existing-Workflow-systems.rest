@@ -362,3 +362,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Globus Compute: High Performance Function Serving for Science https://github.com/funcx-faas/funcX
 #. mkite: Distributed computing for high-throughput materials simulation https://github.com/mkite-group
 #. hpcflow: Automated simulate, process, archive workflows on HPC systems https://github.com/LightForm-group/hpcflow
+#. Data Version Control: DVC data pipelines as "Makefile" system for machine learning projects https://dvc.org/doc/start/data-management/data-pipelines
