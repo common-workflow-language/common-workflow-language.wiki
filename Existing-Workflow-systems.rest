@@ -365,3 +365,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. Data Version Control: DVC data pipelines as "Makefile" system for machine learning projects https://dvc.org/doc/start/data-management/data-pipelines
 #. ZnFlow: General purpose framework for computational graphs https://github.com/zincware/ZnFlow
 #. Globus Flows: Globus automation services provide secure and reliable task orchestration across a set of heterogeneous resources at scale. https://docs.globus.org/api/flows/
+#. Kestra: Kestra is an infinitely scalable orchestration and scheduling platform, creating, running, scheduling, and monitoring millions of complex pipelines. https://github.com/kestra-io/kestra
