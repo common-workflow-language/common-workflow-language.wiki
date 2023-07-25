@@ -366,3 +366,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. ZnFlow: General purpose framework for computational graphs https://github.com/zincware/ZnFlow
 #. Globus Flows: Globus automation services provide secure and reliable task orchestration across a set of heterogeneous resources at scale. https://docs.globus.org/api/flows/
 #. Kestra: Kestra is an infinitely scalable orchestration and scheduling platform, creating, running, scheduling, and monitoring millions of complex pipelines. https://github.com/kestra-io/kestra
+#. Celery: Distributed Task Queue. https://github.com/celery/celery
