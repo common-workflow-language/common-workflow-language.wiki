@@ -370,3 +370,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. dflow: Dflow is a Python framework for constructing scientific computing workflows (e.g. concurrent learning workflows) employing Argo Workflows as the workflow engine. https://github.com/deepmodeling/dflow
 #. pydra: A simple dataflow engine with scalable semantics. https://github.com/nipype/pydra
 #. funsies: A python library and execution engine to build reproducible, fault-tolerant, distributed and composable computational workflows. https://github.com/aspuru-guzik-group/funsies
+#. Mage: Open-source data pipeline tool for transforming and integrating data. https://www.mage.ai/
