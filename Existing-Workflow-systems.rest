@@ -372,4 +372,3 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. funsies: A python library and execution engine to build reproducible, fault-tolerant, distributed and composable computational workflows. https://github.com/aspuru-guzik-group/funsies
 #. Maize: A graph-based workflow manager for computational chemistry pipelines. https://github.com/MolecularAI/maize
 #. doit: task management & automation tool. https://github.com/pydoit/doit
-#. popper: Container-native task automation engine. https://github.com/getpopper/popper
