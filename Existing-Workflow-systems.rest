@@ -374,3 +374,4 @@ See also: https://github.com/pditommaso/awesome-pipeline
 #. doit: task management & automation tool. https://github.com/pydoit/doit
 #. drama: asynchronous workflow executor engine based on Dramatiq and Apache Kafka https://github.com/KhaosResearch/drama
 #. Titan: Semantic scientific workflow platform based on Drama, Apache Kafka, Avro and Spark https://titan.khaos.uma.es/
+#. disBatch: Tool to distribute a list of computational tasks over a pool of compute resources. The pool can grow or shrink. https://github.com/flatironinstitute/disBatch
