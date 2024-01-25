@@ -238,6 +238,7 @@ See also: <https://github.com/pditommaso/awesome-pipeline>
 #. dispel4py <https://github.com/dispel4py/dispel4py>
 #. Jobber <https://pypi.python.org/pypi/Jobber/0.1.4>
 #. NeatSeq-Flow <http://neatseq-flow.readthedocs.io/>
+
 #. S4M <https://bitbucket.org/uqokorn/s4m_base/wiki/Home>
 #. Loom <http://med.stanford.edu/gbsc/loom.html> <https://github.com/StanfordBioinformatics/loom> <http://loom.readthedocs.io/en/latest/templates.html>
 #. Watchdog - XML Schema-based bioinformatics workflow system <https://www.bio.ifi.lmu.de/software/watchdog/> <https://doi.org/10.1186/s12859-018-2107-4>  <https://github.com/klugem/watchdog> 
