@@ -163,8 +163,8 @@ See also: <https://github.com/pditommaso/awesome-pipeline>
 141. Conveyor <http://conveyor.cebitec.uni-bielefeld.de> (retired). <https://doi.org/10.1093/bioinformatics/btr040>
 142. Biopipe <http://www.biopipe.org> (appears to be defunct) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC403782/>
 143. Wildfire <http://wildfire.bii.a-star.edu.sg/> <https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-6-69>
-144. BioWBI <http://bioinformatics.hsanmartino.it/bits_library/library/00079.pdf>
-145. BioWMS <http://bioinformatics.hsanmartino.it/bits_library/library/00568.pdf>
+144. BioWBI <https://bioinformatics.hsanmartino.it/bits_library/library/00079.pdf>
+145. BioWMS <https://bioinformatics.hsanmartino.it/bits_library/library/00568.pdf>
 146. BioMoby <http://biomoby.open-bio.org/> <https://doi.org/10.1186/1471-2105-7-523>
 147. SIBIOS <http://ieeexplore.ieee.org/document/1309094/>
 148. NGSANE <https://github.com/BauerLab/ngsane> <https://doi.org/10.1093/bioinformatics/btu036>
