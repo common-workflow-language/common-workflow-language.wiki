@@ -265,7 +265,7 @@ See also: <https://github.com/pditommaso/awesome-pipeline>
 139. Martian <http://martian-lang.org/about/>
 140. BioMAJ <http://genouest.github.io/biomaj/>
 141. Conveyor <http://conveyor.cebitec.uni-bielefeld.de> (retired).
-     <https://academic.oup.com/bioinformatics/article/27/7/903/230562/Conveyor-a-workflow-engine-for-bioinformatic>
+     <https://doi.org/10.1093/bioinformatics/btr040>
 142. Biopipe <http://www.biopipe.org> (appears to be defunct)
      <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC403782/>
 143. Wildfire <http://wildfire.bii.a-star.edu.sg/>
@@ -275,50 +275,50 @@ See also: <https://github.com/pditommaso/awesome-pipeline>
 145. BioWMS
      <http://bioinformatics.hsanmartino.it/bits_library/library/00568.pdf>
 146. BioMoby <http://biomoby.open-bio.org/>
-     <https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-7-523>
+     <https://doi.org/10.1186/1471-2105-7-523>
 147. SIBIOS <http://ieeexplore.ieee.org/document/1309094/>
 148. NGSANE <https://github.com/BauerLab/ngsane>
-     <https://academic.oup.com/bioinformatics/article/30/10/1471/266879/NGSANE-a-lightweight-production-informatics>
+     <https://doi.org/10.1093/bioinformatics/btu036>
 149. Pwrake <https://github.com/misshie/Workflows>
      <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3180464/>
 150. Nesoni
      <https://github.com/Victorian-Bioinformatics-Consortium/nesoni>
 151. Skam <http://skam.sourceforge.net/skam-intro.html>
 152. TREVA <http://bioinformatics.petermac.org/treva/>
-     <http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0095217>
+     <https://doi.org/10.1371/journal.pone.0095217>
 153. EGene
      <https://www.semanticscholar.org/paper/EGene-a-configurable-pipeline-generation-system-fo-Durham-Kashiwabara/4c0656195b5efcdd3aa7bdcb55fc95a957c150aa>
-     <https://academic.oup.com/bioinformatics/article/30/18/2659/2475637/EuGene-PP-a-next-generation-automated-annotation>
+     <https://doi.org/10.1093/bioinformatics/btu366>
 154. WEP <https://bioinformatics.cineca.it/wep/>
-     <https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-14-S7-S11>
+     <https://doi.org/10.1186/1471-2105-14-S7-S11>
 155. Microbase <http://www.microbasecloud.com/>
 156. e-Science Central <http://www.esciencecentral.co.uk/>
      <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3538293/>
 157. Cyrille2
      <https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-9-96>
 158. PaPy <https://code.google.com/archive/p/papy/>
-     <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3051902/>
+     <https://doi.org/10.1186/1471-2105-12-61>
 159. JobCenter <https://github.com/yeastrc/jobcenter>
-     <https://scfbm.biomedcentral.com/articles/10.1186/1751-0473-7-8>
-160. CoreFlow <https://www.ncbi.nlm.nih.gov/pubmed/24503186>
+     <https://doi.org/10.1186/1751-0473-7-8>
+160. CoreFlow <https://doi.org/10.1016/j.jprot.2014.01.023>
 161. dynamic-pipeline
      <https://code.google.com/archive/p/dynamic-pipeline/>
 162. XiP <http://xip.hgc.jp/wiki/en/Main_Page>
-     <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3530915/>
+     <https://doi.org/10.1093/bioinformatics/bts630>
 163. Eoulsan <http://www.outils.genomique.biologie.ens.fr/eoulsan/>
      <https://www.ncbi.nlm.nih.gov/pubmed/22492314>
 164. CloudDOE <http://clouddoe.iis.sinica.edu.tw/>
 165. BioPig <https://github.com/JGI-Bioinformatics/biopig>
      <https://www.ncbi.nlm.nih.gov/pubmed/24021384>
 166. SeqPig <https://github.com/HadoopGenomics/SeqPig>
-     <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3866557/>
+     <https://doi.org/10.1093/bioinformatics/btt601>
 167. zymake <http://www-personal.umich.edu/~ebreck/code/zymake/>
 168. JMS <https://github.com/RUBi-ZA/JMS>
-     <http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0134273>
+     <https://doi.org/10.1371/journal.pone.0134273>
 169. CLC Genomics Workbench
      <https://www.qiagenbioinformatics.com/products/clc-genomics-workbench/>
 170. NG6 <http://ng6.toulouse.inra.fr/>
-     <https://www.ncbi.nlm.nih.gov/pubmed/22958229>
+     <https://doi.org/10.1186/1471-2164-13-462>
 171. VIBE <http://www.incogen.com/vibe/>
 172. WDL (Workflow Description Language)
      <https://github.com/broadinstitute/wdl>
@@ -327,7 +327,7 @@ See also: <https://github.com/pditommaso/awesome-pipeline>
 174. Bioshake <https://github.com/PapenfussLab/bioshake>
 175. SciPipe <http://scipipe.org>
 176. Kapacitor / TICKscripts
-     <https://docs.influxdata.com/kapacitor/v1.3//tick/>
+     <https://docs.influxdata.com/kapacitor/v1.3/tick/>
 177. AiiDA: Automated Interactive Infrastructure and Database for
      Computational Science <http://www.aiida.net/>
      <https://doi.org/10.1016/j.commatsci.2015.09.013>
