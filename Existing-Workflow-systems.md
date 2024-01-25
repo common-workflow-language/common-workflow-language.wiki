@@ -5,7 +5,7 @@
 Peter Amstutz, Maxim Mikheev, Michael R. Crusoe, Nebojša Tijanić, Samuel
 Lampa, et al. (2024): **Existing Workflow systems.** *Common Workflow
 Language wiki*, GitHub. <https://s.apache.org/existing-workflow-systems>
-updated 2024-01-08, accessed 2024-01-25.
+updated 2024-01-25, accessed 2024-01-25.
 
 Computational Data Analysis Workflow Systems
 ============================================
@@ -100,7 +100,7 @@ See also: <https://github.com/pditommaso/awesome-pipeline>
 45. Cuneiform, A Functional Workflow Language
     <https://github.com/joergen7/cuneiform>
     <http://www.cuneiform-lang.org/>
-46. Anvaya <http://www.ncbi.nlm.nih.gov/pubmed/22809419>
+46. Anvaya <https://doi.org/10.1142/s0219720012500060>
     <http://webapp.cabgrid.res.in/biocomp/Anvaya/ANVAYA_Main.html#HOWTO_INSTALL_ANVAYA>
 47. Makeflow <http://ccl.cse.nd.edu/software/makeflow/>
 48. Apache Airavata <http://airavata.apache.org/>
@@ -306,10 +306,10 @@ See also: <https://github.com/pditommaso/awesome-pipeline>
 162. XiP <http://xip.hgc.jp/wiki/en/Main_Page>
      <https://doi.org/10.1093/bioinformatics/bts630>
 163. Eoulsan <http://www.outils.genomique.biologie.ens.fr/eoulsan/>
-     <https://www.ncbi.nlm.nih.gov/pubmed/22492314>
+     <https://doi.org/10.1093/bioinformatics/bts165>
 164. CloudDOE <http://clouddoe.iis.sinica.edu.tw/>
 165. BioPig <https://github.com/JGI-Bioinformatics/biopig>
-     <https://www.ncbi.nlm.nih.gov/pubmed/24021384>
+     <https://doi.org/10.1093/bioinformatics/btt528>
 166. SeqPig <https://github.com/HadoopGenomics/SeqPig>
      <https://doi.org/10.1093/bioinformatics/btt601>
 167. zymake <http://www-personal.umich.edu/~ebreck/code/zymake/>
