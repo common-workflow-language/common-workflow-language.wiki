@@ -366,4 +366,4 @@ See also: <https://github.com/pditommaso/awesome-pipeline>
 344. Titan: Semantic scientific workflow platform based on Drama, Apache Kafka, Avro and Spark <https://titan.khaos.uma.es/>
 345. disBatch: Tool to distribute a list of computational tasks over a pool of compute resources. The pool can grow or shrink. <https://github.com/flatironinstitute/disBatch>
 346. dawgz: Directed Acyclic Workflow Graph Scheduling. <https://github.com/francois-rozet/dawgz>
-
+347. hummingqueue: Single tenant distributed scheduling. <https://github.com/NablaChem/hummingqueue>
