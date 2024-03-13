@@ -367,3 +367,4 @@ See also: <https://github.com/pditommaso/awesome-pipeline>
 345. disBatch: Tool to distribute a list of computational tasks over a pool of compute resources. The pool can grow or shrink. <https://github.com/flatironinstitute/disBatch>
 346. dawgz: Directed Acyclic Workflow Graph Scheduling. <https://github.com/francois-rozet/dawgz>
 347. hummingqueue: Single tenant distributed scheduling. <https://github.com/NablaChem/hummingqueue>
+348. Ewoks: Python-based meta workflow system for large-scale facilities, with multiple execution bindings <https://ewoks.esrf.fr/> <https://ewoks.readthedocs.io/>
