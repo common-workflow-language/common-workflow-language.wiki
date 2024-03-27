@@ -62,7 +62,13 @@ For submission, please name the files with your Family Name and the title of the
 - `FAMILYNAME_NameofTalk_Captions.srt`
 - `FAMILYNAME_NameofTalk_Summary.txt`
 
-To submit your talk, go to the [EMBL anonymous uploader](https://oc.embl.de/index.php/s/onuQ8CMMsjafTOd) and click to upload through your web browser.
+To submit your talk, place the talk in the following Google folder
+
+- [Google folder for submission](https://drive.google.com/drive/folders/1JK535GqRv5AW9dFRPvektiDXB9lz8hyd?usp=sharing)  
+- For submission, please make a folder with your Family Name and title of tile 
+- Note: this folder is shared only with speakers, if you don't have access and need it, please let us know
+- If you can not access this directory (i.e. can't access Google Drive in your location), please let us know and we can work out another option for your submission
+- We will give edit permissions to those who have registered for giving a talk using the e-mail that they listed.  If you need access, please contact us. 
 
 ## Regarding Licensing and Posting Your Talk On YouTube
 
