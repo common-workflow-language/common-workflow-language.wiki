@@ -369,3 +369,4 @@ See also: <https://github.com/pditommaso/awesome-pipeline>
 347. hummingqueue: Single tenant distributed scheduling. <https://github.com/NablaChem/hummingqueue>
 348. Ewoks: Python-based meta workflow system for large-scale facilities, with multiple execution bindings <https://ewoks.esrf.fr/> <https://ewoks.readthedocs.io/>
 349. DAGonStar: simple Python-based workflow engine that runs jobs on everything from the local machine to distributed virtual HPC clusters hosted in private and public clouds.  <https://github.com/DagOnStar/dagonstar> 
+350. MaRDIFlow: automation of abstracting meta-data embedded in an ontology of mathematical objects <https://doi.org/10.48550/arXiv.2405.00028> <https://doi.org/10.5281/zenodo.7863519>
