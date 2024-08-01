@@ -372,3 +372,4 @@ See also: <https://github.com/pditommaso/awesome-pipeline>
 350. MaRDIFlow: automation of abstracting meta-data embedded in an ontology of mathematical objects <https://doi.org/10.48550/arXiv.2405.00028> <https://doi.org/10.5281/zenodo.7863519>
 351. Kerblam: Rust-based pipeline system for scientific data analysis <https://www.kerblam.dev/>
 352. PlantCV: Python-based imaging processing pipeline system for plant phenotyping <https://plantcv.readthedocs.io/> <https://doi.org/10.1016/j.molp.2015.06.005>
+353. Maestro: Netflix’s Workflow Orchestrator <https://github.com/Netflix/maestro>
