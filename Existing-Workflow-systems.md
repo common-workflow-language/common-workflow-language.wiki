@@ -2,10 +2,11 @@
 
 **Cite as** (update dates):
 
-Peter Amstutz, Maxim Mikheev, Michael R. Crusoe, Nebojša Tijanić, Samuel
-Lampa, et al. (2024): **Existing Workflow systems.** *Common Workflow
-Language wiki*, GitHub. <https://s.apache.org/existing-workflow-systems>
-updated 2024-01-25, accessed 2024-01-25.
+Peter Amstutz, Maxim Mikheev, Michael R. Crusoe, Nebojša Tijanić, Samuel Lampa, et al. (2024):  
+**Existing Workflow systems.**  
+*Common Workflow Language wiki*, GitHub.  
+<https://s.apache.org/existing-workflow-systems>
+updated 2024-08-01, accessed 2024-08-03.
 
 Computational Data Analysis Workflow Systems
 ============================================
