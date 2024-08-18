@@ -6,7 +6,7 @@ Peter Amstutz, Maxim Mikheev, Michael R. Crusoe, Nebojša Tijanić, Samuel Lampa
 **Existing Workflow systems.**  
 *Common Workflow Language wiki*, GitHub.  
 <https://s.apache.org/existing-workflow-systems>
-updated 2024-08-01, accessed 2024-08-03.
+updated 2024-08-18, accessed 2024-08-18.
 
 Computational Data Analysis Workflow Systems
 ============================================
@@ -65,7 +65,7 @@ See also: <https://github.com/pditommaso/awesome-pipeline>
 42. GenePattern <http://www.broadinstitute.org/cancer/software/genepattern/>
 43. Chipster <http://chipster.csc.fi/>
 44. The Genome Modeling System <https://github.com/genome/gms>
-45. Cuneiform, A Functional Workflow Language <https://github.com/joergen7/cuneiform> <http://www.cuneiform-lang.org/>
+45. Cuneiform, A Functional Workflow Language <https://github.com/joergen7/cuneiform> <http://www.cuneiform-lang.org/> <https://doi.org/10.1017/S0956796817000119>
 46. Anvaya <https://doi.org/10.1142/s0219720012500060> <http://webapp.cabgrid.res.in/biocomp/Anvaya/ANVAYA_Main.html#HOWTO_INSTALL_ANVAYA>
 47. Makeflow <http://ccl.cse.nd.edu/software/makeflow/>
 48. Apache Airavata <http://airavata.apache.org/>
@@ -194,7 +194,7 @@ See also: <https://github.com/pditommaso/awesome-pipeline>
 171. VIBE <http://www.incogen.com/vibe/>
 172. WDL (Workflow Description Language) <https://github.com/broadinstitute/wdl>
 173. SciFlow <https://github.com/kaizhang/SciFlow> (not to be confused with SciFloware and SciFlo).
-174. Bioshake <https://github.com/PapenfussLab/bioshake>
+174. Bioshake <https://github.com/PapenfussLab/bioshake> <https://doi.org/10.7717/peerj.7223>
 175. SciPipe <http://scipipe.org>
 176. Kapacitor / TICKscripts <https://docs.influxdata.com/kapacitor/v1.3/tick/>
 177. AiiDA: Automated Interactive Infrastructure and Database for Computational Science <http://www.aiida.net/> <https://doi.org/10.1016/j.commatsci.2015.09.013>
