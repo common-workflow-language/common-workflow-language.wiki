@@ -14,7 +14,7 @@ Computational Data Analysis Workflow Systems
 An incomplete list
 ------------------
 
-Please add new entries at the bottom.
+Please add new entries at the bottom. Try to include links to website and/or source code and ideally DOI for publications.
 
 In addition to this list, actively developed free/open-source systems
 should be registered at <https://workflows.community/systems>
