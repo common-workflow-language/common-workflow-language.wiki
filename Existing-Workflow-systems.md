@@ -34,7 +34,7 @@ See also: <https://github.com/pditommaso/awesome-pipeline>
 11. Knime <https://www.knime.org/>
 12. make, rake, drake, ant, scons & many others. Software development relies heavily on tools to manage workflows related to compiling and packaging applications. For the most part these are file based and usually run on a single node, usually supporting parallel steps (make -j) and in some cases able to dispatch build steps to other machines <https://code.google.com/p/distcc/> <https://github.com/Factual/drake>
 13. Snakemake <https://snakemake.github.io>
-14. BPipe <http://bpipe.org> <http://docs.bpipe.org/>
+14. BPipe <http://bpipe.org> <http://docs.bpipe.org/> <https://doi.org/10.1093/bioinformatics/bts167>
 15. Ruffus <https://github.com/cgat-developers/ruffus>
 16. NextFlow <http://nextflow.io>
 17. Luigi. Python package that helps you build complex pipelines of batch jobs <http://github.com/spotify/luigi> <https://luigi.readthedocs.io>
@@ -58,7 +58,7 @@ See also: <https://github.com/pditommaso/awesome-pipeline>
 35. nipype <http://nipy.org/nipype/>
 36. End of Day <https://github.com/joestubbs/endofday>
 37. BioDSL <https://github.com/maasha/BioDSL>
-38. BigDataScript <http://pcingola.github.io/BigDataScript/>
+38. bds (BigDataScript) <https://pcingola.github.io/bds/> <https://doi.org/10.1093/bioinformatics/btu595>
 39. Omics Pipe: uses Ruffus <http://sulab.scripps.edu/omicspipe/>
 40. Ensembl Hive <https://github.com/Ensembl/ensembl-hive>
 41. QuickNGS <http://bifacility.uni-koeln.de/quickngs/web>
