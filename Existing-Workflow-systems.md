@@ -150,7 +150,7 @@ See also: <https://github.com/pditommaso/awesome-pipeline>
 127. SciFlo (historical; doesn't seem to be maintained anymore) <https://web.archive.org/web/20161118011409/https://sciflo.jpl.nasa.gov/SciFloWiki/FrontPage>
 128. GNU Guix Workflow Language <https://git.roelj.com/guix/gwl.git#gnu-guix-workflow-language-extension> <https://github.com/UMCUGenetics/guix-workflows/blob/master/umcu/workflows/rnaseq.scm>
 129. Porcupine <https://timvanmourik.github.io/Porcupine/>
-130. Parsl (a Parallel Scripting Library for Python) <http://parsl-project.org>
+130. Parsl (a Parallel Scripting Library for Python) <http://parsl-project.org> <https://doi.org/10.1145/3307681.3325400>
 131. ECFLOW (Workflow primarily for Meteorological Applications) <https://software.ecmwf.int/wiki/display/ECFLOW/ecflow+home>
 132. Ophidia <http://ophidia.cmcc.it/>
 133. WebLicht <https://weblicht.sfs.uni-tuebingen.de/>
@@ -315,7 +315,7 @@ See also: <https://github.com/pditommaso/awesome-pipeline>
 292. ApolloWF <https://apollowf.github.io/>
 293. IS-EPOS Platform <https://ieeexplore.ieee.org/document/9308147> <https://tcs.ah-epos.eu/>
 294. pyinvoke: Pythonic task management & command execution, uses python as workflow language. <http://www.pyinvoke.org/>
-295. targets R package <https://cran.r-project.org/package=targets>
+295. targets R package <https://cran.r-project.org/package=targets> <https://doi.org/10.21105/joss.02959>
 296. Compi <https://doi.org/10.7717/peerj-cs.593> <https://github.com/sing-group/compi> <https://www.sing-group.org/compi>
 297. TriggerFlow: Event-based Orchestration of Serverless Workflows <https://github.com/triggerflow/triggerflow>
 298. Google Cloud Workflows: Orchestrate and automate Google Cloud and HTTP-based API services with serverless workflows. <https://cloud.google.com/workflows/docs>
