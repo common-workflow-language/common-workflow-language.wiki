@@ -374,3 +374,4 @@ See also: <https://github.com/pditommaso/awesome-pipeline>
 351. Kerblam: Rust-based pipeline system for scientific data analysis <https://www.kerblam.dev/>
 352. PlantCV: Python-based imaging processing pipeline system for plant phenotyping <https://plantcv.readthedocs.io/> <https://doi.org/10.1016/j.molp.2015.06.005>
 353. Maestro: Netflix’s Workflow Orchestrator <https://github.com/Netflix/maestro>
+354. BEE: Build and Execution Environment <https://github.com/lanl/BEE>
