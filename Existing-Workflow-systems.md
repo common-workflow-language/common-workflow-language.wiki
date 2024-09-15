@@ -375,3 +375,4 @@ See also: <https://github.com/pditommaso/awesome-pipeline>
 352. PlantCV: Python-based imaging processing pipeline system for plant phenotyping <https://plantcv.readthedocs.io/> <https://doi.org/10.1016/j.molp.2015.06.005>
 353. Maestro: Netflix’s Workflow Orchestrator <https://github.com/Netflix/maestro>
 354. BEE: Build and Execution Environment <https://github.com/lanl/BEE>
+355. pipefunc: Lightweight function pipeline (DAG) creation in pure Python for scientific workflows with local and SLURM parallelization and QoL tools  <https://github.com/pipefunc/pipefunc>
