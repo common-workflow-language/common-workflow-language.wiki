@@ -352,7 +352,7 @@ See also: <https://github.com/pditommaso/awesome-pipeline>
 329. Task Vine: Dynamic workflows that run on HPC clusters, GPU clusters, and commercial clouds <https://ccl.cse.nd.edu/software/taskvine/>
 330. Globus Compute: High Performance Function Serving for Science <https://github.com/funcx-faas/funcX>
 331. mkite: Distributed computing for high-throughput materials simulation <https://github.com/mkite-group>
-332. hpcflow: Automated simulate, process, archive workflows on HPC systems <https://github.com/LightForm-group/hpcflow>
+332. hpcflow: Automated simulate, process, archive workflows on HPC systems <https://github.com/hpcflow/hpcflow-new>
 333. Data Version Control: DVC data pipelines as "Makefile" system for machine learning projects <https://dvc.org/doc/start/data-management/data-pipelines>
 334. ZnFlow: General purpose framework for computational graphs <https://github.com/zincware/ZnFlow>
 335. Globus Flows: Globus automation services provide secure and reliable task orchestration across a set of heterogeneous resources at scale. <https://docs.globus.org/api/flows/>
