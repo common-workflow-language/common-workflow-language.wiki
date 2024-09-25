@@ -377,3 +377,4 @@ See also: <https://github.com/pditommaso/awesome-pipeline>
 354. BEE: Build and Execution Environment <https://github.com/lanl/BEE>
 355. pipefunc: Lightweight function pipeline (DAG) creation in pure Python for scientific workflows with local and SLURM parallelization and QoL tools  <https://github.com/pipefunc/pipefunc>
 356. LEXIS: orchestration of complex scientific and industrial workflows which can be easily run on distributed HPC and Cloud resources <https://lexis-project.eu/web/lexis-platform/>
+357. Perqueue: persistent queue. <https://gitlab.com/asm-dtu/perqueue>
