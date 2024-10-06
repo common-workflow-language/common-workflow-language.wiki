@@ -378,3 +378,4 @@ See also: <https://github.com/pditommaso/awesome-pipeline>
 355. pipefunc: Lightweight function pipeline (DAG) creation in pure Python for scientific workflows with local and SLURM parallelization and QoL tools  <https://github.com/pipefunc/pipefunc>
 356. LEXIS: orchestration of complex scientific and industrial workflows which can be easily run on distributed HPC and Cloud resources <https://lexis-project.eu/web/lexis-platform/>
 357. Perqueue: persistent queue. <https://gitlab.com/asm-dtu/perqueue>
+358. Playbook Workflow Builder: Interactive Construction of Bioinformatics Workflows from a Network of Microservices <https://playbook-workflow-builder.cloud/> <https://github.com/MaayanLab/Playbook-Workflow-Builder> <https://doi.org/10.1101/2024.06.08.598037>
