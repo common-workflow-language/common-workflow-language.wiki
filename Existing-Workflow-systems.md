@@ -28,7 +28,7 @@ See also: <https://github.com/pditommaso/awesome-pipeline>
 5. Apache Oozie <https://oozie.apache.org/>
 6. DNANexus <https://wiki.dnanexus.com/API-Specification-v1.0.0/IO-and-Run-Specifications> <https://wiki.dnanexus.com/API-Specification-v1.0.0/Workflows-and-Analyses>
 7. BioDT <http://www.biodatomics.com/> archived at <https://web.archive.org/web/20180609011656/http://www.biodatomics.com/>
-8. Agave <http://agaveapi.co/live-docs/>
+8. Agave ~~<http://agaveapi.co/live-docs/>~~ <https://docs.agaveapi.com/>
 9. DiscoveryEnvironment <http://www.iplantcollaborative.org/ci/discovery-environment>
 10. Wings <http://www.wings-workflows.org/>
 11. Knime <https://www.knime.org/>
