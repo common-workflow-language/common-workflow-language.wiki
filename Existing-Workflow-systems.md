@@ -379,3 +379,5 @@ See also: <https://github.com/pditommaso/awesome-pipeline>
 356. LEXIS: orchestration of complex scientific and industrial workflows which can be easily run on distributed HPC and Cloud resources <https://lexis-project.eu/web/lexis-platform/>
 357. Perqueue: persistent queue. <https://gitlab.com/asm-dtu/perqueue>
 358. Playbook Workflow Builder: Interactive Construction of Bioinformatics Workflows from a Network of Microservices <https://playbook-workflow-builder.cloud/> <https://github.com/MaayanLab/Playbook-Workflow-Builder> <https://doi.org/10.1101/2024.06.08.598037>
+359. Cloudmesh Experiment Executor: A Cloud and HPC workflow execution framework for Scientific and AI applications <https://github.com/cloudmesh/cloudmesh-ee> 
+360. Cloudmesh Compute Coordinator: A Cloud and HPC workflow coordination framework to utilize multiple compute resources for Scientific and AI applications <https://github.com/cloudmesh/cloudmesh-cc>
