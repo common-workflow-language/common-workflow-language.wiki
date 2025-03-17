@@ -382,3 +382,4 @@ See also: <https://github.com/pditommaso/awesome-pipeline>
 359. Cloudmesh Experiment Executor: A Cloud and HPC workflow execution framework for Scientific and AI applications <https://github.com/cloudmesh/cloudmesh-ee> 
 360. Cloudmesh Compute Coordinator: A Cloud and HPC workflow coordination framework to utilize multiple compute resources for Scientific and AI applications <https://github.com/cloudmesh/cloudmesh-cc>
 361. SmartSim: Similar to Cloudmesh Experiment Executor <https://github.com/CrayLabs/SmartSim>
+362. Taskblaster: Python-based computational workflows with parametrization. <https://taskblaster.readthedocs.io/>
