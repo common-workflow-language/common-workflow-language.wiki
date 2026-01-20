@@ -2,11 +2,11 @@
 
 **Cite as** (update dates):
 
-Peter Amstutz, Maxim Mikheev, Michael R. Crusoe, Nebojša Tijanić, Samuel Lampa, et al. (2024):  
+Peter Amstutz, Maxim Mikheev, Michael R. Crusoe, Nebojša Tijanić, Samuel Lampa, et al. (2026):  
 **Existing Workflow systems.**  
 *Common Workflow Language wiki*, GitHub.  
 <https://s.apache.org/existing-workflow-systems>
-updated 2024-08-18, accessed 2024-08-18.
+updated 2025-01-20, accessed 2026-01-20.
 
 Computational Data Analysis Workflow Systems
 ============================================
@@ -383,3 +383,4 @@ See also: <https://github.com/pditommaso/awesome-pipeline>
 360. Cloudmesh Compute Coordinator: A Cloud and HPC workflow coordination framework to utilize multiple compute resources for Scientific and AI applications <https://github.com/cloudmesh/cloudmesh-cc>
 361. SmartSim: Similar to Cloudmesh Experiment Executor <https://github.com/CrayLabs/SmartSim>
 362. Taskblaster: Python-based computational workflows with parametrization. <https://taskblaster.readthedocs.io/>
+363. HSWAP: Scientific Computing engine for molecular screening and energetic materials <https://doi.org/10.1038/s41598-023-42913-5>
