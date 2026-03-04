@@ -385,3 +385,4 @@ See also: <https://github.com/pditommaso/awesome-pipeline>
 362. Taskblaster: Python-based computational workflows with parametrization. <https://taskblaster.readthedocs.io/>
 363. HSWAP: Scientific Computing engine for molecular screening and energetic materials <https://doi.org/10.1038/s41598-023-42913-5>
 364. BioCHEF: Web-based genomic sequence analysis and manipulation including pipeline building https://github.com/ieeta-pt/Biochef>
+365. Fractal Analytics Platform: a framework to process bioimage data in a standardized fashion, scale to Terabytes of images and prepare image data for interactive visualization. <https://www.biovisioncenter.uzh.ch/en/fractal.html>
