@@ -6,7 +6,7 @@ Peter Amstutz, Maxim Mikheev, Michael R. Crusoe, Nebojša Tijanić, Samuel Lampa
 **Existing Workflow systems.**  
 *Common Workflow Language wiki*, GitHub.  
 <https://s.apache.org/existing-workflow-systems>
-updated 2025-01-22, accessed 2026-01-22.
+updated 2026-05-22, accessed 2026-05-26.
 
 Computational Data Analysis Workflow Systems
 ============================================
@@ -386,3 +386,4 @@ See also: <https://github.com/pditommaso/awesome-pipeline>
 363. HSWAP: Scientific Computing engine for molecular screening and energetic materials <https://doi.org/10.1038/s41598-023-42913-5>
 364. BioCHEF: Web-based genomic sequence analysis and manipulation including pipeline building https://github.com/ieeta-pt/Biochef>
 365. Fractal Analytics Platform: a framework to process bioimage data in a standardized fashion, scale to Terabytes of images and prepare image data for interactive visualization. <https://www.biovisioncenter.uzh.ch/en/fractal.html>
+366. justIN workflow management for DUNE, for large-scale neutrino detection <https://dunejustin.fnal.gov/docs/overview.md> <https://doi.org/10.1051/epjconf/202533701216>
