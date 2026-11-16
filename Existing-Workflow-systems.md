@@ -387,3 +387,4 @@ See also: <https://github.com/pditommaso/awesome-pipeline>
 364. BioCHEF: Web-based genomic sequence analysis and manipulation including pipeline building https://github.com/ieeta-pt/Biochef>
 365. Fractal Analytics Platform: a framework to process bioimage data in a standardized fashion, scale to Terabytes of images and prepare image data for interactive visualization. <https://www.biovisioncenter.uzh.ch/en/fractal.html>
 366. justIN workflow management for DUNE, for large-scale neutrino detection <https://dunejustin.fnal.gov/docs/overview.md> <https://doi.org/10.1051/epjconf/202533701216>
+367. LEXIS Platform Workflow. <https://docs.lexis.tech/user_interfaces/lexis_workflow_definition.html>
